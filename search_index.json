@@ -1,0 +1,1250 @@
+[
+  {
+    "id": 1007,
+    "title": "Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi",
+    "slug": "nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi",
+    "url": "https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/",
+    "date": "2026-12-05 22:11:00",
+    "categories": [
+      "Yapay Zeka"
+    ],
+    "excerpt": "Nomic GPT4All ve LocalDocs yerel yapay zeka incelemesi: hafif model uyumu, doküman indeksleme performansı ve Ollama ile teknik karşılaştırma."
+  },
+  {
+    "id": 1001,
+    "title": "Reeder ve Onyx Ebook Reader Google Play Sertifika error fix",
+    "slug": "reederonyx-ebook-reader-google-play-sertifika-hatasi",
+    "url": "https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/",
+    "date": "2025-08-11 20:59:47",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu güncelleyemedim. Anlayışınız için teşekkür ederim :-) Bu yazımızda Reeder ve..."
+  },
+  {
+    "id": 996,
+    "title": "Stremio crashes at 4K resolution",
+    "slug": "stremio-crashes-at-4k-resolution",
+    "url": "https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/",
+    "date": "2024-12-09 19:34:32",
+    "categories": [
+      "İnternet"
+    ],
+    "excerpt": "Kıymetli Ziyaretçimiz, Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü hususunda olacak. Uygulamanın atma..."
+  },
+  {
+    "id": 984,
+    "title": "Visual Studio Microsoft.NET.Sdk Not Found",
+    "slug": "visual-studio-microsoft-net-sdk-not-found",
+    "url": "https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/",
+    "date": "2024-12-01 20:16:48",
+    "categories": [
+      "Programlama",
+      "C#"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda Visual Studio projesini açarken Microsoft.NET.Sdk Not Found hatasının çözümü ile ilgili olacak. Bu hata Visual..."
+  },
+  {
+    "id": 979,
+    "title": "Samsung NP530U4C not usb boot",
+    "slug": "samsung-np530u4c-not-usb-boot",
+    "url": "https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/",
+    "date": "2024-12-01 19:55:13",
+    "categories": [
+      "PC",
+      "Donanım"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün görünmemesi veya USB sürücü üzerinden boot..."
+  },
+  {
+    "id": 969,
+    "title": "Github desktop Filename too long",
+    "slug": "github-desktop-filename-too-long-hatasi",
+    "url": "https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/",
+    "date": "2024-10-26 21:41:30",
+    "categories": [
+      "Programlama",
+      "git"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop üzerinden alınan git hatalardan biri olan nasıl çözüleceği hususunda olacak. Bir önceki yazımızda git..."
+  },
+  {
+    "id": 971,
+    "title": "Github Desktop'ta git müdahale etme",
+    "slug": "github-desktopta-git-mudahale-etme",
+    "url": "https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/",
+    "date": "2024-10-26 21:34:07",
+    "categories": [
+      "Programlama",
+      "git"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop'ta bulunan git hatalarında veya git sisteminde değişiklik maksadıyla müdahale edileceği hususunda..."
+  },
+  {
+    "id": 964,
+    "title": "Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix",
+    "slug": "security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix",
+    "url": "https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/",
+    "date": "2024-10-07 20:26:16",
+    "categories": [
+      "SQL",
+      "MSSQL"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda Security Update for SQL Server 2022 RTM GDR (KB5042211) güncelemesinde alınan 0x8024000b kodlu hatanın çözümünü..."
+  },
+  {
+    "id": 954,
+    "title": "MacOS klavye türü değiştirme sorunu",
+    "slug": "mac-os-klavye-turunu-degistir-olmamasi",
+    "url": "https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/",
+    "date": "2024-03-09 19:47:43",
+    "categories": [
+      "MacOS"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz; Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda çalışmaması ve durumun düzeltilmeye çalışılırken..."
+  },
+  {
+    "id": 957,
+    "title": "OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi",
+    "slug": "opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi",
+    "url": "https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/",
+    "date": "2024-03-09 19:46:02",
+    "categories": [
+      "MacOS"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Bu yazımızda OpenCore Legacy Patcher ile kurulan Mac bilgisayarlar için Sonoma 14.4 güncellemesinden sonra Wifi bağlantı..."
+  },
+  {
+    "id": 945,
+    "title": "OpenCore Legacy Patcher Csrutil Disable",
+    "slug": "opencore-legacy-patcher-csrutil-disable",
+    "url": "https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/",
+    "date": "2024-01-22 22:26:26",
+    "categories": [
+      "MacOS"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, En başta gecikmeli de olsa yeni yılıda Allah'tan dilediklerinizin kabul olmasını ve yeni yılın güzellikleri yaşamanızı dilerim..."
+  },
+  {
+    "id": 940,
+    "title": "Mac bilgisayarlarında ikinci diske windows kurmak",
+    "slug": "mac-bilgisayarlarinda-ikinci-diske-windows-kurmak",
+    "url": "https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/",
+    "date": "2023-08-07 21:41:00",
+    "categories": [
+      "MacOS"
+    ],
+    "excerpt": "Kıymetli Ziyaretçilerimiz, Biraz meşguliyet,bilgisayar değişimi hem de siteye erişimi kaybettiğim için (github mail erişimi) siteye yazı yazmak nasip..."
+  },
+  {
+    "id": 934,
+    "title": "backgroundTaskHost.exe - Sistem Hatası",
+    "slug": "backgroundtaskhost-exe-sistem-hatasi",
+    "url": "https://bilisimkurdu.github.io/backgroundtaskhost-exe-sistem-hatasi/",
+    "date": "2022-03-31 11:42:17",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "lar, Bu yazımızda yoğun işlem sonrası bilgisayarın afallayıp backgroundTaskHost.exe \"Sistem bu uygulamada yığın tabanlı bir arabelleğin taştığını algıladı...."
+  },
+  {
+    "id": 924,
+    "title": "VMware OS X Monterey Screen Lag",
+    "slug": "vmware-os-x-monterey-screen-lag",
+    "url": "https://bilisimkurdu.github.io/vmware-os-x-monterey-screen-lag/",
+    "date": "2022-01-19 11:51:54",
+    "categories": [
+      "MacOS",
+      "Sanallaştırma"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz; Yeni yılınızı hayırlı olmasını dileyip her şeyin gönlünüzce olmasını temenni ederiz. Vmware Workstation üzerinden Mac OSX..."
+  },
+  {
+    "id": 900,
+    "title": "CPU ile mining nasıl yapılır?",
+    "slug": "cpu-ile-mining-nasil-yapilir",
+    "url": "https://bilisimkurdu.github.io/cpu-ile-mining-nasil-yapilir/",
+    "date": "2021-04-21 13:00:24",
+    "categories": [
+      "Bitcoin\\Altcoin"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda CPU ile nasıl mining yapılabileceği hususunda olacak. Hâliyle mining bitcoin ve alt coinlerin değerin artışı ile..."
+  },
+  {
+    "id": 889,
+    "title": "Xamarin Forms and Xamarin Android Android SDK is empty - no platforms or tools",
+    "slug": "xamarin-forms-and-xamarin-android-android-sdk-is-empty-no-platforms-or-tools",
+    "url": "https://bilisimkurdu.github.io/xamarin-forms-and-xamarin-android-android-sdk-is-empty-no-platforms-or-tools/",
+    "date": "2021-04-12 15:44:04",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz; Bu yazımızda Visual Studio Xamarin Forms Android SDK is empty - no platforms or tools yani Android SDK boş sayfa vermesi ile..."
+  },
+  {
+    "id": 856,
+    "title": "Bütün android cihazlarda root işlemi",
+    "slug": "butun-android-cihazlarda-root-islemi-marka-model-farketmez",
+    "url": "https://bilisimkurdu.github.io/butun-android-cihazlarda-root-islemi-marka-model-farketmez/",
+    "date": "2021-02-11 14:21:18",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda Marka Model farketmeksizin bütün android cihazlarınıza root işlemi nasıl yapılacağı hususnda olacak. Bunun için..."
+  },
+  {
+    "id": 851,
+    "title": "Flash Player çalıştırma 2021",
+    "slug": "flash-player-calistirma-2021",
+    "url": "https://bilisimkurdu.github.io/flash-player-calistirma-2021/",
+    "date": "2021-02-10 15:09:52",
+    "categories": [
+      "İnternet"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda Flash Player'ı browserlarda nasıl çalıştırılabileceğini anlatmaya çalışacağım.. (adsbygoogle = window.adsbygoogle ||..."
+  },
+  {
+    "id": 845,
+    "title": "Lineage OS CM File manager yüklemek",
+    "slug": "lineage-os-cm-file-manager-yuklemek",
+    "url": "https://bilisimkurdu.github.io/lineage-os-cm-file-manager-yuklemek/",
+    "date": "2021-02-06 16:33:24",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz. Bu yazımızda Cynogenmod OS kullanırken CM File Manager kullanırdık ama Linegeage OS ile birlikte yazılım kayboldu ve yüklemek..."
+  },
+  {
+    "id": 835,
+    "title": "Android telefon ve tabletlere OTG özelliği kazandırma",
+    "slug": "android-telefon-ve-tabletlere-otg-ozelligi-kazandirma",
+    "url": "https://bilisimkurdu.github.io/android-telefon-ve-tabletlere-otg-ozelligi-kazandirma/",
+    "date": "2020-10-08 16:39:23",
+    "categories": [
+      "Mobil",
+      "Donanım"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımız USB aygıtları görmemeyen cihazlarda nasıl USB aygıtlarını görebileceği hakkında olacak. Öncelikle USB Otg Checker..."
+  },
+  {
+    "id": 831,
+    "title": "Microsoft Office 2016 Connecting proxy server for office15client.microsoft.com",
+    "slug": "microsoft-office-2016-connecting-proxy-server-for-office15client-microsoft-com",
+    "url": "https://bilisimkurdu.github.io/microsoft-office-2016-connecting-proxy-server-for-office15client-microsoft-com/",
+    "date": "2020-08-24 13:16:16",
+    "categories": [
+      "Windows",
+      "Office"
+    ],
+    "excerpt": "Muhterem Ziyarerçilerimiz, Bu yazımda Microsoft Office 2016'da yaşanan Connecting proxy server for office15client.microsoft.com hatasından bahsedeceğim...."
+  },
+  {
+    "id": 823,
+    "title": "Microsoft Office Connecting proxy server for store.office.com",
+    "slug": "microsoft-office-connecting-proxy-server-for-store-office-com",
+    "url": "https://bilisimkurdu.github.io/microsoft-office-connecting-proxy-server-for-store-office-com/",
+    "date": "2020-08-24 13:06:33",
+    "categories": [
+      "Windows",
+      "Office"
+    ],
+    "excerpt": "Muhterem Ziyarerçilerimiz, Bu yazımda Microsoft Office 2013 ve 2016'da yaşanan Connecting proxy server for store.office.com hatasından bahsedeceğim. Hata..."
+  },
+  {
+    "id": 826,
+    "title": "Bir Program Windows Güvenlik Duvarı ile Nasıl Engellenir?",
+    "slug": "bir-program-windows-guvenlik-duvari-ile-nasil-engellenir",
+    "url": "https://bilisimkurdu.github.io/bir-program-windows-guvenlik-duvari-ile-nasil-engellenir/",
+    "date": "2020-08-24 12:43:51",
+    "categories": [
+      "Windows"
+    ],
+    "excerpt": "Muhrerem Ziyaretçilerimiz, Bu yazımızda güvenlik duvarında bir program nasıl engelleneceği hususunda olacak. Başlat Tuşu -> Denetim Masası (Control Panel)..."
+  },
+  {
+    "id": 811,
+    "title": ".NET Core EF ile MYSQL veritabanı işlemleri",
+    "slug": "net-core-ef-ile-mysql-veritabani-islemleri",
+    "url": "https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/",
+    "date": "2020-06-24 10:14:48",
+    "categories": [
+      "Programlama",
+      "SQL",
+      "ADO.NET",
+      "C#",
+      "MYSQL"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımda .NET Core projesi üzerinden Entity Framework ile MYSQL veritabanı ile işlem yapmayı anlatmaya çalışacağım. Proje..."
+  },
+  {
+    "id": 807,
+    "title": "ASP.NET Core Uygulamasını Heroku ile Ücretsiz Yayınlamak",
+    "slug": "asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak",
+    "url": "https://bilisimkurdu.github.io/asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak/",
+    "date": "2020-06-24 08:30:00",
+    "categories": [
+      "İnternet",
+      "Programlama",
+      "Windows",
+      "C#",
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımda Heroku ile .NET CORE Web uygulamasına nasıl yayımlanacağını anlatmaya çalışacağım. Visual Studio üzerinden..."
+  },
+  {
+    "id": 794,
+    "title": "Laptop açılmaya çalışıldığında tepki vermiyor.",
+    "slug": "laptop-acilmaya-calisildiginda-tepki-vermiyor",
+    "url": "https://bilisimkurdu.github.io/laptop-acilmaya-calisildiginda-tepki-vermiyor/",
+    "date": "2020-04-18 16:07:29",
+    "categories": [
+      "PC",
+      "Donanım"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Eğer bilgisayarınızın adaptörü sağlam olup açılmıyorsa sebepleri ve çözümleri şunlardır. Not : Eğer bilgisayarınızın garantisi..."
+  },
+  {
+    "id": 785,
+    "title": "Android Güncellemesinde yeni dönem 2020",
+    "slug": "android-guncellemesinde-yeni-donem-2020",
+    "url": "https://bilisimkurdu.github.io/android-guncellemesinde-yeni-donem-2020/",
+    "date": "2020-04-13 12:49:05",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Google Android 11 sürümünden itibaren güncelleme işlemlerini kolaylaştıracak. Android güncellemelerini yüklerken cihazı kullanmanıza izin verecek. Google'ın..."
+  },
+  {
+    "id": 780,
+    "title": "Bluetooth aygıtları Windows 7 çalıştıran bir bilgisayarda düzgün çalışmıyor",
+    "slug": "bluetooth-aygitlari-windows-7-calistiran-bir-bilgisayarda-duzgun-calismiyor",
+    "url": "https://bilisimkurdu.github.io/bluetooth-aygitlari-windows-7-calistiran-bir-bilgisayarda-duzgun-calismiyor/",
+    "date": "2020-04-10 11:48:14",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda Bluetooth aygıtları Windows 7 çalıştıran bir bilgisayarda düzgün çalışmaması ile ilişkin olacak. Windows 7 kurulu..."
+  },
+  {
+    "id": 773,
+    "title": "Google Photos stopped - 2020",
+    "slug": "google-photos-stopped-2020",
+    "url": "https://bilisimkurdu.github.io/google-photos-stopped-2020/",
+    "date": "2020-04-05 12:49:38",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda Google \"Fotoğraflar durdu\" hatasının çözülmesiyle ilgili olup daha rahat anlaşılabilmesi adına video içeriği olarak..."
+  },
+  {
+    "id": 771,
+    "title": "Windows 10 İnternet bağlantı problemi 2020",
+    "slug": "windows-10-internet-baglanti-problemi-2020",
+    "url": "https://bilisimkurdu.github.io/windows-10-internet-baglanti-problemi-2020/",
+    "date": "2020-04-03 12:25:19",
+    "categories": [
+      "İnternet",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda bahsedeceğimiz konu Windows 10 son gelen güncellemelerden sonra yaşanan internet bağlantı sorununa değineceğiz...."
+  },
+  {
+    "id": 860,
+    "title": "WSL GUI",
+    "slug": "wsl-gui",
+    "url": "https://bilisimkurdu.github.io/wsl-gui/",
+    "date": "2020-04-01 19:48:21",
+    "categories": [
+      "Windows",
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda WSL kurulu olan bilgisayarda GUI gerektiren Linux uygulamalarını nasıl çalıştırılacağını anlatmaya çalışacağım. WSL..."
+  },
+  {
+    "id": 756,
+    "title": "WSL (Linux için Windows Alt Sistemi) kurulumu",
+    "slug": "wsl-kurulumu",
+    "url": "https://bilisimkurdu.github.io/wsl-kurulumu/",
+    "date": "2020-04-01 19:25:51",
+    "categories": [
+      "Windows",
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda WSL (Linux için Windows Alt Sistemi) kurulumunu işleyeceğiz. WSL, Sanal makine veya dual boota gerek olmadan Windows..."
+  },
+  {
+    "id": 738,
+    "title": "Android cihazlarda OEM kilidi açmak",
+    "slug": "android-cihazlarda-oem-kilidi-acmak",
+    "url": "https://bilisimkurdu.github.io/android-cihazlarda-oem-kilidi-acmak/",
+    "date": "2020-03-29 12:15:50",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Değerli Ziyaretçilerimiz, Bu yazımızda android cihazların OEM kilidinin kaldırılmasıyla ilişkin olacak. Ayarlar --> Telefon Hakkında --> Derleme numarasına..."
+  },
+  {
+    "id": 731,
+    "title": "Ekran kartı sürücüsü güncelleme",
+    "slug": "ekran-karti-surucusunu-guncelleme",
+    "url": "https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/",
+    "date": "2020-03-28 17:21:19",
+    "categories": [
+      "PC",
+      "Windows",
+      "Donanım"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımızda Windows üzerinde bütün ekran katların sürücülerin nasıl güncelleneceği hususunda olup daha rahat anlaşılabilmesi..."
+  },
+  {
+    "id": 727,
+    "title": "Windows 7 Visual Studio kurulmuyor.",
+    "slug": "windows-7-visual-studio-kurulmuyor",
+    "url": "https://bilisimkurdu.github.io/windows-7-visual-studio-kurulmuyor/",
+    "date": "2020-03-28 16:16:14",
+    "categories": [
+      "Genel",
+      "PC",
+      "Programlama",
+      "Unity",
+      "Windows",
+      "C#"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazım Visual Studio 2017-2019 sürümleri kurulurken veya güncellenirken Installer güncellemesinden sonra açılmasıyla ilişkin..."
+  },
+  {
+    "id": 719,
+    "title": "Enable nested virtualization on Google Cloud",
+    "slug": "enable-nested-virtualization-on-google-cloud",
+    "url": "https://bilisimkurdu.github.io/enable-nested-virtualization-on-google-cloud/",
+    "date": "2020-03-26 13:59:16",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımda Google Cloud üzerinden Nested virtualization (iç içe sanallaştırma) aktifleştirme üzerine olacak. Bilindiği üzere..."
+  },
+  {
+    "id": 711,
+    "title": "Ubuntu,Debian ve debian tabanlı sunuculara VNCServer kurulumu",
+    "slug": "ubuntu-debian-ve-debian-tabanli-sunuculara-vncserver-kurulumu",
+    "url": "https://bilisimkurdu.github.io/ubuntu-debian-ve-debian-tabanli-sunuculara-vncserver-kurulumu/",
+    "date": "2020-03-26 13:02:15",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Ubuntu Server Debian tabanlı server işletim sistemlerine sahip sunuculara TightVNC sunucusu nasıl kurulacağını..."
+  },
+  {
+    "id": 703,
+    "title": "The $(TargetFrameworkVersion) for App1.Android (v4.4) is less than the minimum required",
+    "slug": "the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required",
+    "url": "https://bilisimkurdu.github.io/the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required/",
+    "date": "2020-02-18 11:39:53",
+    "categories": [
+      "Programlama",
+      "C#",
+      "Mobil"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda xamarin uyguluma mininum gerekliliği ayarlanıp test edilmeye kalkışıldığında alınan hatalardan birinden bahsedeceğim. \"The..."
+  },
+  {
+    "id": 698,
+    "title": "Xampp Xdebug yükleme",
+    "slug": "xampp-xdebug-yukleme",
+    "url": "https://bilisimkurdu.github.io/xampp-xdebug-yukleme/",
+    "date": "2020-02-13 11:52:02",
+    "categories": [
+      "Programlama",
+      "PHP"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Xampp kurulu bilgisayara PHP eklentilerinden biri olan Xdebug nasıl yükleneceği üzere olacak. Xdebug eklentisi bilindiği..."
+  },
+  {
+    "id": 694,
+    "title": "Required Privilege Is Not Held By The Client Error",
+    "slug": "required-privilege-is-not-held-by-the-client-error",
+    "url": "https://bilisimkurdu.github.io/required-privilege-is-not-held-by-the-client-error/",
+    "date": "2020-02-13 11:49:38",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda \"0x80070522\" hata kodu ile anılan \" Required Privilege Is Not Held By The Client Error\" hatasının çözümü ile ilgili..."
+  },
+  {
+    "id": 691,
+    "title": "Windows güncelleme hata kodları",
+    "slug": "windows-guncelleme-hata-kodlari",
+    "url": "https://bilisimkurdu.github.io/windows-guncelleme-hata-kodlari/",
+    "date": "2020-02-13 11:10:28",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Windows güncellemelerinde alınan hata kodlarından bahsedeceğim. Windows güncellemelerinde güncelleme sırasında veya Event..."
+  },
+  {
+    "id": 686,
+    "title": "Temel ve dinamik diskler arasındaki farklar.",
+    "slug": "temel-ve-dinamik-diskler-arasindaki-farklar",
+    "url": "https://bilisimkurdu.github.io/temel-ve-dinamik-diskler-arasindaki-farklar/",
+    "date": "2020-01-15 14:03:43",
+    "categories": [
+      "PC",
+      "Donanım"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Temel ve dinamik diskler arasındaki farklar hususunda olacak. Dİsklerin dinamikliği veya temel birimde oluşu diskle..."
+  },
+  {
+    "id": 670,
+    "title": "Gboard durduruldu",
+    "slug": "gboard-durduruldu",
+    "url": "https://bilisimkurdu.github.io/gboard-durduruldu/",
+    "date": "2019-12-19 11:51:50",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımızda Gboard durduruldu hatasıyla ilişkin olacak. Gboard 16\\12\\2019'da gelen güncelleme sonrası \"Gboard sürekli olarak..."
+  },
+  {
+    "id": 666,
+    "title": "Kali Linux şifre sıfırlama",
+    "slug": "kali-linux-sifre-sifirlama",
+    "url": "https://bilisimkurdu.github.io/kali-linux-sifre-sifirlama/",
+    "date": "2019-12-17 16:06:07",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Kali linux'da nasıl şifre sıfırlandığı hususunda olacak. Bilgisayarı yeniden başlattığınızda F10'a tuşuna basılı tutarak..."
+  },
+  {
+    "id": 663,
+    "title": "Ubuntu şifresi sıfırlama",
+    "slug": "ubuntu-sifresi-sifirlama",
+    "url": "https://bilisimkurdu.github.io/ubuntu-sifresi-sifirlama/",
+    "date": "2019-12-17 15:53:02",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Ubuntuda unutulan şifrenin sıfırlanması hakkında olacak. Öncelikle Ubuntu kurulu bilgisayarınızı yeniden başlatın...."
+  },
+  {
+    "id": 654,
+    "title": "Debian tabanlı işletim sistemlerinde depolarda bulunmayan paketleri yüklemek",
+    "slug": "debian-tabanli-isletim-sistemlerinde-eksik-paketi-yuklemek",
+    "url": "https://bilisimkurdu.github.io/debian-tabanli-isletim-sistemlerinde-eksik-paketi-yuklemek/",
+    "date": "2019-11-28 14:47:00",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda debian tabanlı işletim sistemlerinin depolarında bulunmayan eksik paketlerin yüklenmesiyle ilişkin olacak. Eksik paketler..."
+  },
+  {
+    "id": 650,
+    "title": "Birden fazla işletim sistemi kurulan bilgisayarda grub rescue açılmama sorunu",
+    "slug": "birden-fazla-isletim-sistemi-kurulan-bilgisayarda-grub-rescue-acilmama-sorunu",
+    "url": "https://bilisimkurdu.github.io/birden-fazla-isletim-sistemi-kurulan-bilgisayarda-grub-rescue-acilmama-sorunu/",
+    "date": "2019-11-28 14:24:05",
+    "categories": [
+      "Windows",
+      "Linux"
+    ],
+    "excerpt": "muhterem ziyaretçiler, Bu yazımda birden fazla işletim sistemi kurulan bilgisayarlarda işletim sistemi açılmama probleminin çözümü üzerinde duracağız. (grub..."
+  },
+  {
+    "id": 646,
+    "title": "Android cihazlarda Bootable USB oluşturma",
+    "slug": "android-cihazlarda-bootable-usb-olusturma",
+    "url": "https://bilisimkurdu.github.io/android-cihazlarda-bootable-usb-olusturma/",
+    "date": "2019-11-20 12:47:03",
+    "categories": [
+      "Windows",
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda bilgisayar yoksa yahut bilgisayarınızda işletim sistemi kurulmamış veya işletim sisteminiz çökmüşse bir yolu var...."
+  },
+  {
+    "id": 628,
+    "title": "MonoDevelop Error: NuGet packages must be restored before compiling. Missing the NuGet MSBuild targets required for compilation. NuGet MSBuild targets are created when NuGet packages are restored.",
+    "slug": "monodevelop-error-nuget-packages-must-be-restored-before-compiling-missing-the-nuget-msbuild-targets-required-for-compilation-nuget-msbuild-targets-are-created-when-nuget-packages-are-restored",
+    "url": "https://bilisimkurdu.github.io/monodevelop-error-nuget-packages-must-be-restored-before-compiling-missing-the-nuget-msbuild-targets-required-for-compilation-nuget-msbuild-targets-are-created-when-nuget-packages-are-restored/",
+    "date": "2019-11-07 14:33:24",
+    "categories": [
+      "C#",
+      "Linux"
+    ],
+    "excerpt": "Muhtrerem Ziyaretçiler, Bu yazımda bir hatanın çözümü hakkında olacak. MonoDevelop ile ASP.NET\\MVC \\CORE uygulamaları geliştirken \"Error: Derlemeden önce..."
+  },
+  {
+    "id": 583,
+    "title": "deb paketi yüklenirken \"paketi işlenirken sorun yaşandı (--install)\"",
+    "slug": "deb-paketi-yuklenirken-paketi-islenirken-sorun-yasandi-install",
+    "url": "https://bilisimkurdu.github.io/deb-paketi-yuklenirken-paketi-islenirken-sorun-yasandi-install/",
+    "date": "2019-10-07 16:39:20",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, .deb uzantılı paketleri yüklerken bazı problemler meydana gelmektedir. Bu yazımda da yaşanan sorunların birinden bahsedeceğim. paketi..."
+  },
+  {
+    "id": 578,
+    "title": "Intel HAXM installation error - This computer does not support Intel Virtualization Technology",
+    "slug": "intel-haxm-installation-error-this-computer-does-not-support-intel-virtualization-technology",
+    "url": "https://bilisimkurdu.github.io/intel-haxm-installation-error-this-computer-does-not-support-intel-virtualization-technology/",
+    "date": "2019-10-04 10:48:00",
+    "categories": [
+      "Mobil",
+      "PC",
+      "Programlama",
+      "Windows",
+      "İşlemci",
+      "Mobil",
+      "Intel"
+    ],
+    "excerpt": "Bu yazımda Intel HAXM yüklenirken \"Intel HAXM installation error - This computer does not support Intel Virtualization Technology\" hatasının çözümü..."
+  },
+  {
+    "id": 574,
+    "title": "MonoDevelop Derleme için gerekli olan NuGet MSBuild hedefleri eksik.",
+    "slug": "monodevelop-derleme-icin-gerekli-olan-nuget-msbuild-hedefleri-eksik",
+    "url": "https://bilisimkurdu.github.io/monodevelop-derleme-icin-gerekli-olan-nuget-msbuild-hedefleri-eksik/",
+    "date": "2019-09-26 09:24:40",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda MonoDevelop ASP.NET MVC Core projesi açılırken \"Derlemeden önce NuGet paketlerinin geri yüklenmesi gerekiyor. Derleme için..."
+  },
+  {
+    "id": 543,
+    "title": "OEM Kilidi nedir? (Android)",
+    "slug": "oem-kilidi-nedir-android",
+    "url": "https://bilisimkurdu.github.io/oem-kilidi-nedir-android/",
+    "date": "2019-09-10 14:36:40",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımds Android 5.0 sürümünden sonra kazanılan OEM kilidinden bahsedeceğim. OEM kilidi, üçüncü kişilerin telefono ele geçirip..."
+  },
+  {
+    "id": 492,
+    "title": "sudo dolphin:Executing Dolphin as root is not possible.",
+    "slug": "sudo-dolphinexecuting-dolphin-as-root-is-not-possible",
+    "url": "https://bilisimkurdu.github.io/sudo-dolphinexecuting-dolphin-as-root-is-not-possible/",
+    "date": "2019-08-07 13:46:53",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda sudo dolphin komutu uygulanırken Executing Dolphin as root is not possible. hatasıyla ilişkin olacak. Bu hata KDE..."
+  },
+  {
+    "id": 489,
+    "title": "Ubuntu systemd-udevd yoğun CPU kullanımı",
+    "slug": "ubuntu-systemd-udevd-yogun-cpu-kullanimi",
+    "url": "https://bilisimkurdu.github.io/ubuntu-systemd-udevd-yogun-cpu-kullanimi/",
+    "date": "2019-08-07 13:32:11",
+    "categories": [
+      "Linux"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımda başlıkta belirtilen Ubuntu sistemlerinde systemd-udevd uygulamasının yüksek oranda CPU kullanımı ile ilişkin olacak...."
+  },
+  {
+    "id": 485,
+    "title": "Linux Unity yükleme",
+    "slug": "linux-unity-yukleme",
+    "url": "https://bilisimkurdu.github.io/linux-unity-yukleme/",
+    "date": "2019-07-30 16:57:14",
+    "categories": [
+      "Programlama",
+      "Unity",
+      "Linux"
+    ],
+    "excerpt": "Bu yazımda linux bilgisayarlarında Unity nasıl yükleneceği konusuna değineceğim. https://forum.unity.com/threads/unity-hub-v2-0-0-release.677485/ adresinden..."
+  },
+  {
+    "id": 481,
+    "title": "MonoDevelop Error MSB4018: \"GenerateDepsFile\" görevi beklenmedik biçimde başarısız oldu.",
+    "slug": "monodevelop-error-msb4018-generatedepsfile-gorevi-beklenmedik-bicimde-basarisiz-oldu",
+    "url": "https://bilisimkurdu.github.io/monodevelop-error-msb4018-generatedepsfile-gorevi-beklenmedik-bicimde-basarisiz-oldu/",
+    "date": "2019-07-16 16:55:04",
+    "categories": [
+      "İnternet",
+      "Programlama",
+      "C#",
+      "Linux"
+    ],
+    "excerpt": "Muhtererem Ziyeretçiler, Bu yazımda Linux MonoDevelop .NET Core Web uygulaması derlenirken MonoDevelop Error MSB4018: \"GenerateDepsFile\" görevi beklenmedik..."
+  },
+  {
+    "id": 476,
+    "title": "MonoDevelop (Linux) ASP.NET sunucusu başlatılamadı",
+    "slug": "monodevelop-linux-asp-net-sunucusu-baslatilamadi",
+    "url": "https://bilisimkurdu.github.io/monodevelop-linux-asp-net-sunucusu-baslatilamadi/",
+    "date": "2019-07-12 16:21:06",
+    "categories": [
+      "İnternet",
+      "Programlama",
+      "C#",
+      "Linux"
+    ],
+    "excerpt": "Merthaba Arkadaşlar, Bu yazımda Linux üzerinden ASP.NET sunucusu başlatılamadı hatasının çözümünden bahsedeceğim. Eğer bilgisayarlarınızda MonoDevelop..."
+  },
+  {
+    "id": 473,
+    "title": "MonoDevelop 7 ASP.NET MVC Core projesi desteklenmeme",
+    "slug": "monodevelop-7-asp-net-mvc-core-projesi-desteklenmeme",
+    "url": "https://bilisimkurdu.github.io/monodevelop-7-asp-net-mvc-core-projesi-desteklenmeme/",
+    "date": "2019-07-12 16:05:56",
+    "categories": [
+      "Programlama",
+      "C#",
+      "Linux"
+    ],
+    "excerpt": "Meşguliyetimden ötürü uzun zamandır beri yayımlayamıyordum şimdi nasip oldu. Bu yazımda Linux üzerinden .NET uygulama geliştirmeye yarayan MonoDevelop..."
+  },
+  {
+    "id": 464,
+    "title": "Cannot save'...Models\\Model1.edmx': Could not load file or assembly ...",
+    "slug": "cannot-save-modelsmodel1-edmx-could-not-load-file-or-assembly",
+    "url": "https://bilisimkurdu.github.io/cannot-save-modelsmodel1-edmx-could-not-load-file-or-assembly/",
+    "date": "2019-05-03 21:38:21",
+    "categories": [
+      "Genel",
+      "Programlama",
+      "SQL",
+      "ADO.NET",
+      "C#",
+      "MSSQL",
+      "MYSQL"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Visual Studio ile çalışırken zaman zaman aldığımız bir hata üzerine olacak. Model klasörüne oluşturulan EntitiyFramework..."
+  },
+  {
+    "id": 460,
+    "title": "Microsoft Free eBook Giveaway",
+    "slug": "microsoft-free-ebook-giveaway",
+    "url": "https://bilisimkurdu.github.io/microsoft-free-ebook-giveaway/",
+    "date": "2019-04-16 22:49:02",
+    "categories": [
+      "Programlama",
+      "SQL",
+      "Windows",
+      "C#"
+    ],
+    "excerpt": "30 Nisan'da Microsoft MVA programı sona erecek olup, MVA servisiyle sunduğu ücretsiz e-book kaynaklara erişim kapanacaktır. Ücretsiz e kitaplara aşağıdaki..."
+  },
+  {
+    "id": 454,
+    "title": "C# RSS Reader UTF-8 problemi",
+    "slug": "c-sharp-rss-reader-utf-8-problemi",
+    "url": "https://bilisimkurdu.github.io/c-sharp-rss-reader-utf-8-problemi/",
+    "date": "2019-04-08 23:09:41",
+    "categories": [
+      "Programlama",
+      "C#"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda RSS Data çekerken bazı harflerin (ş,ü,ö,İ,ğ,ı,ç) tam olarak görünmemesi hakkında olacak. Eğer RSS dosyasını aşağıdaki gibi..."
+  },
+  {
+    "id": 451,
+    "title": "MySQL for Visual Studio guid error",
+    "slug": "mysql-for-visual-studio-guid-error",
+    "url": "https://bilisimkurdu.github.io/mysql-for-visual-studio-guid-error/",
+    "date": "2019-03-21 23:19:35",
+    "categories": [
+      "Programlama",
+      "ADO.NET",
+      "C#",
+      "MYSQL"
+    ],
+    "excerpt": "Muhterem Dostlar, Bu yazımda MySQL for Visual Studio ile veritabanına bağlanırken alınan guid hatasının çözümünü anlatacağım. Hata iletisi: Çözümü : Yeni..."
+  },
+  {
+    "id": 445,
+    "title": "The devenv /updateconfiguration command may have failed",
+    "slug": "the-devenv-update-configuration-command-may-have-failed",
+    "url": "https://bilisimkurdu.github.io/the-devenv-update-configuration-command-may-have-failed/",
+    "date": "2019-03-21 22:52:25",
+    "categories": [
+      "Programlama",
+      "SQL",
+      "ADO.NET",
+      "C#",
+      "MYSQL"
+    ],
+    "excerpt": "Bu yazımda MYSQL for Visual Studio kurulurken programın vermiş olduğu hatanın çözümü anlatacağım. Hata iletisi : İlk Çözüm yöntemi..."
+  },
+  {
+    "id": 442,
+    "title": "Entity Framework'ü MYSQL'de kullanmak",
+    "slug": "entity-frameworku-mysqlde-kullanmak",
+    "url": "https://bilisimkurdu.github.io/entity-frameworku-mysqlde-kullanmak/",
+    "date": "2019-03-21 22:13:07",
+    "categories": [
+      "Programlama",
+      "SQL",
+      "ADO.NET",
+      "C#",
+      "MYSQL"
+    ],
+    "excerpt": "Bu yazımda Entity Framework'ü MYSQL'de kullanmayı anlatacağım. Öncelikle MYSQL for Visual Studio ve MYSQL Connector/NET bilgisayarımızda yüklü olması..."
+  },
+  {
+    "id": 438,
+    "title": "C# Entity Framework üzerinden \"Select\" ve \"Like\" deyimleri",
+    "slug": "c-entity-framework-uzerinden-select-ve-like-deyimleri",
+    "url": "https://bilisimkurdu.github.io/c-entity-framework-uzerinden-select-ve-like-deyimleri/",
+    "date": "2019-03-13 22:20:13",
+    "categories": [
+      "Programlama",
+      "SQL",
+      "ADO.NET",
+      "C#"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda C# Entity Framework üzerinden birtakım sorguları yapılması üzerinden duracağım. Bildiğiniz üzere C# derslerini Youtube..."
+  },
+  {
+    "id": 435,
+    "title": "Windows 10 1803 dil paketleri",
+    "slug": "windows-10-1803-dil-paketleri",
+    "url": "https://bilisimkurdu.github.io/windows-10-1803-dil-paketleri/",
+    "date": "2019-03-13 21:38:42",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz, Bu yazımda Windows 10 dil paketlerin nasıl temin edilip yüklenecceği konusunda duracağım. Öncelikle linkleri verelim; Language..."
+  },
+  {
+    "id": 427,
+    "title": "Hadi bilgi yarışması Android uygulamasında donması\\kasması",
+    "slug": "hadi-bilgi-yarismasi-android-uygulamasinda-donmasikasmasi",
+    "url": "https://bilisimkurdu.github.io/hadi-bilgi-yarismasi-android-uygulamasinda-donmasikasmasi/",
+    "date": "2019-03-05 18:56:06",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Hadi gibi uygulamalarda telefonun teknik özellikleri hem de boşta RAM oranı ve internet hızınız yeterliyken telefonun..."
+  },
+  {
+    "id": 424,
+    "title": "The .NET Core SDK is installed in multiple locations. Only templates from the SDK(s) installed at ... hatasının çözümü",
+    "slug": "the-net-core-sdk-is-installed-in-multiple-locations-only-templates-from-the-sdks-installed-at-hatasinin-cozumu",
+    "url": "https://bilisimkurdu.github.io/the-net-core-sdk-is-installed-in-multiple-locations-only-templates-from-the-sdks-installed-at-hatasinin-cozumu/",
+    "date": "2019-03-04 21:46:49",
+    "categories": [
+      "Programlama"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazıma başlıkta belirtilen hatanın çözümü konusu olacak. Bu hata Visual Studio 2017 sürümlerinde ASP:NET Core manuel olarak..."
+  },
+  {
+    "id": 420,
+    "title": "\"Güç Planı Bilgileriniz Kullanılamıyor. Erişim Engellendi.\"",
+    "slug": "guc-plani-bilgileriniz-kullanilamiyor-erisim-engellendi",
+    "url": "https://bilisimkurdu.github.io/guc-plani-bilgileriniz-kullanilamiyor-erisim-engellendi/",
+    "date": "2019-03-01 19:54:34",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem Ziyaretçiler, Bu yazımda Denetim Masasından güç ayarları değiştirirken alınan Güç Planı Bilgileriniz Kullanılamıyor. Erişim Engellendi. hatasının..."
+  },
+  {
+    "id": 417,
+    "title": "VMware Workstation Linux virtual machine not working sharing folder",
+    "slug": "vmware-workstation-linux-virtual-machine-not-working-sharing-folder",
+    "url": "https://bilisimkurdu.github.io/vmware-workstation-linux-virtual-machine-not-working-sharing-folder/",
+    "date": "2019-02-27 20:40:29",
+    "categories": [
+      "Genel",
+      "Linux"
+    ],
+    "excerpt": "lar Muhterem Ziyaretçiler, Bu yazımda VMware Workstation ile oluşturulan linux sanal makinelerde klasör paylaşımı problemini çözümü konusunda yöntemleri..."
+  },
+  {
+    "id": 394,
+    "title": "Linux tabanlı işletim sistemlerinde VMware tool yükleme",
+    "slug": "linux-tabanli-isletim-sistemlerinde-vmware-tool-yukleme",
+    "url": "https://bilisimkurdu.github.io/linux-tabanli-isletim-sistemlerinde-vmware-tool-yukleme/",
+    "date": "2019-02-25 12:03:29",
+    "categories": [
+      "PC",
+      "Linux"
+    ],
+    "excerpt": "Muhtarem ziyaretçilerimiz, Bu yazımda bilinen bütün Linux sürümlerinde VMware tool paketlerini yüklemeyi anlamaya çalışacağım. Aşağıdaki komutları..."
+  },
+  {
+    "id": 386,
+    "title": "Ubuntu'ya VMware tool yükleme",
+    "slug": "ubuntuya-wmare-tool-yukleme",
+    "url": "https://bilisimkurdu.github.io/ubuntuya-wmare-tool-yukleme/",
+    "date": "2019-02-23 19:19:41",
+    "categories": [
+      "PC",
+      "Linux"
+    ],
+    "excerpt": "Bu yazımda en basit şekliyle VMware Tool yüklemeyi anlatacağım. Wmare Tool VMware sanal makine yazılımıdır. Sanal Makine; mevcut işletim sistemi üzerinden..."
+  },
+  {
+    "id": 382,
+    "title": "Mobil Cihazla Smart TV bağlantı problemi",
+    "slug": "mobil-cihazla-smart-tv-baglanti-problemi",
+    "url": "https://bilisimkurdu.github.io/mobil-cihazla-smart-tv-baglanti-problemi/",
+    "date": "2019-01-07 23:41:31",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem ziyaretçiler, En başında yeni yılın bütün insanlık için hayırlı olmasını temenni eder, neşeli bir yıl olmasını temenni ederim. Telefonların..."
+  },
+  {
+    "id": 377,
+    "title": "BlueStacks 4 Motor başlatılamadı hatası",
+    "slug": "bluestacks-4-motor-baslatilamadi-hatasi",
+    "url": "https://bilisimkurdu.github.io/bluestacks-4-motor-baslatilamadi-hatasi/",
+    "date": "2018-11-28 23:30:36",
+    "categories": [
+      "PC",
+      "Donanım"
+    ],
+    "excerpt": "Muhterem ziyaretçiler, Bugün BlueStacks (Windows Android Sanal Makine yazılımı)’nın “ Motor başlatılamadı hatası”nı çözüme kavuşturmanın ipuçlarını..."
+  },
+  {
+    "id": 374,
+    "title": "Windows 10 Cortana devre dışı bırakma",
+    "slug": "windows-10-cortana-devre-disi-birakma",
+    "url": "https://bilisimkurdu.github.io/windows-10-cortana-devre-disi-birakma/",
+    "date": "2018-11-20 23:29:01",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Muhterem ziyaretçilerimiz, Bugün Windows 10 Cortana disable (devre dışı bırakacağımızı) nasıl edileceğini anlatacağım. Bilindiği üzere Cortana Microsoft’un..."
+  },
+  {
+    "id": 365,
+    "title": "Windows 10 version 1803 varsayılan klavye dil ayarları",
+    "slug": "windows-10-version-1803-varsayilan-klavye-dil-ayarlari",
+    "url": "https://bilisimkurdu.github.io/windows-10-version-1803-varsayilan-klavye-dil-ayarlari/",
+    "date": "2018-10-23 10:34:31",
+    "categories": [
+      "PC",
+      "Windows"
+    ],
+    "excerpt": "Windows 10'u güncelleyip dil paketi yüklediyseniz ve display olarak ayarladığınız dili değiştirmek istemiyorsanız; Ayarlar -> Dil ve Bölgeler -> Varsayılan..."
+  },
+  {
+    "id": 362,
+    "title": "Microsoft'tan güncelleme müjdesi",
+    "slug": "microsofttan-guncelleme-mujdesi",
+    "url": "https://bilisimkurdu.github.io/microsofttan-guncelleme-mujdesi/",
+    "date": "2018-10-21 18:05:53",
+    "categories": [
+      "PC",
+      "Windows",
+      "Donanım",
+      "İşlemci",
+      "Intel"
+    ],
+    "excerpt": "Microsoft Intel işlemcilerde bulunan Spectre ve Meltdown açıkları için yayımlanan yamalardan dolayı oluşan performans kaybı giderilecek. Bazı firmalar..."
+  },
+  {
+    "id": 355,
+    "title": "ZTE Handset software update tool yazılımı \"Failed to detect network\" hatası",
+    "slug": "zte-handset-software-update-tool-failed-to-detect-network",
+    "url": "https://bilisimkurdu.github.io/zte-handset-software-update-tool-failed-to-detect-network/",
+    "date": "2018-09-16 23:23:50",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Zte ve türevi cihazların yazılım kurtarma aracı olan ZTE Handset software update tool yazılımının \"Failed to detect network\" hatasının sebebi yazılımın..."
+  },
+  {
+    "id": 346,
+    "title": "DAHA GÜZEL GELİYORUZ",
+    "slug": "daha-guzel-geliyoruz",
+    "url": "https://bilisimkurdu.github.io/daha-guzel-geliyoruz/",
+    "date": "2018-09-04 16:40:15",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Muhterem Ziyaretçilerimiz. Bilişim Kurdu gibi gerçekleştirdiğimiz projelerimizi birleştirerek projelerimizi daha kolay yönetimini sağlayıp başta güzel..."
+  },
+  {
+    "id": 298,
+    "title": "\"db-config-ini.php\" analizi",
+    "slug": "db-config-ini-php-analizi",
+    "url": "https://bilisimkurdu.github.io/db-config-ini-php-analizi/",
+    "date": "2018-06-11 17:02:32",
+    "categories": [
+      "İnternet",
+      "Wordpress"
+    ],
+    "excerpt": "lar, Bugün yapmış olduğum analizi paylaşmak istiyorum. Ama pek ayrıntılı analiz yapabilmiş değilim dikkatinizi çekmek isterim. USOM'u bilenler bilir ama..."
+  },
+  {
+    "id": 289,
+    "title": "Adblock yazılımların çalışma mantığı",
+    "slug": "adblock-yazilimlarin-calisma-mantigi",
+    "url": "https://bilisimkurdu.github.io/adblock-yazilimlarin-calisma-mantigi/",
+    "date": "2018-06-05 12:53:54",
+    "categories": [
+      "Genel",
+      "İnternet"
+    ],
+    "excerpt": "Muhterem ziyaretçiler, Bu yazımda Ablock eklentilerinin çalışma mantığı üzerine duracağız. Adblock eklentileri in çalışma mantığı antivirüs yazılımların..."
+  },
+  {
+    "id": 268,
+    "title": "Genel Programlama Mantığı - 3",
+    "slug": "genel-programlama-mantigi-3",
+    "url": "https://bilisimkurdu.github.io/genel-programlama-mantigi-3/",
+    "date": "2017-12-10 13:12:17",
+    "categories": [
+      "Programlama"
+    ],
+    "excerpt": "Bugün yazımda size programlama aşamalarını yazmaya çalışacağım. Nasıl bir ekip çalışması yapılırken, bilimsel araştırma yapılırken belli bir aşamaları varsa..."
+  },
+  {
+    "id": 247,
+    "title": "Genel Programlamlama Mantığı - 2",
+    "slug": "genel-programlamlama-mantigi-2",
+    "url": "https://bilisimkurdu.github.io/genel-programlamlama-mantigi-2/",
+    "date": "2017-10-23 19:55:11",
+    "categories": [
+      "Programlama"
+    ],
+    "excerpt": "bugün Genel Programlama Mantığının ikinci ve son yazım arzınızdadır :-) Bu yazımda akış şemasını göstereceğim. Akış şeması algoritmanın şekil bulmuş..."
+  },
+  {
+    "id": 235,
+    "title": "Genel Programlama Mantığı - 1",
+    "slug": "genel-programlama-mantigi-1",
+    "url": "https://bilisimkurdu.github.io/genel-programlama-mantigi-1/",
+    "date": "2017-10-20 23:39:36",
+    "categories": [
+      "Programlama"
+    ],
+    "excerpt": "bu yazımda programlama mantığını anlatmaya çalışacağım. Programlamada önce algoritmayı bilmek gerekmektedir. Algoritmayı, belli bir problemi çözüme..."
+  },
+  {
+    "id": 191,
+    "title": "Dünya Devi Microsoft'a Türkiye'de soruşturma açıldı",
+    "slug": "dunya-devi-microsofta-turkiyede-sorusturma-acildi",
+    "url": "https://bilisimkurdu.github.io/dunya-devi-microsofta-turkiyede-sorusturma-acildi/",
+    "date": "2017-07-14 11:39:58",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Rekabet Kurulu, dünya devi Microsoft hakkında soruşturma başlatıldığını duyurdu. Gerekçe ise, rekabeti ihlal suçlaması. Kurul açıklamasında şöyle denildi..."
+  },
+  {
+    "id": 188,
+    "title": "Riot Games'ten Türkiye'ye yatırım",
+    "slug": "riot-gamesten-turkiyeye-yatirim",
+    "url": "https://bilisimkurdu.github.io/riot-gamesten-turkiyeye-yatirim/",
+    "date": "2017-07-14 11:35:48",
+    "categories": [
+      "Genel",
+      "PC"
+    ],
+    "excerpt": "Los Angeles/California merkezli bir oyun yapım ve dağıtım şirketi olan Riot Games, League of Legends sunucusunu Türkiye’ye getirerek 10 milyon TL'lik..."
+  },
+  {
+    "id": 185,
+    "title": "Samsung'tan Dev Yatırım",
+    "slug": "samsungun-dev-yatirimi",
+    "url": "https://bilisimkurdu.github.io/samsungun-dev-yatirimi/",
+    "date": "2017-07-14 11:29:53",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Samsung, Güney Kore’deki yarı iletken üretim tesislerine 18 milyar dolarlık yeni bir yatırım yapabileceklerini duyurdu. Samsung Electronics Güney Kore’deki..."
+  },
+  {
+    "id": 178,
+    "title": "PARDUS 17 ÖN İNCELEME",
+    "slug": "pardus-17-on-inceleme",
+    "url": "https://bilisimkurdu.github.io/pardus-17-on-inceleme/",
+    "date": "2017-07-10 14:55:34",
+    "categories": [
+      "PC",
+      "Linux"
+    ],
+    "excerpt": "lar bugün yeni yazımla karşınızdayım. Pardus 17 sürüm hakkında inceleme yapıp sizinle paylaşmak istedim. Pardus kurulurken özelikle bootable usb ile..."
+  },
+  {
+    "id": 171,
+    "title": "MIUI TELEFONLARINA GLOBAL YAZILIM YÜKLEME",
+    "slug": "miui-telefonlarina-global-yazilim-yukleme",
+    "url": "https://bilisimkurdu.github.io/miui-telefonlarina-global-yazilim-yukleme/",
+    "date": "2017-07-03 16:09:16",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem ziyaretçilerimiz, Yazımda xiaomi telefonlarına yazılım yüklemeyi anlatmaya çalışacağım. Yazılım yükleme işlemini yapmak için bootloader işlemi..."
+  },
+  {
+    "id": 163,
+    "title": "Apple yeni garanti problemi",
+    "slug": "apple-yeni-garanti-problemi",
+    "url": "https://bilisimkurdu.github.io/apple-yeni-garanti-problemi/",
+    "date": "2017-06-08 12:11:30",
+    "categories": [
+      "Genel",
+      "Mobil",
+      "PC"
+    ],
+    "excerpt": "Apple, müşterilerinin kendi cihazlarını onarma hakkına sahip olmasından gerçekten hoşlanmıyor. Avustralya'nın tüketici gözlemcileri ise, Apple'ın kasten..."
+  },
+  {
+    "id": 134,
+    "title": "SQL SERVER LİNUX SİSTEME KURULUM (UBUNTU)",
+    "slug": "server-sisteme-kurulum-ubuntu",
+    "url": "https://bilisimkurdu.github.io/server-sisteme-kurulum-ubuntu/",
+    "date": "2017-05-02 13:32:42",
+    "categories": [
+      "PC",
+      "Programlama",
+      "SQL",
+      "Linux",
+      "MSSQL"
+    ],
+    "excerpt": "Sql server linux için de hazır nasıl olsa bizde bu nimetten faydanalım dedik :-) ve ubuntu sistemime kurmaya başladım. Öncelikle sudo apt-get install curl..."
+  },
+  {
+    "id": 130,
+    "title": "VPN GÜVENLİ Mİ?",
+    "slug": "vpn-guvenli-mi",
+    "url": "https://bilisimkurdu.github.io/vpn-guvenli-mi/",
+    "date": "2017-04-28 09:32:13",
+    "categories": [
+      "İnternet"
+    ],
+    "excerpt": "Malum vpn sisteminin güvenli olduğu hakkında bilgimizin olması aşikardır ama Vpn sistemlerinin güvenli olamayacağı kanaati de olabilir. Çünkü VPN olarak..."
+  },
+  {
+    "id": 120,
+    "title": "PARDUS'A MSSQL SERVER KURMA HAKKINDA KİŞİSEL TECRÜBEM",
+    "slug": "pardusa-msserver-setup-tecrubem",
+    "url": "https://bilisimkurdu.github.io/pardusa-msserver-setup-tecrubem/",
+    "date": "2017-04-27 15:40:20",
+    "categories": [
+      "PC",
+      "Programlama",
+      "SQL",
+      "MSSQL"
+    ],
+    "excerpt": "Muhterem ziyaretçiler, bugün aklımda Pardus sistemime Microsoft SQL Server kurmaya karar verdim ve sistemime Microsoft SQL Server kurmaya başladım. Şu..."
+  },
+  {
+    "id": 113,
+    "title": "DDR4 Ram ve Faydaları",
+    "slug": "ddr4-ram-faydalari",
+    "url": "https://bilisimkurdu.github.io/ddr4-ram-faydalari/",
+    "date": "2017-02-27 17:00:27",
+    "categories": [
+      "PC"
+    ],
+    "excerpt": "DDR4 RAM nedir? DDR4 SDRAM \"Çift veri hızlı, 4. Nesil senkronize ve dinamik Ram\" olarak geçiyor. Gerilimi azaltılmış, artan transfer oranları ve yüksek hızı..."
+  },
+  {
+    "id": 104,
+    "title": "CYANOGENMOD İSİM DEĞİŞTİRDİ",
+    "slug": "cyanogenmod-isim-degistirdi",
+    "url": "https://bilisimkurdu.github.io/cyanogenmod-isim-degistirdi/",
+    "date": "2017-02-23 16:01:02",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Muhterem ziyaretçiler, size daha önce cynogenmod hakkında yazdığım yazının devamını getirmeyi planladım ve bu acizane yazımla karşınızdayım. Bilindiği üzere..."
+  },
+  {
+    "id": 96,
+    "title": "CUSTOM ROMDAN STOCK ROMA GEÇİŞ",
+    "slug": "custom-romdan-gecis",
+    "url": "https://bilisimkurdu.github.io/custom-romdan-gecis/",
+    "date": "2017-02-14 09:32:46",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "lar, size bugünki yazımda custom rom(harici yazılım)dan stock rom(fabrika yazılımı)na geçişi anlatmaya çalışacağım. Stock Rom : Android cihazınızın üretici..."
+  },
+  {
+    "id": 87,
+    "title": "BEDAVA WİNDOWS 10 İÇİN SON ŞANS",
+    "slug": "bedava-windows10-icin-son-sans",
+    "url": "https://bilisimkurdu.github.io/bedava-windows10-icin-son-sans/",
+    "date": "2017-01-20 15:59:01",
+    "categories": [
+      "PC"
+    ],
+    "excerpt": "29 Temmuz 2016'da sona eren ücretsiz Windows 10'a geçiş için Microsoft'tan son defa fırsatını son defa sunuyor.Ama Windows 10'a geçiş sadece kurumsal..."
+  },
+  {
+    "id": 74,
+    "title": "ANDROİD CİHAZALARA GOOGLE PLAY DIŞINDA UYGULAMA YÜKLEME",
+    "slug": "cihazalara-disinda-uygulama",
+    "url": "https://bilisimkurdu.github.io/cihazalara-disinda-uygulama/",
+    "date": "2016-12-06 15:39:05",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "Android cihazlara google play dışında uygulama yükleme aşağıdaki videodadır. Eğer anlaşılmayan mesele olursa yorum atmayı unutmayınız."
+  },
+  {
+    "id": 57,
+    "title": ".NET FRAMWORK YÜKLEME",
+    "slug": "ne-framwork-yukleme",
+    "url": "https://bilisimkurdu.github.io/ne-framwork-yukleme/",
+    "date": "2016-12-03 09:41:57",
+    "categories": [
+      "PC"
+    ],
+    "excerpt": ".net framwork yükleme aşağıdaki videodadır. Eğer anlaşılmayan mesele olursa yorum atmayı unutmayınız."
+  },
+  {
+    "id": 47,
+    "title": "GALAXY TREND PLUS'A NOUGAT GELDİ",
+    "slug": "galaxy-trend-plus-nougat-cikti",
+    "url": "https://bilisimkurdu.github.io/galaxy-trend-plus-nougat-cikti/",
+    "date": "2016-11-17 13:45:15",
+    "categories": [
+      "Mobil"
+    ],
+    "excerpt": "2013 yılında çıkan ve Cynaganmod 11,12.1 ve 13 sürümlerinde cihaza uygun romları bulunan cihazın Android 7.0 Nougat sürümü çıkmıştır. Şu anda CM14 sürümünü..."
+  },
+  {
+    "id": 42,
+    "title": "300.000 KİŞİYE ÜCRETSİZ İNTERNET GELİYOR",
+    "slug": "300-000-kisiye-bedava-internet",
+    "url": "https://bilisimkurdu.github.io/300-000-kisiye-bedava-internet/",
+    "date": "2016-11-01 16:14:02",
+    "categories": [
+      "İnternet"
+    ],
+    "excerpt": "Aralık ayın sonunda 300.000 Türkiye Cumhuriyeti vatandaşın evine ücretsiz internet giriyor. İlk olarak 1 yıl önce duyurulan \"ücretsiz internet\" uygulaması..."
+  },
+  {
+    "id": 35,
+    "title": "YOUTUBE KANALIMIZ",
+    "slug": "youtube-kanalimiz",
+    "url": "https://bilisimkurdu.github.io/youtube-kanalimiz/",
+    "date": "2016-10-29 12:34:27",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Youtube kanalımız Bilişim Kurdu: https://www.youtube.com/channel/UCy3pdtWBHgUO7qgHZ83Yzjg Sitemizi ve kanalımızı ziyaret ettiğiniz için teşekkür ederiz."
+  },
+  {
+    "id": 6,
+    "title": "Hoş Geldiniz",
+    "slug": "hos-geldiniz",
+    "url": "https://bilisimkurdu.github.io/hos-geldiniz/",
+    "date": "2016-10-27 17:24:54",
+    "categories": [
+      "Genel"
+    ],
+    "excerpt": "Web sitemize hoş geldiniz. Biz elden geldiğimizde en güncel içeriği size sunmaya çalışacağız. Web sitemizde Programlama,haber,mobil ile ilgili gelişmeler ve..."
+  }
+]
