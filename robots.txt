@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /search_index.json
+
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-json/
+Disallow: /*?s=
+Disallow: /*?replytocom=
+
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+
+Sitemap: https://bilisimkurdu.github.io/sitemap.xml
+LLMs-Txt: https://bilisimkurdu.github.io/llms.txt
