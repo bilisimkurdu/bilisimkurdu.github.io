@@ -1,0 +1,88 @@
+.eskimo-iframe-outer {
+    max-width:600px;
+    display: block;
+}
+
+.eskimo-iframe {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.eskimo-iframe.Twitter {
+    padding-bottom: 0;
+    height: auto;
+    overflow: auto;
+}
+
+.eskimo-iframe iframe,
+.eskimo-iframe object,
+.eskimo-iframe embed,
+.eskimo-iframe video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: none;
+}
+
+.lead {
+    font-size:120% !important;
+}
+
+.text-primary {
+    color: #51cbce !important;
+}
+
+a.text-primary:hover,
+a.text-primary:focus {
+    color: #51cbce !important;
+}
+
+.text-success {
+    color: #6bd098 !important;
+}
+
+a.text-success:hover,
+a.text-success:focus {
+    color: #6bd098 !important;
+}
+
+.text-info {
+    color: #51cbce !important;
+}
+
+a.text-info:hover,
+a.text-info:focus {
+    color: #51cbce !important;
+}
+
+.text-warning {
+    color: #fbc658 !important;
+}
+
+a.text-warning:hover,
+a.text-warning:focus {
+    color: #fbc658 !important;
+}
+
+.text-danger {
+    color: #f5593d !important;
+}
+
+a.text-danger:hover,
+a.text-danger:focus {
+    color: #f5593d !important;
+}
+
+.text-light {
+    color: #ccc !important;
+}
+
+a.text-light:hover,
+a.text-light:focus {
+    color: #ccc !important;
+}

@@ -1,0 +1,169 @@
+.wp-block{
+    max-width:1100px;
+}
+.customize-control {
+    margin-bottom: 15px !important;
+    padding-bottom: 15px !important;
+    border-bottom: 1px solid #ddd !important;
+}
+
+.customize-control-kirki-custom h2 {
+  background:#fff;
+  padding:15px 12px;
+  margin:-15px -12px;
+  display:block;
+}
+
+.siteorigin-widget-form-main-eskimo-tabs-widget .wp-media-buttons,
+.siteorigin-widget-form-main-eskimo-accordion-widget .wp-media-buttons{
+  display:none !important;
+}
+
+.cmb2-wrap input[type="text"],
+.cmb2-wrap input[type="number"],
+.cmb2-wrap textarea {
+    width: 100% !important;
+}
+
+#setting-error-eskimo {
+    width: 100%;
+    padding: 0px;
+    display: block;
+}
+
+#setting-error-eskimo p {
+    padding: 20px;
+}
+
+#eskimo-delete-social {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin-top: -28px;
+    margin-bottom: 20px;
+}
+
+#eskimo-delete-social .button {
+    float: right;
+    display: inline-block;
+}
+
+#cmb2-metabox-eskimosocial_option_metabox,
+#cmb2-metabox-eskimorating_option_metabox,
+#cmb2-metabox-eskimoads_option_metabox {
+    margin-bottom: 20px;
+}
+
+.cmb2-wrap span.wp-picker-input-wrap {
+    position: relative;
+    width: 150px;
+    display: inline-block !important;
+}
+
+.cmb2-wrap .wp-picker-clear {
+    margin: 0px 0px 0px 10px !important;
+    float: left;
+}
+
+.cmb2-wrap span.wp-picker-input-wrap {
+    width: 250px !important;
+}
+
+.cmb2-wrap .wp-picker-container input[type=text].wp-color-picker {
+    width: 150px !important;
+    float: left;
+}
+
+#cmb2-metabox-eskimo_sidebar .cmb2-id-eskimo-cmb2-sidebar {
+    margin: 0px;
+    padding: 10px 0px 0px 0px !important;
+}
+
+.cmb2-radio-list li label img {
+    display: inline-block;
+    vertical-align: bottom;
+    margin-bottom: -3px;
+}
+
+.cmb2-radio-list li {
+    padding-bottom: 10px;
+}
+
+#cmb2-metabox-eskimo_image .cmb2-upload-button,
+#cmb2-metabox-eskimo_bg_image .cmb2-upload-button {
+    margin-left: 0px;
+    margin-top: 5px;
+}
+
+#cmb2-metabox-eskimo_catcover {
+    margin-bottom: 20px;
+}
+
+#cmb2-metabox-eskimo_catcover .cmb-th,
+#cmb2-metabox-eskimo_catcover .cmb-td {
+    padding: 0px 20px 0px 0px;
+}
+
+#cmb2-metabox-eskimo_catcover .cmb2-upload-button {
+    margin: 5px 0px 0px 0px;
+}
+
+#eskimo-social-wrapper {
+    margin: 20px 0px 0px 0px;
+    padding: 30px;
+    display: block;
+    max-width: 940px;
+    background: #fff;
+}
+
+.eskimo-social-title span {
+    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: bold;
+    line-height: 1;
+    display: block;
+}
+
+.eskimo-social-title .dashicons {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+p.eskimo-social-subitle {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.eskimo-cat-img {
+    max-height: 24px;
+    height: 100%;
+    width: auto;
+}
+
+.cmb-row.cmb2-id-eskimo-cmb2-pagetitle,
+.cmb-row.cmb2-id-eskimo-cmb2-featured {
+    padding: 10px 0px 0px 0px !important;
+    margin: 0px !important;
+}
+
+[id$="-align"],
+[for$="-align"] {
+    display: none;
+}
+
+.siteorigin-widget-input[id$="-align"],
+.siteorigin-widget-input[for$="-align"] {
+    display: block;
+}
+
+.siteorigin-widget-form-main-eskimo-post-slider-widget select option[value=topic],
+.siteorigin-widget-form-main-eskimo-post-slider-widget select option[value=reply],
+.siteorigin-widget-form-main-eskimo-post-slider-widget select option[value=attachment] {
+    display: none !important;
+}
+
+[for$="-columns"]:after {
+    content: " (Max: 5)";
+}

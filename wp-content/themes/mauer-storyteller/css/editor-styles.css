@@ -1,0 +1,100 @@
+body, body p {
+	font-family: 'EB Garamond', 'Cormorant Garamond', 'Adobe Garamond', 'Garamond', Times, serif;
+	font-size: 21px;
+	line-height: 1.6;
+	letter-spacing: .01em;
+	color: #181818;
+
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+
+	-ms-word-wrap: break-word;
+	word-wrap: break-word;
+
+	-webkit-hyphens: auto;
+	-moz-hyphens: auto;
+}
+
+.mce-content-body {
+	max-width: 752px;
+	line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, .editor-post-title__input {
+	font-family: 'mauerSMB', Arial, Helvetica, sans-serif;
+	font-size: 38px;
+	font-weight: 800;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+	line-height: 1.5em;
+	color: #181818;
+	margin-top: 8px;
+}
+
+h1 {font-size:32px;}
+h2 {font-size:28px;}
+h3 {font-size:24px;}
+h4 {font-size:21px;}
+h5 {font-size:18px;}
+h6 {font-size:16px;}
+
+.editor-post-title__input {text-align: center;}
+.editor-post-title__block {margin-bottom: 10px;}
+
+.editor-post-title__input::-webkit-input-placeholder {letter-spacing: .06em;}
+.editor-post-title__input:-moz-placeholder {letter-spacing: .06em;}
+.editor-post-title__input::-moz-placeholder {letter-spacing: .06em;}
+.editor-post-title__input:-ms-input-placeholder {letter-spacing: .06em;}
+.editor-post-title__input:placeholder-shown {letter-spacing: .06em;}
+
+.wp-block {max-width: 782px;}
+
+blockquote,
+.wp-block-quote:not(.is-large):not(.is-style-large) {
+	border-left: 1px solid #c22828;
+	padding: 20px 0 24px 43px;
+}
+
+blockquote {
+	font-size: 23px;
+	font-style: italic;
+	color: #3a3a3a;
+}
+
+blockquote p {
+	color: #3a3a3a;
+	font-size: 23px;
+}
+
+.editor-styles-wrapper .wp-block-quote:not(.is-large):not(.is-style-large) {
+	border-left: 4px solid #000;
+	padding-left: 1em;
+}
+.wp-block-quote {
+	margin: 20px 0;
+}
+.wp-block-quote__citation {
+	font-size: 15px;
+	font-weight: 400;
+	font-style: normal;
+	text-transform: uppercase;
+	letter-spacing: .13em;
+	color: #3a3a3a;
+	margin-top: -13px;
+}
+
+/*.mauer-storyteller-gallery-pswp figcaption {
+	color: #fff;
+}*/
+
+body .wp-block-cover p {
+	letter-spacing: 0;
+	line-height: 1.3;
+}
+
+body .wp-block-cover a {
+	color: #fff;
+	text-decoration: none;
+	border-bottom: 1px solid;
+}

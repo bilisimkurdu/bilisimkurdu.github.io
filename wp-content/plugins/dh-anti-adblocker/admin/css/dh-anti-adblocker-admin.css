@@ -1,0 +1,78 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+@charset "UTF-8";
+
+.sembunyikan {
+	display: none !important;
+}
+.section .container .input
+.section .container .textarea {
+	border-color: #f14668 !important;
+}
+.section .container .input:hover,
+.section .container .input:focus,
+.section .container .textarea:hover,
+.section .container .textarea:focus {
+	border-color: #f14668 !important;
+	box-shadow: none !important;
+}
+
+#dhadb tr:hover {
+	background-color: rgba(100, 53, 201, .05) !important;
+}
+#dhadb input:focus {
+	border-color: #6435c9 !important;
+}
+#dhadb .ui.toggle.checkbox input:checked ~ .box::before,
+#dhadb .ui.toggle.checkbox input:checked ~ label::before {
+  background-color: #6435c9 !important;
+}
+#dhadb .ui.checkbox:hover label::before {
+  border-color: #6435c9 !important;
+}
+#dhadb .ui.checkbox input:checked ~ .box::before,
+#dhadb .ui.checkbox input:checked ~ label::before {
+  background: #ffffff !important;
+}
+#dhadb .ui.checkbox input:checked ~ .box::after,
+#dhadb .ui.checkbox input:checked ~ label::after {
+  border-color: #6435c9 !important;
+  color: #6435c9 !important;
+}
+#dhadb .ui.radio.checkbox input:checked ~ .box::after,
+#dhadb .ui.radio.checkbox input:checked ~ label::after {
+  border-color: #6435c9 !important;
+  background-color: #6435c9 !important;
+}
+#dhadb label {
+	padding-left: 22px !important;
+	padding-right: 15px !important;
+}
+#dhadb.dhadb_colors td {
+	padding: .5em 0 .5em .7em !important;
+	text-align: inherit !important;
+	border: none !important;
+}
+#dhadb.dhadb_colors td label {
+	padding-right: 1.25em !important;
+}
+#dhadb .default {
+	background-color: rgba(236, 240, 241, 0.85) !important;
+}
+#dhadb .blue {
+	background-color: rgba(52, 152, 219, 0.85) !important;
+}
+#dhadb .green {
+	background-color: rgba(46, 204, 113, 0.85) !important;
+}
+#dhadb .red {
+	background-color: rgba(231, 76, 60, 0.85) !important;
+}
+#dhadb .orange {
+	background-color: rgba(241, 196, 15, 0.85) !important;
+}
+#dhadb .dark {
+	background-color: rgba(52, 73, 94, 0.85) !important;
+}

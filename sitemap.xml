@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Bu site haritası dinamik 11 Ağustos 2025 tarihinde saat 21:07 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
+<!-- Bu site haritası dinamik 6 Aralık 2026 tarihinde saat 14:20 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
 
 <?xml-stylesheet type="text/xsl" href="https://bilisimkurdu.github.io/default-sitemap.xsl?sitemap=root"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/addl-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2025-08-11T18:02:22+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/post-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2025-08-11T18:02:22+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/page-sitemap.xml]]></loc>
@@ -17,20 +17,14 @@
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/category-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2025-08-11T18:02:22+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/post_tag-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2025-08-11T18:02:22+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/date-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2025-08-11T18:02:22+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
 	</sitemap>
-	<url>
-		<loc><![CDATA[https://bilisimkurdu.github.io/mermaid-editor/]]></loc>
-		<lastmod><![CDATA[2026-10-12T21:30:00+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.8]]></priority>
-	</url>
 </sitemapindex>

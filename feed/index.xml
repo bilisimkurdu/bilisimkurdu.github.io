@@ -12,13 +12,13 @@
 	<atom:link href="https://bilisimkurdu.github.io/feed/" rel="self" type="application/rss+xml" />
 	<link>https://bilisimkurdu.github.io</link>
 	<description>Bilişim Hakkında Her Şey</description>
-	<lastBuildDate>Mon, 11 Aug 2025 18:02:22 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 19:34:54 +0000</lastBuildDate>
 	<language>tr</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=6.8.2</generator>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
 
 <image>
 	<url>https://bilisimkurdu.github.io/wp-content/uploads/2020/04/Logo-1-150x150.png</url>
@@ -28,6 +28,81 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi</title>
+		<link>https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/</link>
+					<comments>https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/#respond</comments>
+		
+		<dc:creator><![CDATA[Yakup CONTARLI]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 19:11:00 +0000</pubDate>
+				<category><![CDATA[Yapay Zeka]]></category>
+		<category><![CDATA[Açık Kaynak]]></category>
+		<category><![CDATA[GPT4All]]></category>
+		<category><![CDATA[GPT4All vs Ollama]]></category>
+		<category><![CDATA[LLM İnceleme]]></category>
+		<category><![CDATA[LocalDocs]]></category>
+		<category><![CDATA[Nomic AI]]></category>
+		<category><![CDATA[RAG]]></category>
+		<category><![CDATA[Yerel Yapay Zeka]]></category>
+		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=1007</guid>
+
+					<description><![CDATA[<p>Nomic GPT4All ve LocalDocs yerel yapay zeka incelemesi: hafif model uyumu, doküman indeksleme performansı ve Ollama ile teknik karşılaştırma.</p>
+<p>The post <a href="https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/">Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Yerel bilgisayarda çalışan yapay zeka modelleri üzerine yaptığım testlerde <strong>Nomic GPT4All</strong> platformunu deneyimledim. İşte bu süreçteki gözlemlerim ve teknik değerlendirmelerim:</p>
+
+
+
+<span id="more-1007"></span>
+
+
+
+<h2 class="wp-block-heading">GPT4All Performansı ve Model Uyumu</h2>
+
+
+
+<p class="wp-block-paragraph">Test sürecinde seçtiğim modelin <strong>hafif (lightweight)</strong> olması nedeniyle sistemle tam bir uyum yakalayamadım. Modellerin boyutu küçüldükçe hız artsa da, yanıt tutarlılığı ve anlama kapasitesinde düşüşler yaşanabiliyor.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/3if6ef1.png" alt="Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi - ekran görüntüsü" loading="lazy"/></figure>
+
+
+
+<h2 class="wp-block-heading">LocalDocs ve İndeksleme Sorunları</h2>
+
+
+
+<p class="wp-block-paragraph">GPT4All’un en dikkat çeken özelliklerinden biri olan <strong>LocalDocs</strong> (yerel belgeleri analiz etme) mekanizması, tecrübelerime göre biraz eski usulde kalmış olabilir. İndeksleme hızı ve modern vektör tabanlı arama algoritmaları açısından beklentilerimi tam karşılamadı.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/h2gkjy4.png" alt="Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi - ekran görüntüsü" loading="lazy"/></figure>
+
+
+
+<h2 class="wp-block-heading">GPT4All vs Ollama: Kısa Bir Karşılaştırma</h2>
+
+
+
+<p class="wp-block-paragraph">Henüz <strong>Ollama</strong> platformunu bizzat denemedim; fakat yaptığım araştırmalar ve topluluk geri bildirimleri, Ollama karşısında GPT4All&#8217;un bazı teknik noktalarda zayıf kalabildiğini gösteriyor. Özellikle performans ve güncellik açısından Ollama güçlü bir alternatif olarak öne çıkıyor.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Özetle;</strong> Yerel yapay zeka dünyası hızla gelişiyor ancak GPT4All tarafında özellikle doküman indeksleme tarafında gidilecek daha yol var gibi görünüyor.</p>
+
+
+
+<p class="wp-block-paragraph">Hayırlı Günler.</p>
+
+
+
+<p class="wp-block-paragraph"></p><p>The post <a href="https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/">Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+					
+					<wfw:commentRss>https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</title>
 		<link>https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/</link>
 					<comments>https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/#respond</comments>
@@ -45,17 +120,22 @@
 		<category><![CDATA[reeder google play sertifika hatası]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=1001</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu güncelleyemedim. Anlayışınız için teşekkür ederim 🙂 Bu yazımızda Reeder ve Onyx e-kitap Okuyucularda yaşanan Google Play Sertifika hatası hususnda olacak. E-kitap okuyucularda e-ink teknolojisi ile döküman okurken gözü yormamasıdır o sebeple Google Play önemsenmemiş olablir. Şimdi geçelim nasıl çözeceğimize Uygulamalar (Apps)&#8217;a gelip sağ üstte bulunan üç&#8230;</p>
+					<description><![CDATA[<p>Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] — Kıymetli Ziyaretçilerimiz, Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/">Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<div class="bk-quick-summary" style="background:#f8fafc; border-left:4px solid #0284c7; padding:12px 16px; margin-bottom:20px; font-size:15px; border-radius:4px;">
+  <strong>Hızlı Çözüm (TL;DR):</strong> Kıymetli Ziyaretçilerimiz, Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu güncelleyemedim. Anlayışınız için teşekkür ederim <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Bu yazımızda Reeder ve Onyx e-kitap Okuyucularda yaşanan Google Play Sertifika hatası hususnda olacak.
+</div>
+
+
+<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu güncelleyemedim. Anlayışınız için teşekkür ederim <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+<p class="wp-block-paragraph">Hastalıık,iş yoğunluğu gibi sebeplerden ötürü blogu güncelleyemedim. Anlayışınız için teşekkür ederim <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
 
 
 
-<p>Bu yazımızda Reeder ve Onyx e-kitap Okuyucularda yaşanan Google Play Sertifika hatası hususnda olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda Reeder ve Onyx e-kitap Okuyucularda yaşanan Google Play Sertifika hatası hususnda olacak.</p>
 
 
 
@@ -63,63 +143,63 @@
 
 
 
-<p>E-kitap okuyucularda e-ink teknolojisi ile döküman okurken gözü yormamasıdır o sebeple Google Play önemsenmemiş olablir.</p>
+<p class="wp-block-paragraph">E-kitap okuyucularda e-ink teknolojisi ile döküman okurken gözü yormamasıdır o sebeple Google Play önemsenmemiş olablir.</p>
 
 
 
-<p>Şimdi geçelim nasıl çözeceğimize</p>
+<p class="wp-block-paragraph">Şimdi geçelim nasıl çözeceğimize</p>
 
 
 
-<p>Uygulamalar (Apps)&#8217;a gelip sağ üstte bulunan üç çizgi -&gt;Uygulamaları yönet (App Managment) -&gt;GSF ID (Enable Google Suite) aşamaları takip ederiz.</p>
+<p class="wp-block-paragraph">Uygulamalar (Apps)&#8217;a gelip sağ üstte bulunan üç çizgi -&gt;Uygulamaları yönet (App Managment) -&gt;GSF ID (Enable Google Suite) aşamaları takip ederiz.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/sccsnkf.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/sccsnkf.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/8dlcscj.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/8dlcscj.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/9wi1y76.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/9wi1y76.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>GSF ID yazan yere tıklandığında Google hesap (gmail) oturum sayfası gelecektir. Oturum açıldıktan sonra karşımıza gelen sayfada GSF ID kutucuğa otomatik olarak yazacak olup, reCAPTCHA&#8217;yı çözdükten sonra &#8220;Kayıt&#8221; butonuna tıklanır.</p>
+<p class="wp-block-paragraph">GSF ID yazan yere tıklandığında Google hesap (gmail) oturum sayfası gelecektir. Oturum açıldıktan sonra karşımıza gelen sayfada GSF ID kutucuğa otomatik olarak yazacak olup, reCAPTCHA&#8217;yı çözdükten sonra &#8220;Kayıt&#8221; butonuna tıklanır.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/5avr2be.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/5avr2be.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Kayıt işlemi tamamlandıktan sonra Uygulamaları yönet sayfası tekrardan açılacak olup &#8220;Google Ayarları&#8221; na gelip karşımıza çıkan pencereden &#8220;Oturum Aç butotuna tıklayıp Google hesabını ekliyoruz.</p>
+<p class="wp-block-paragraph">Kayıt işlemi tamamlandıktan sonra Uygulamaları yönet sayfası tekrardan açılacak olup &#8220;Google Ayarları&#8221; na gelip karşımıza çıkan pencereden &#8220;Oturum Aç butotuna tıklayıp Google hesabını ekliyoruz.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/9wi1y76.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/9wi1y76.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/sovre6j.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/sovre6j.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>İşlemler bittikten sonra &#8220;Uygulamalar&#8221; menüsüne geldikten sonra Google Play uygulamasını açıyoruz.</p>
+<p class="wp-block-paragraph">İşlemler bittikten sonra &#8220;Uygulamalar&#8221; menüsüne geldikten sonra Google Play uygulamasını açıyoruz.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/qrxc5x1.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/qrxc5x1.png" alt="Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100] - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Problem çözülmüş olur.</p>
+<p class="wp-block-paragraph">Problem çözülmüş olur.</p>
 
 
 
-<p>Anlaşılmayan birşeyler olabilir diyerekten videomuzu bırakalım.</p>
+<p class="wp-block-paragraph">Anlaşılmayan birşeyler olabilir diyerekten videomuzu bırakalım.</p>
 
 
 
@@ -129,11 +209,21 @@
 
 
 
-<p>Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
+<p class="wp-block-paragraph">Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
 
 
 
-<p>Selametle kalınız <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p>The post <a href="https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/">Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">Selametle kalınız <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/cihazalara-disinda-uygulama/">ANDROİD CİHAZALARA GOOGLE PLAY DIŞINDA UYGULAMA YÜKLEME</a></li>
+    <li><a href="https://bilisimkurdu.github.io/google-photos-stopped-2020/">Google Photos stopped &#8211; 2020</a></li>
+    <li><a href="https://bilisimkurdu.github.io/zte-handset-software-update-tool-failed-to-detect-network/">ZTE Handset software update tool yazılımı &quot;Failed to detect network&quot; hatası</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/">Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -159,17 +249,22 @@
 		<category><![CDATA[stremio kapanıyor]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=996</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçimiz, Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü hususunda olacak. Uygulamanın atma problemi iki yöntemden biri veya her iki yöntemin uygulanması gerektirebilir. 1.Yöntem; Uygulama kısayolu veya exe dosyasının üzerine sağ tık -&#62;Özellikler-&#62;Uyumluluk-&#62;Yüksek DPI ayarları-&#62;Yüksek DPI ölçeklendirme davranışını geçersiz kılın. Ölçeklendirme şu şekilde gerçekleştirilir; değeri işaretlenerek -&#62;Sistem (Geliştirilmiş) seçilir ve&#8230;</p>
+					<description><![CDATA[<p>Stremio crashes at 4K resolution — Kıymetli Ziyaretçimiz, Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/">Stremio crashes at 4K resolution</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçimiz,</p>
+										<content:encoded><![CDATA[<div class="bk-quick-summary" style="background:#f8fafc; border-left:4px solid #0284c7; padding:12px 16px; margin-bottom:20px; font-size:15px; border-radius:4px;">
+  <strong>Hızlı Çözüm (TL;DR):</strong> Kıymetli Ziyaretçimiz, Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü hususunda olacak. Uygulamanın atma problemi iki yöntemden biri veya her iki yöntemin uygulanması gerektirebilir.
+</div>
+
+
+<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçimiz,</p>
 
 
 
-<p>Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü hususunda olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda Stremio uygulamasının 4k içeriklerde crash (uygulamayı atma) durumunun çözümü hususunda olacak.</p>
 
 
 
-<p>Uygulamanın atma problemi iki yöntemden biri veya her iki yöntemin uygulanması gerektirebilir.</p>
+<p class="wp-block-paragraph">Uygulamanın atma problemi iki yöntemden biri veya her iki yöntemin uygulanması gerektirebilir.</p>
 
 
 
@@ -177,35 +272,45 @@
 
 
 
-<p>1.Yöntem;</p>
+<p class="wp-block-paragraph">1.Yöntem;</p>
 
 
 
-<p>Uygulama kısayolu veya exe dosyasının üzerine sağ tık -&gt;Özellikler-&gt;Uyumluluk-&gt;Yüksek DPI ayarları-&gt;Yüksek DPI ölçeklendirme davranışını geçersiz kılın.  Ölçeklendirme şu şekilde gerçekleştirilir; değeri işaretlenerek -&gt;Sistem (Geliştirilmiş) seçilir ve Uygula butonuna tıklanır.</p>
+<p class="wp-block-paragraph">Uygulama kısayolu veya exe dosyasının üzerine sağ tık -&gt;Özellikler-&gt;Uyumluluk-&gt;Yüksek DPI ayarları-&gt;Yüksek DPI ölçeklendirme davranışını geçersiz kılın.  Ölçeklendirme şu şekilde gerçekleştirilir; değeri işaretlenerek -&gt;Sistem (Geliştirilmiş) seçilir ve Uygula butonuna tıklanır.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/8h3eic7.gif" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/8h3eic7.gif" alt="Stremio crashes at 4K resolution - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>2.Yöntem;</p>
+<p class="wp-block-paragraph">2.Yöntem;</p>
 
 
 
-<p>Uygulama açılarak ->Ayarlar->Oynatıcı->Gelişmiş ->Donanımla hızlandırılmış kod çözme seçeneği aktifleştirilerek uygulama yeniden başlatılır.</p>
+<p class="wp-block-paragraph">Uygulama açılarak ->Ayarlar->Oynatıcı->Gelişmiş ->Donanımla hızlandırılmış kod çözme seçeneği aktifleştirilerek uygulama yeniden başlatılır.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/osicn1u.gif" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/osicn1u.gif" alt="Stremio crashes at 4K resolution - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
+<p class="wp-block-paragraph">Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
 
 
 
-<p>Selametle kalınız <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p>The post <a href="https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/">Stremio crashes at 4K resolution</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">Selametle kalınız <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/windows-10-internet-baglanti-problemi-2020/">Windows 10 İnternet bağlantı problemi 2020</a></li>
+    <li><a href="https://bilisimkurdu.github.io/flash-player-calistirma-2021/">Flash  Player çalıştırma 2021</a></li>
+    <li><a href="https://bilisimkurdu.github.io/asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak/">ASP.NET Core Uygulamasını Heroku ile Ücretsiz Yayınlamak</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/">Stremio crashes at 4K resolution</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -226,13 +331,13 @@
 		<category><![CDATA[Visual Studio Microsoft.NET.Sdk Not Found]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=984</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Bu yazımızda Visual Studio projesini açarken Microsoft.NET.Sdk Not Found hatasının çözümü ile ilgili olacak. Bu hata Visual Studio yükleme,onarım ve güncelleme sonrası çıkmakta olup .net core projeleri açıldığında Microsoft.NET.Sdk Not Found hatası vermektedir. Hatanın çözümü; C:\Program Files (x86) dizini takip edilerek dotnet klasörü silinir. Tekrardan proje açılarak problem giderilmiş olur. İyi Akşamlar&#8230;</p>
+					<description><![CDATA[<p>Visual Studio Microsoft.NET.Sdk Not Found — Kıymetli Ziyaretçilerimiz, Bu yazımızda Visual Studio projesini açarken Microsoft.NET.Sdk Not Found...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/">Visual Studio Microsoft.NET.Sdk Not Found</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Bu yazımızda Visual Studio projesini açarken Microsoft.NET.Sdk Not Found hatasının çözümü ile ilgili olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda Visual Studio projesini açarken Microsoft.NET.Sdk Not Found hatasının çözümü ile ilgili olacak.</p>
 
 
 
@@ -240,31 +345,41 @@
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKLNT7wBxfnI0dcLVRpHkNvSg2dfI5HPKj9DXNuD0c8Z48rQ3y-lQOBWa4Jmo6LiEnTJJ4RCFEbtspDpg4R-geNC1A6VMFV4eYW4dMnf1TwDHJA2NqT4Z7OQTUmARDpcoyWj2zBDgssa3T/s400/02.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKLNT7wBxfnI0dcLVRpHkNvSg2dfI5HPKj9DXNuD0c8Z48rQ3y-lQOBWa4Jmo6LiEnTJJ4RCFEbtspDpg4R-geNC1A6VMFV4eYW4dMnf1TwDHJA2NqT4Z7OQTUmARDpcoyWj2zBDgssa3T/s400/02.png" alt="Visual Studio Microsoft.NET.Sdk Not Found - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Bu hata Visual Studio yükleme,onarım ve güncelleme sonrası çıkmakta olup .net core projeleri açıldığında Microsoft.NET.Sdk Not Found hatası vermektedir.</p>
+<p class="wp-block-paragraph">Bu hata Visual Studio yükleme,onarım ve güncelleme sonrası çıkmakta olup .net core projeleri açıldığında Microsoft.NET.Sdk Not Found hatası vermektedir.</p>
 
 
 
-<p>Hatanın çözümü;</p>
+<p class="wp-block-paragraph">Hatanın çözümü;</p>
 
 
 
-<p>C:\Program Files (x86) dizini takip edilerek dotnet klasörü silinir. Tekrardan proje açılarak problem giderilmiş olur.</p>
+<p class="wp-block-paragraph">C:\Program Files (x86) dizini takip edilerek dotnet klasörü silinir. Tekrardan proje açılarak problem giderilmiş olur.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://r.resimlink.com/F5uiT.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://r.resimlink.com/F5uiT.png" alt="Visual Studio Microsoft.NET.Sdk Not Found - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://r.resimlink.com/GybTIL.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://r.resimlink.com/GybTIL.png" alt="Visual Studio Microsoft.NET.Sdk Not Found - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>İyi Akşamlar <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p>The post <a href="https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/">Visual Studio Microsoft.NET.Sdk Not Found</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi Akşamlar <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/the-net-core-sdk-is-installed-in-multiple-locations-only-templates-from-the-sdks-installed-at-hatasinin-cozumu/">The .NET Core SDK is installed in multiple locations. Only templates from the SDK(s) installed at &#8230; hatasının çözümü</a></li>
+    <li><a href="https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/">.NET Core EF ile MYSQL veritabanı işlemleri</a></li>
+    <li><a href="https://bilisimkurdu.github.io/asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak/">ASP.NET Core Uygulamasını Heroku ile Ücretsiz Yayınlamak</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/">Visual Studio Microsoft.NET.Sdk Not Found</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -292,13 +407,18 @@
 		<category><![CDATA[Samsung NP530U4C usb boot]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=979</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün görünmemesi veya USB sürücü üzerinden boot edememesi konusunda olacak. Yaşanan USB boot problemi BIOS&#8217;tan kaynaklanmakta olup BIOS güncellemesi ile problem çözülmüş olacaktır. Samsung BIOS güncelleme aracı için tıklayınız. https://archive.org/details/SamsungBIOSUpdate İyi Akşamlar.</p>
+					<description><![CDATA[<p>Samsung NP530U4C not usb boot — Kıymetli Ziyaretçilerimiz, Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/">Samsung NP530U4C not usb boot</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<div class="bk-quick-summary" style="background:#f8fafc; border-left:4px solid #0284c7; padding:12px 16px; margin-bottom:20px; font-size:15px; border-radius:4px;">
+  <strong>Hızlı Çözüm (TL;DR):</strong> Kıymetli Ziyaretçilerimiz, Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün görünmemesi veya USB sürücü üzerinden boot edememesi konusunda olacak. Yaşanan USB boot problemi BIOS&#x27;tan kaynaklanmakta&#8230;
+</div>
+
+
+<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün görünmemesi veya USB sürücü üzerinden boot edememesi konusunda olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda Samsung marka NP530U4C model laptoplarda boot ayarlarında USB sürücünün görünmemesi veya USB sürücü üzerinden boot edememesi konusunda olacak.</p>
 
 
 
@@ -307,24 +427,34 @@
 
 
 <figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1280" height="720" data-id="980" src="https://bilisimkurdu.github.io/wp-content/uploads/2024/12/Samsung_np530u3c_NotUSBBoot.jpg" alt="" class="wp-image-980"/></figure>
+<figure class="wp-block-image size-large"><img decoding="async" width="1280" height="720" data-id="980" src="https://bilisimkurdu.github.io/wp-content/uploads/2024/12/Samsung_np530u3c_NotUSBBoot.jpg" alt="Samsung NP530U4C not usb boot - ekran görüntüsü" class="wp-image-980" loading="lazy"/></figure>
 </figure>
 
 
 
-<p>Yaşanan USB boot problemi BIOS&#8217;tan kaynaklanmakta olup BIOS güncellemesi ile problem çözülmüş olacaktır.</p>
+<p class="wp-block-paragraph">Yaşanan USB boot problemi BIOS&#8217;tan kaynaklanmakta olup BIOS güncellemesi ile problem çözülmüş olacaktır.</p>
 
 
 
-<p>Samsung BIOS güncelleme aracı için <a href="http://bc.vc/UShMts1" target="_blank" rel="noopener" title="">tıklayınız</a>.</p>
+<p class="wp-block-paragraph">Samsung BIOS güncelleme aracı için <a href="http://bc.vc/UShMts1" target="_blank" rel="noopener" title="">tıklayınız</a>.</p>
 
 
 
-<p><a href="https://archive.org/details/SamsungBIOSUpdate" target="_blank" rel="noopener" title="">https://archive.org/details/SamsungBIOSUpdate</a></p>
+<p class="wp-block-paragraph"><a href="https://archive.org/details/SamsungBIOSUpdate" target="_blank" rel="noopener" title="">https://archive.org/details/SamsungBIOSUpdate</a></p>
 
 
 
-<p>İyi Akşamlar.</p><p>The post <a href="https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/">Samsung NP530U4C not usb boot</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi Akşamlar.</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/microsofttan-guncelleme-mujdesi/">Microsoft&#x27;tan güncelleme müjdesi</a></li>
+    <li><a href="https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/">Ekran kartı sürücüsü güncelleme</a></li>
+    <li><a href="https://bilisimkurdu.github.io/windows-guncelleme-hata-kodlari/">Windows güncelleme hata kodları</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/">Samsung NP530U4C not usb boot</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -346,17 +476,17 @@
 		<category><![CDATA[github desktop Filename too long hatası]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=969</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop üzerinden alınan git hatalardan biri olan nasıl çözüleceği hususunda olacak. Bir önceki yazımızda git sistemine nasıl ulaşacağımızı belirtmiştik. İlgili klasörü Cmd&#8217;den işaret ediyoruz. Sonra aşağıdaki komutu girip Entera tıklıyoruz. İyi Akşamlar.</p>
+					<description><![CDATA[<p>Github desktop Filename too long — Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop üzerinden alınan git hatalardan biri olan nasıl çözüleceği...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/">Github desktop Filename too long</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Bu yazımızda Github Desktop üzerinden alınan git hatalardan biri olan nasıl çözüleceği hususunda olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda Github Desktop üzerinden alınan git hatalardan biri olan nasıl çözüleceği hususunda olacak.</p>
 
 
 
-<p>Bir önceki yazımızda git sistemine nasıl ulaşacağımızı belirtmiştik.</p>
+<p class="wp-block-paragraph">Bir önceki yazımızda git sistemine nasıl ulaşacağımızı belirtmiştik.</p>
 
 
 
@@ -364,7 +494,7 @@
 
 
 
-<p>İlgili klasörü Cmd&#8217;den işaret ediyoruz.</p>
+<p class="wp-block-paragraph">İlgili klasörü Cmd&#8217;den işaret ediyoruz.</p>
 
 
 
@@ -372,7 +502,7 @@
 
 
 
-<p>Sonra aşağıdaki komutu girip Entera tıklıyoruz.</p>
+<p class="wp-block-paragraph">Sonra aşağıdaki komutu girip Entera tıklıyoruz.</p>
 
 
 
@@ -380,11 +510,21 @@
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/2sudtav.jpg" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/2sudtav.jpg" alt="Github desktop Filename too long - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>İyi Akşamlar.</p><p>The post <a href="https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/">Github desktop Filename too long</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi Akşamlar.</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/">Github Desktop&#x27;ta git müdahale etme</a></li>
+    <li><a href="https://bilisimkurdu.github.io/c-entity-framework-uzerinden-select-ve-like-deyimleri/">C# Entity Framework üzerinden &quot;Select&quot; ve &quot;Like&quot; deyimleri</a></li>
+    <li><a href="https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/">Visual Studio Microsoft.NET.Sdk Not Found</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/">Github desktop Filename too long</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -405,17 +545,17 @@
 		<category><![CDATA[github desktop gitconfig path]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=971</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop&#8217;ta bulunan git hatalarında veya git sisteminde değişiklik maksadıyla müdahale edileceği hususunda olacak, Github Desktop basit arayüz üzerinden origin ve push işlemlerini yürütse de bazı hatalarda müdahale edilmesi gerekebilmektedir. git.exe dosyasının bulunduğu path; dizinini cmd ile cd komutu ile işaret ederek git komutlarını kullanabilirsiniz. gitconfig dosyasının bulunduğu path; İyi&#8230;</p>
+					<description><![CDATA[<p>Github Desktop'ta git müdahale etme — Kıymetli Ziyaretçilerimiz, Bu yazımızda Github Desktop'ta bulunan git hatalarında veya git sisteminde değişiklik...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/">Github Desktop’ta git müdahale etme</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Bu yazımızda Github Desktop&#8217;ta bulunan git hatalarında veya git sisteminde değişiklik maksadıyla müdahale edileceği hususunda olacak,</p>
+<p class="wp-block-paragraph">Bu yazımızda Github Desktop&#8217;ta bulunan git hatalarında veya git sisteminde değişiklik maksadıyla müdahale edileceği hususunda olacak,</p>
 
 
 
-<p>Github Desktop basit arayüz üzerinden origin ve push işlemlerini yürütse de bazı hatalarda müdahale edilmesi gerekebilmektedir.</p>
+<p class="wp-block-paragraph">Github Desktop basit arayüz üzerinden origin ve push işlemlerini yürütse de bazı hatalarda müdahale edilmesi gerekebilmektedir.</p>
 
 
 
@@ -423,7 +563,7 @@
 
 
 
-<p>git.exe dosyasının bulunduğu path;</p>
+<p class="wp-block-paragraph">git.exe dosyasının bulunduğu path;</p>
 
 
 
@@ -431,15 +571,15 @@
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/i5a3ddk.jpg" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/i5a3ddk.jpg" alt="Github Desktop&#x27;ta git müdahale etme - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>dizinini cmd ile cd komutu ile işaret ederek git komutlarını kullanabilirsiniz.</p>
+<p class="wp-block-paragraph">dizinini cmd ile cd komutu ile işaret ederek git komutlarını kullanabilirsiniz.</p>
 
 
 
-<p> gitconfig dosyasının bulunduğu path;</p>
+<p class="wp-block-paragraph"> gitconfig dosyasının bulunduğu path;</p>
 
 
 
@@ -447,11 +587,21 @@
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/juhqe3y.jpg" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/juhqe3y.jpg" alt="Github Desktop&#x27;ta git müdahale etme - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>İyi Akşamlar.</p><p>The post <a href="https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/">Github Desktop’ta git müdahale etme</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi Akşamlar.</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/github-desktop-filename-too-long-hatasi/">Github desktop Filename too long</a></li>
+    <li><a href="https://bilisimkurdu.github.io/c-entity-framework-uzerinden-select-ve-like-deyimleri/">C# Entity Framework üzerinden &quot;Select&quot; ve &quot;Like&quot; deyimleri</a></li>
+    <li><a href="https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/">Visual Studio Microsoft.NET.Sdk Not Found</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/">Github Desktop’ta git müdahale etme</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/github-desktopta-git-mudahale-etme/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -478,13 +628,18 @@
 		<category><![CDATA[sql server 0x8024000b]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=964</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,             Bu yazımızda Security Update for SQL Server 2022 RTM GDR (KB5042211) güncelemesinde alınan 0x8024000b kodlu hatanın çözümünü belirteceğim. Bazı hatanın çözümü basit olmakla birlikte araştırması fazlaca uğraşı vermek gerekebilir 🙂 Şimdi geçelim çözümümüze; SQL Server 2022 Configuration Manager açılarak aşağıdaki SQL Servisler açık ise kapatılır ve tekrardan Windows Update ile güncellenir.&#8230;</p>
+					<description><![CDATA[<p>Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix — Kıymetli Ziyaretçilerimiz, Bu yazımızda Security Update for SQL Server 2022 RTM...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/">Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<div class="bk-quick-summary" style="background:#f8fafc; border-left:4px solid #0284c7; padding:12px 16px; margin-bottom:20px; font-size:15px; border-radius:4px;">
+  <strong>Hızlı Çözüm (TL;DR):</strong> Kıymetli Ziyaretçilerimiz, Bu yazımızda Security Update for SQL Server 2022 RTM GDR (KB5042211) güncelemesinde alınan 0x8024000b kodlu hatanın çözümünü belirteceğim. Bazı hatanın çözümü basit olmakla birlikte araştırması fazlaca uğraşı&#8230;
+</div>
+
+
+<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>            Bu yazımızda Security Update for SQL Server 2022 RTM GDR (KB5042211) güncelemesinde alınan 0x8024000b kodlu hatanın çözümünü belirteceğim.</p>
+<p class="wp-block-paragraph">            Bu yazımızda Security Update for SQL Server 2022 RTM GDR (KB5042211) güncelemesinde alınan 0x8024000b kodlu hatanın çözümünü belirteceğim.</p>
 
 
 
@@ -492,23 +647,23 @@
 
 
 
-<p>Bazı hatanın çözümü basit olmakla birlikte araştırması fazlaca uğraşı vermek gerekebilir <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+<p class="wp-block-paragraph">Bazı hatanın çözümü basit olmakla birlikte araştırması fazlaca uğraşı vermek gerekebilir 🙂</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/yyep1c9.jpg" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/yyep1c9.jpg" alt="Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Şimdi geçelim çözümümüze;</p>
+<p class="wp-block-paragraph">Şimdi geçelim çözümümüze;</p>
 
 
 
-<p>SQL Server 2022 Configuration Manager açılarak aşağıdaki SQL Servisler açık ise kapatılır ve tekrardan Windows Update ile güncellenir.</p>
+<p class="wp-block-paragraph">SQL Server 2022 Configuration Manager açılarak aşağıdaki SQL Servisler açık ise kapatılır ve tekrardan Windows Update ile güncellenir.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/79fqzle.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/79fqzle.png" alt="Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
@@ -526,15 +681,25 @@
 
 
 
-<p>Güncelleme tamamlandıktan sonra servisler tekrardan açılır.</p>
+<p class="wp-block-paragraph">Güncelleme tamamlandıktan sonra servisler tekrardan açılır.</p>
 
 
 
-<p>Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
+<p class="wp-block-paragraph">Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
 
 
 
-<p>İyi Akşamlar <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p>The post <a href="https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/">Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi Akşamlar 🙂</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/server-sisteme-kurulum-ubuntu/">SQL SERVER LİNUX SİSTEME KURULUM (UBUNTU)</a></li>
+    <li><a href="https://bilisimkurdu.github.io/pardusa-msserver-setup-tecrubem/">PARDUS&#x27;A MSSQL SERVER KURMA HAKKINDA KİŞİSEL TECRÜBEM</a></li>
+    <li><a href="https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/">.NET Core EF ile MYSQL veritabanı işlemleri</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/">Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -560,13 +725,18 @@
 		<category><![CDATA[macos change keyboard type not showing]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=954</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz; Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda çalışmaması ve durumun düzeltilmeye çalışılırken Sistem Tercihleri&#8217;nden Klavye ayarlarıda &#8220;Klavye Türünü Değiştir&#8221; butonu olmaması hususunda olacak. Hata resimdeki gibi olacaktır. Problemin çözümü olarak; En son Sistem tercihleri&#8217;ndeki Klavye ayarlarındaki seçeneklerde &#8220;Klavye Türünü Değiştir&#8221; görünmüş olur. Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının&#8230;</p>
+					<description><![CDATA[<p>MacOS klavye türü değiştirme sorunu — Kıymetli Ziyaretçilerimiz; Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/">MacOS klavye türü değiştirme sorunu</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz;</p>
+										<content:encoded><![CDATA[<div class="bk-quick-summary" style="background:#f8fafc; border-left:4px solid #0284c7; padding:12px 16px; margin-bottom:20px; font-size:15px; border-radius:4px;">
+  <strong>Hızlı Çözüm (TL;DR):</strong> Kıymetli Ziyaretçilerimiz; Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda çalışmaması ve durumun düzeltilmeye çalışılırken Sistem Tercihleri&#x27;nden Klavye ayarlarıda &quot;Klavye Türünü Değiştir&quot; butonu&#8230;
+</div>
+
+
+<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz;</p>
 
 
 
-<p>Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda çalışmaması ve durumun düzeltilmeye çalışılırken Sistem Tercihleri&#8217;nden Klavye ayarlarıda &#8220;Klavye Türünü Değiştir&#8221; butonu olmaması hususunda olacak.</p>
+<p class="wp-block-paragraph">Mac OS klavyelerinde istendiği bazı karakterlerin istendiği tuş kombinasyonlarda çalışmaması ve durumun düzeltilmeye çalışılırken Sistem Tercihleri&#8217;nden Klavye ayarlarıda &#8220;Klavye Türünü Değiştir&#8221; butonu olmaması hususunda olacak.</p>
 
 
 
@@ -574,15 +744,15 @@
 
 
 
-<p>Hata resimdeki gibi olacaktır.</p>
+<p class="wp-block-paragraph">Hata resimdeki gibi olacaktır.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/16stoe0.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/16stoe0.png" alt="MacOS klavye türü değiştirme sorunu - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
-<p>Problemin çözümü olarak;</p>
+<p class="wp-block-paragraph">Problemin çözümü olarak;</p>
 
 
 
@@ -614,11 +784,11 @@
 
 
 
-<p>En son Sistem tercihleri&#8217;ndeki Klavye ayarlarındaki seçeneklerde &#8220;Klavye Türünü Değiştir&#8221; görünmüş olur.</p>
+<p class="wp-block-paragraph">En son Sistem tercihleri&#8217;ndeki Klavye ayarlarındaki seçeneklerde &#8220;Klavye Türünü Değiştir&#8221; görünmüş olur.</p>
 
 
 
-<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/1seq2i3.png" alt=""/></figure>
+<figure class="wp-block-image size-full"><img decoding="async" src="https://i.hizliresim.com/1seq2i3.png" alt="MacOS klavye türü değiştirme sorunu - ekran görüntüsü" loading="lazy"/></figure>
 
 
 
@@ -628,11 +798,21 @@
 
 
 
-<p>Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
+<p class="wp-block-paragraph">Eğer bu yazıyla ilişkin anlatamadığım\anlaşılamayan konular varsa yazının altına yorum yapabilirsiniz.</p>
 
 
 
-<p>İyi günler.</p><p>The post <a href="https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/">MacOS klavye türü değiştirme sorunu</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">İyi günler.</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/">Mac bilgisayarlarında ikinci diske windows kurmak</a></li>
+    <li><a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/">OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi</a></li>
+    <li><a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/">OpenCore Legacy Patcher Csrutil Disable</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/">MacOS klavye türü değiştirme sorunu</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -655,13 +835,13 @@
 		<category><![CDATA[Wifi connection is not after OLCP Sonoma 14.4 update]]></category>
 		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=957</guid>
 
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, Bu yazımızda OpenCore Legacy Patcher ile kurulan Mac bilgisayarlar için Sonoma 14.4 güncellemesinden sonra Wifi bağlantı sağlanamaması alakalı olacak. Sorunumuzun çözüm aşamaları; Eğer problem çözüme kavuşmazsa OpenCore Legacy Patcher -> Post-Install Root Patch ->Start Root Patching aşamalarını takip ederek yamalayıp bilgisayarınızı yeniden başlattıktan sonra çözüm yöntemlerini yeniden uygulamayı deneyin. Bu yöntem sadece&#8230;</p>
+					<description><![CDATA[<p>OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi — Kıymetli Ziyaretçilerimiz, Bu yazımızda OpenCore Legacy Patcher ile kurulan Mac...</p>
 <p>The post <a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/">OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Merhaba Kıymetli Ziyaretçilerimiz,</p>
 
 
 
-<p>Bu yazımızda OpenCore Legacy Patcher ile kurulan Mac bilgisayarlar için Sonoma 14.4 güncellemesinden sonra Wifi bağlantı sağlanamaması alakalı olacak.</p>
+<p class="wp-block-paragraph">Bu yazımızda OpenCore Legacy Patcher ile kurulan Mac bilgisayarlar için Sonoma 14.4 güncellemesinden sonra Wifi bağlantı sağlanamaması alakalı olacak.</p>
 
 
 
@@ -669,7 +849,7 @@
 
 
 
-<p>Sorunumuzun çözüm aşamaları;</p>
+<p class="wp-block-paragraph">Sorunumuzun çözüm aşamaları;</p>
 
 
 
@@ -687,165 +867,37 @@
 
 
 
-<p>Eğer problem çözüme kavuşmazsa OpenCore Legacy Patcher -> Post-Install Root Patch ->Start Root Patching aşamalarını takip ederek yamalayıp bilgisayarınızı yeniden başlattıktan sonra çözüm yöntemlerini yeniden uygulamayı deneyin.</p>
+<p class="wp-block-paragraph">Eğer problem çözüme kavuşmazsa OpenCore Legacy Patcher -> Post-Install Root Patch ->Start Root Patching aşamalarını takip ederek yamalayıp bilgisayarınızı yeniden başlattıktan sonra çözüm yöntemlerini yeniden uygulamayı deneyin.</p>
 
 
 
-<p>Bu yöntem sadece çözüm aşamalarından biri olmakta olup başka çözüm yöntemleri için detaylı araştırma gerekebilir.</p>
+<p class="wp-block-paragraph">Bu yöntem sadece çözüm aşamalarından biri olmakta olup başka çözüm yöntemleri için detaylı araştırma gerekebilir.</p>
 
 
 
-<p>Çözüm yöntemiyle alakalı videomuz;</p>
+<p class="wp-block-paragraph">Çözüm yöntemiyle alakalı videomuz;</p>
 
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" title="OLCP Sonoma 14.4 update sonrası Wifi problem Wifi problem is not after OLCP Sonoma 14.4 update" width="1180" height="664" src="https://www.youtube.com/embed/Ev2Lf0dxA2U?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe title="OLCP Sonoma 14.4 update sonrası Wifi problem Wifi problem is not after OLCP Sonoma 14.4 update" width="1180" height="664" src="https://www.youtube.com/embed/Ev2Lf0dxA2U?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div></figure>
 
 
 
-<p>Selametle kalınız.</p><p>The post <a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/">OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
+<p class="wp-block-paragraph">Selametle kalınız.</p>
+
+
+<div class="bk-related-fixes" style="margin-top:24px; padding:14px; background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px;">
+  <h3>İlgili Teknik Çözümler</h3>
+  <ul>
+    <li><a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/">OpenCore Legacy Patcher Csrutil Disable</a></li>
+    <li><a href="https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/">Mac bilgisayarlarında ikinci diske windows kurmak</a></li>
+    <li><a href="https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/">MacOS klavye türü değiştirme sorunu</a></li>
+  </ul>
+</div><p>The post <a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/">OpenCore Legacy Patcher Sonoma 14.4 güncelleme sonrası Wifi problemi</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
 					
 					<wfw:commentRss>https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>OpenCore Legacy Patcher Csrutil Disable</title>
-		<link>https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/</link>
-					<comments>https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/#respond</comments>
-		
-		<dc:creator><![CDATA[Yakup CONTARLI]]></dc:creator>
-		<pubDate>Mon, 22 Jan 2024 19:26:26 +0000</pubDate>
-				<category><![CDATA[MacOS]]></category>
-		<category><![CDATA[OpenCore]]></category>
-		<category><![CDATA[OpenCore csrutil disable]]></category>
-		<category><![CDATA[OpenCore Lagacy Patcher not SIP disable]]></category>
-		<category><![CDATA[OpenCore Lagacy Patcher SIP disable]]></category>
-		<category><![CDATA[OpenCore Legacy Patcher]]></category>
-		<category><![CDATA[OpenCore Legacy Patcher SIP]]></category>
-		<category><![CDATA[OpenCore SIP]]></category>
-		<guid isPermaLink="false">https://bilisimkurdu.github.io/?p=945</guid>
-
-					<description><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz, En başta gecikmeli de olsa yeni yılıda Allah&#8217;tan dilediklerinizin kabul olmasını ve yeni yılın güzellikleri yaşamanızı dilerim 🙂 Bu yazımız OpenCore ile SIP sistemini nasıl devredışı bırakacağımız üzerinde olacak. OpenCore Legacy Patcher&#8217;ın 1.2.0 ve 1.3.0 sürümünden kaynaklı bugtan ötürü Recovery&#8217;u ulaşılamaması sebebiyle kurtarmaya erişilememektedir. Konuyla alakalı bilgi; O sebeple OpenCore üzerinden System&#8230;</p>
-<p>The post <a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/">OpenCore Legacy Patcher Csrutil Disable</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>Merhaba Kıymetli Ziyaretçilerimiz,</p>
-
-
-
-<p>En başta gecikmeli de olsa yeni yılıda Allah&#8217;tan dilediklerinizin kabul olmasını ve yeni yılın güzellikleri yaşamanızı dilerim <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
-
-
-
-<p>Bu yazımız OpenCore ile SIP sistemini nasıl devredışı bırakacağımız üzerinde olacak.</p>
-
-
-
-<span id="more-945"></span>
-
-
-
-<p>OpenCore Legacy Patcher&#8217;ın 1.2.0 ve 1.3.0 sürümünden kaynaklı bugtan ötürü Recovery&#8217;u ulaşılamaması sebebiyle kurtarmaya erişilememektedir.</p>
-
-
-
-<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4002837437256869" crossorigin="anonymous"></script>
-<ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-4002837437256869" data-ad-slot="8890530034"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-
-
-<p>Konuyla alakalı bilgi;</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" title="OpenCore Legacy Patcher 1.2.1 Update [HOT FIX] + Recovery Is Broken - Black Screen Issue!!!" width="1180" height="664" src="https://www.youtube.com/embed/0x8pVFdmsp8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div></figure>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" title="OpenCore Legacy Patcher 1.3.0 Update - Warning for 2012-2014 Macs! + macOS Recovery Issues" width="1180" height="664" src="https://www.youtube.com/embed/zkO1KMT2NTc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div></figure>
-
-
-
-<p>O sebeple OpenCore üzerinden System Integrity Protection&#8217;u devredışı bırakacağız.</p>
-
-
-
-<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4002837437256869" crossorigin="anonymous"></script>
-<ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-4002837437256869" data-ad-slot="8890530034"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-
-
-<ul class="wp-block-list">
-<li>OpenCore Legacy Patcher ->Settings ->Securty aşamalarını takip ederek aşağıdaki tablodaki seçenekleri işaratleyiniz.</li>
-</ul>
-
-
-
-<p>SIP Etkin;</p>
-
-
-
-<p><img decoding="async" src="https://dortania.github.io/OpenCore-Legacy-Patcher/assets/img/OCLP-GUI-Settings-SIP-Enabled.f95aadf0.png" alt=""></p>
-
-
-
-<p>SIP Düşürülmüş (Root Patching)</p>
-
-
-
-<p><img decoding="async" src="https://dortania.github.io/OpenCore-Legacy-Patcher/assets/img/OCLP-GUI-Settings-SIP-Root-Patch.b983af09.png" alt=""></p>
-
-
-
-<p>SIP devredışı</p>
-
-
-
-<p><img decoding="async" src="https://dortania.github.io/OpenCore-Legacy-Patcher/assets/img/OCLP-GUI-Settings-SIP-Disabled.960a27d1.png" alt=""></p>
-
-
-
-<ul class="wp-block-list">
-<li>Akabinde &#8220;Return&#8221; butonuna tıklayınız.</li>
-</ul>
-
-
-
-<ul class="wp-block-list">
-<li>&#8220;Build and Install OpenCore&#8221; butonuna tıklayayarak OpenCore build edilir.</li>
-</ul>
-
-
-
-<ul class="wp-block-list">
-<li>Sistem yeniden başlatılır.</li>
-</ul>
-
-
-
-<p>Kaynak;</p>
-
-
-
-<p><a href="https://dortania.github.io/OpenCore-Legacy-Patcher/TROUBLESHOOTING.html#cannot-boot-macos-without-the-usb" target="_blank" rel="noopener" title="">https://dortania.github.io/OpenCore-Legacy-Patcher/TROUBLESHOOTING.html#cannot-boot-macos-without-the-usb</a></p>
-
-
-
-<p>Selametle kalınız <img src="https://s.w.org/images/core/emoji/16.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p>The post <a href="https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/">OpenCore Legacy Patcher Csrutil Disable</a> first appeared on <a href="https://bilisimkurdu.github.io">Bilişim Kurdu</a>.</p>]]></content:encoded>
-					
-					<wfw:commentRss>https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

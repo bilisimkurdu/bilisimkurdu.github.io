@@ -1,0 +1,33 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+@charset "UTF-8";
+
+.sembunyikan {
+	display: none !important;
+}
+#dhadb_update_notice {
+	color: #000000 !important;
+	background-color: rgba( 208, 25, 25, 0.10 ) !important;
+	border-left-color: #d01919 !important;
+}
+#dhadb_update_notice a {
+	color: #d01919 !important;
+	text-decoration: none !important;
+}
+#dhadb_update_notice a:hover {
+	text-decoration: underline !important;
+}
+#dhadb_admin_notice {
+	color: #000000 !important;
+	background-color: rgba( 88, 41, 187, 0.10 ) !important;
+	border-left-color: #5829bb !important;
+}
+#dhadb_admin_notice a {
+	color: #5829bb !important;
+	text-decoration: none !important;
+}
+#dhadb_admin_notice a:hover {
+	text-decoration: underline !important;
+}
