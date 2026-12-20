@@ -4,9 +4,11 @@
     const el             = element.createElement;    
     const { __ }         = i18n;    
     const { RichText,  AlignmentToolbar, BlockControls, InspectorControls, MediaUpload } = editor;
-    const {RadioControl, Popover, Button, IconButton,  TextareaControl, TextControl, ToggleControl, PanelBody, DateTimePicker } = components;
+    const {RadioControl, Popover, Button, TextareaControl, TextControl, ToggleControl, PanelBody, DateTimePicker } = components;
+    const IconButton = components.Button;
                 
     blocks.registerBlockType( 'saswp/job-block', {
+        apiVersion: 3,
         title: __('Job (SASWP)', 'schema-and-structured-data-for-wp'),
         icon: 'id',
         category: 'saswp-blocks',
@@ -89,6 +91,8 @@
                                              
         edit: function( props ) {
             
+            var useBlockProps = ( editor && editor.useBlockProps ) || ( window.wp && window.wp.blockEditor && window.wp.blockEditor.useBlockProps );
+            var blockProps = useBlockProps ? useBlockProps( { className: 'saswp-job-wrapper' } ) : { className: 'saswp-job-wrapper' };
             var attributes = props.attributes; 
             
             var job_data = el('fieldset',{className:''},
@@ -316,11 +320,14 @@
                 el(RadioControl,{
                     selected: attributes.job_types,
                     options : [
-                            { label: 'Freelance', value: 'freelance' },
-                            { label: 'Full Time', value: 'full_time' },
-                            { label: 'Internship', value: 'internship' },
-                            { label: 'Part Time', value: 'part_time' },
-                            { label: 'Temporary', value: 'temporary' },
+                            { label: 'FULL_TIME',  value: 'FULL_TIME'  },
+                            { label: 'PART_TIME',  value: 'PART_TIME'  },
+                            { label: 'CONTRACTOR', value: 'CONTRACTOR' },
+                            { label: 'TEMPORARY',  value: 'TEMPORARY'  },
+                            { label: 'INTERN',     value: 'INTERN'     },
+                            { label: 'VOLUNTEER',  value: 'VOLUNTEER'  },
+                            { label: 'PER_DIEM',   value: 'PER_DIEM'   },
+                            { label: 'OTHER',      value: 'OTHER'      },
 			],
                     onChange: function(value) {
                             props.setAttributes( { job_types: value } );
@@ -382,7 +389,7 @@
                         )
                 )
                 ),
-                el('div',{className:'saswp-job-wrapper'},
+                el('div', blockProps,
                 job_data
                 )
             ];

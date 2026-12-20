@@ -2,7 +2,47 @@ var saswp_attached_rv  = [];
 var saswp_attached_col = [];  
 var rmv_boolean        = false;
 var rmv_html           = '';
+
+
 jQuery(document).ready(function($){
+  
+  jQuery(".saswpforwp-colorpicker").wpColorPicker(); // Color picker
+  jQuery(".saswp-onclick-show").hide();
+//edit Schema page in show field for
+  var busines_stype = $('#schema_type').find(":selected").val();
+  if(busines_stype == 'local_business'){
+    $(document).ready(function(){
+      $(".saswp-business-type-tr").show();
+    }); 
+  }
+  if(busines_stype == 'CustomSchema'){
+    $(document).ready(function(){
+      $(".saswp-custom-schema-tr").show();
+      $(".saswp-schema-modify-section").hide();
+    }); 
+  }
+
+// home page title start
+  //add the home title name
+  var homepage_title = $("#saswp_breadcrumb_home_page_title").val();
+  $("#saswp_breadcrumb_home_page_title_text").val(homepage_title); 
+
+  //update and add title 
+  $('#saswp_breadcrumb_home_page_title_text').bind('keydown keyup',function (){
+    var newname = $(this).val();
+    $("#saswp_breadcrumb_home_page_title").val(newname); 
+  });
+// home page title end 
+
+ $(document).on("click", '#saswp_loc_display_on_front', function(){ 
+  
+      if( $(this).is(":checked") ){
+        $(".saswp-front-location-inst").removeClass('saswp_hide');        
+      }else{
+        $(".saswp-front-location-inst").addClass('saswp_hide');
+      }
+                       
+});
 
   function saswp_get_collection_condition_list_ajax(condition){
 
@@ -108,7 +148,7 @@ jQuery(document).ready(function($){
         
         if($(".saswp-enable-append-reviews").is(":checked")){
             tb_show(saswp_localize_data.translable_txt.attach_review, "#TB_inline??width=615&height=400&inlineId=saswp-embed-code-div");
-            $(document).find('#TB_window').width(600).height(415).css({'top':'200px', 'margin-top': '0px'});
+            $(document).find('#TB_window').width(600).height(430).css({'top':'200px', 'margin-top': '0px'});
             $(".saswp-attached-rv-count").show();
         }else{
             $(".saswp-attached-rv-count").hide();
@@ -225,6 +265,10 @@ jQuery(document).ready(function($){
                      });
                       $(".saswp-add-rv-automatic-list[data-type="+data_type+"]").append(html);                      
                  }
+              
+                 if(paged >= 10){
+                   $(".saswp-load-more-rv[data-type="+data_type+"]").addClass('saswp_hide');
+                 }
                  
                  if(response['message']){
                      
@@ -302,7 +346,9 @@ jQuery(document).ready(function($){
                     var html = '';
                         html    += '<tr>'
                                 + '<td style="width:12%;"><strong>'+saswp_localize_data.translable_txt.place_id+'</strong></td>'
-                                + '<td style="width:20%;"><input class="saswp-g-location-field" name="sd_data[saswp_reviews_location_name][]" type="text" value=""></td>'                                
+                                + '<td style="width:15%;"><input class="saswp-g-location-field" name="sd_data[saswp_reviews_location_name][]" type="text" value=""></td>'                                
+                                + '<td style="width:10%;"><strong>'+saswp_localize_data.translable_txt.language+'</strong></td>'
+                                + '<td style="width:10%;"><input class="saswp-g-language-field" name="sd_data[saswp_reviews_language_name][]" type="text" value="" placeholder="nl"></td>'                                
                                 + '<td style="width:10%;"><strong>'+saswp_localize_data.translable_txt.reviews+'</strong></td>'
                                 + '<td style="width:10%;">'+blocks_field+'</td>'                                                            
                                 + '<td style="width:10%;"><a class="button button-default saswp-fetch-g-reviews">'+saswp_localize_data.translable_txt.fetch+'</a></td>'
@@ -322,7 +368,9 @@ jQuery(document).ready(function($){
               current.addClass('updating-message');
                                           
               var location           = $(this).parent().parent().find('.saswp-g-location-field').val();
+              var language           = $(this).parent().parent().find('.saswp-g-language-field').val();
               var blocks             = $(this).parent().parent().find('.saswp-g-blocks-field').val();
+              
               var g_api              = $("#saswp_google_place_api_key").val();
               var reviews_api        = $("#reviews_addon_license_key").val();
               var reviews_api_status = $("#reviews_addon_license_key_status").val();
@@ -361,7 +409,7 @@ jQuery(document).ready(function($){
                                   type: "POST",    
                                   url:ajaxurl,                    
                                   dataType: "json",
-                                  data:{action:"saswp_fetch_google_reviews",reviews_api_status:reviews_api_status, reviews_api:reviews_api,location:location,blocks:blocks,g_api:g_api,premium_status:premium_status, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                                  data:{action:"saswp_fetch_google_reviews",reviews_api_status:reviews_api_status, reviews_api:reviews_api,location:location, language:language, blocks:blocks,g_api:g_api,premium_status:premium_status, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
                                   success:function(response){    
                                       if(response['status'] =='t'){
                                          current.parent().parent().find('.saswp-rv-fetched-msg').text(saswp_localize_data.translable_txt.success);
@@ -538,10 +586,14 @@ jQuery(document).ready(function($){
         }                                                                
         $(this).siblings().removeClass("nav-tab-active");
         $(this).addClass("nav-tab-active");
-        $(".form-wrap").find(".saswp-"+currentTab).siblings().hide();
-        $(".form-wrap .saswp-"+currentTab).show();
+        if(currentTab=="premium_features" && jQuery(this).attr('data-extmgr')=='yes'){
+            window.location.href = "edit.php?post_type=saswp&page=saswp-extension-manager";
+        }else{
+        $(".saswp-settings-form-wrap").find(".saswp-"+currentTab).siblings().hide();
+        $(".saswp-settings-form-wrap .saswp-"+currentTab).show();
         window.history.pushState("", "", href);
         return false;
+    }
 });     
     $(".saswp-schame-type-select").select2();
     $(".saswp-schame-type-select").change(function(e){
@@ -556,7 +608,7 @@ jQuery(document).ready(function($){
               // $(this).find('select').attr('disabled', true);
            }                               
         });              
-        if(schematype == 'TechArticle' || schematype == 'Article' || schematype == 'Blogposting' || schematype == 'NewsArticle' || schematype == 'WebPage'){
+        if(schematype == 'TechArticle' || schematype == 'Article' || schematype == 'ScholarlyArticle' || schematype == 'Blogposting' || schematype == 'NewsArticle' || schematype == 'AnalysisNewsArticle' || schematype == 'AskPublicNewsArticle' || schematype == 'BackgroundNewsArticle' || schematype == 'OpinionNewsArticle' || schematype == 'ReportageNewsArticle' || schematype == 'ReviewNewsArticle' || schematype == 'WebPage' || schematype == 'ItemPage'){
 
             $(".saswp-enable-speakable").parent().parent().show();
         }else{
@@ -577,12 +629,14 @@ jQuery(document).ready(function($){
            || schematype == 'SoftwareApplication'
            || schematype == 'Event'
            || schematype == 'VideoGame'
-           || schematype == 'Service'
            || schematype == 'AudioObject'
            || schematype == 'VideoObject'
            || schematype == 'local_business'
            || schematype == 'Product'
            || schematype == 'Review'
+           || schematype == 'VacationRental'
+           || schematype == 'CriticReview'
+            || schematype == 'UserReview'
 
            ){
                         
@@ -597,8 +651,9 @@ jQuery(document).ready(function($){
         }else{
           $(".saswp-enable-markup-class").parent().parent().hide();
         }
-
+        $("#saswp_location_meta_box").addClass('saswp_hide');
         if(schematype == 'local_business'){
+          $("#saswp_location_meta_box").removeClass('saswp_hide');
          $(".saswp-option-table-class tr").eq(1).show();   
          $(".saswp-business-text-field-tr").show();
          $(".saswp-option-table-class tr").find('select').attr('disabled', false);            
@@ -612,7 +667,7 @@ jQuery(document).ready(function($){
          $(".saswp-event-text-field-tr").show();
          $(".saswp-option-table-class tr").find('select').attr('disabled', false);
          }
-         if(schematype == 'Review'){            
+         if(schematype == 'Review' || schematype == 'ReviewNewsArticle' || schematype == 'CriticReview' || schematype == 'UserReview'){            
          $(".saswp-review-text-field-tr").show();  
          $(".saswp-option-table-class tr").find('select').attr('disabled', false); 
          $(".saswp-item-reivewed-list").change();
@@ -625,7 +680,44 @@ jQuery(document).ready(function($){
          }else{
          $(".saswp-schema-modify-section").show();      
          }
+        if(schematype == 'CollectionPage'){     
+            $(".saswp-schema-modify-section").hide();  
+            $(".saswp-collection-page-text-field-tr").show();  
+            $(".saswp-option-table-class tr").find('select').attr('disabled', false); 
+            $(".saswp-collection-page-item-type-list").change();                
+          }else{
+            $(".saswp-schema-modify-section").show();    
+        }
+         if(schematype == 'BreadCrumbs'){  
+          $(".saswp-schema-modify-section").hide();  
+          }else{
+          $(".saswp-schema-modify-section").show();      
+          }
+          if(schematype == 'ItemList' || schematype == 'CustomSchema'){  
+          $(".saswp-schema-modify-section").hide();  
+          }else{
+          $(".saswp-schema-modify-section").show();      
+          }
+          if(schematype == 'CustomSchema'){
+              $(".saswp-custom-schema-tr").show();
+          }else{
+              $(".saswp-custom-schema-tr").hide();
+          }
+        if(schematype == 'FAQ'){
+          $(".saswp-enable-faq-markup-class").parent().parent().show();
+        }else{
+          $(".saswp-enable-faq-markup-class").parent().parent().hide();
+        }
+        if(schematype == 'Organization'){
+            $(".saswp-organization-type-tr").show();
+            $(".saswp-option-table-class tr").find('select').attr('disabled', false);
+        }
+        if(schematype == 'WebPage'){            
+            $(".saswp-webpage-type-tr").show();
+            $(".saswp-option-table-class tr").find('select').attr('disabled', false);
+        }
          saswp_enable_rating_review();
+         saswp_enable_rating_automate();
             
         $(".saswp-manual-modification").html('');    
         $('.saswp-static-container .spinner').addClass('is-active');
@@ -644,7 +736,7 @@ jQuery(document).ready(function($){
               
             });
             
-            if(schematype == 'HowTo' || schematype == 'local_business' || schematype == 'FAQ'){
+            if(schematype == 'HowTo' || schematype == 'local_business' || schematype == 'FAQ' || schematype == 'Service' || schematype == 'qanda' || schematype == 'Course'){
                 
                 $(".saswp-enable-modify-schema").show();
                 
@@ -670,7 +762,7 @@ jQuery(document).ready(function($){
                }                               
             }); 
             
-            if(schematype == 'TechArticle' || schematype == 'Article' || schematype == 'Blogposting' || schematype == 'NewsArticle' || schematype == 'WebPage'){
+            if(schematype == 'TechArticle' || schematype == 'Article' || schematype == 'ScholarlyArticle' || schematype == 'Blogposting' || schematype == 'NewsArticle' || schematype == 'AnalysisNewsArticle' || schematype == 'AskPublicNewsArticle' || schematype == 'BackgroundNewsArticle' || schematype == 'OpinionNewsArticle' || schematype == 'ReportageNewsArticle' || schematype == 'ReviewNewsArticle' || schematype == 'WebPage'){
                
                 $(".saswp-enable-speakable").parent().parent().show();
             }else{
@@ -690,13 +782,15 @@ jQuery(document).ready(function($){
                || schematype == 'TVSeries'
                || schematype == 'SoftwareApplication'
                || schematype == 'Event'
-               || schematype == 'VideoGame'
-               || schematype == 'Service'               
+               || schematype == 'VideoGame'               
                || schematype == 'AudioObject'
                || schematype == 'VideoObject'
                || schematype == 'local_business'
                || schematype == 'Product'
                || schematype == 'Review'
+               || schematype == 'VacationRental'
+                || schematype == 'CriticReview'
+                || schematype == 'UserReview'
                
                ){
                
@@ -710,14 +804,15 @@ jQuery(document).ready(function($){
             }else{
               $(".saswp-enable-markup-class").parent().parent().hide();
             }
-            
+            $("#saswp_location_meta_box").addClass('saswp_hide');
             if(schematype == 'local_business'){
                 $(".saswp-"+businesstype+'-tr').show(); 
                 $(".saswp-business-text-field-tr").show(); 
-                $(".saswp-"+businesstype+'-tr').find('select').attr('disabled', false);            
+                $(".saswp-"+businesstype+'-tr').find('select').attr('disabled', false);   
+                $("#saswp_location_meta_box").removeClass('saswp_hide');         
             } 
                           
-             if(schematype == 'Review'){            
+             if(schematype == 'Review' || schematype == 'ReviewNewsArticle' || schematype == 'CriticReview' || schematype == 'UserReview'){            
                 $(".saswp-review-text-field-tr").show(); 
                 $(".saswp-review-text-field-tr").find('select').attr('disabled', false);
              }
@@ -728,12 +823,42 @@ jQuery(document).ready(function($){
               }else{
                 $(".saswp-schema-modify-section").show();    
               }
+            if(schematype == 'CollectionPage'){     
+                $(".saswp-schema-modify-section").hide();  
+                $(".saswp-collection-page-text-field-tr").show();  
+                $(".saswp-option-table-class tr").find('select').attr('disabled', false);                 
+              }else{
+                $(".saswp-schema-modify-section").show();    
+              }
              if(schematype == 'Event'){            
                 $(".saswp-event-text-field-tr").show();
                 $(".saswp-option-table-class tr").find('select').attr('disabled', false);
              }
-             
+             if(schematype == 'BreadCrumbs'){  
+              $(".saswp-schema-modify-section").hide();  
+              }else{
+              $(".saswp-schema-modify-section").show();      
+              }
+              if(schematype == 'ItemList'){  
+              $(".saswp-schema-modify-section").hide();  
+              }else{
+              $(".saswp-schema-modify-section").show();      
+              }
+            if(schematype == 'FAQ'){
+              $(".saswp-enable-faq-markup-class").parent().parent().show();
+            }else{
+              $(".saswp-enable-faq-markup-class").parent().parent().hide();
+            }
+            if(schematype == 'Organization'){
+                $(".saswp-organization-type-tr").show();
+                $(".saswp-option-table-class tr").find('select').attr('disabled', false);
+            }
+            if(schematype == 'WebPage'){            
+                $(".saswp-webpage-type-tr").show();
+                $(".saswp-option-table-class tr").find('select').attr('disabled', false);
+            }
             saswp_enable_rating_review();
+            saswp_enable_rating_automate();
         }).change(); 
         
         
@@ -924,6 +1049,14 @@ jQuery(document).ready(function($){
                             $("#saswp-for-amp").val(0);  
                           }                                           
                       break;
+                      case 'saswp-for-cschema-checkbox':
+                          
+                          if ($(this).is(':checked')) {              
+                            $("#saswp-for-cschema").val(1);  
+                          }else{
+                            $("#saswp-for-cschema").val(0);  
+                          }                                           
+                      break;
                       case 'saswp_kb_contact_1_checkbox':
                           
                         if ($(this).is(':checked')) {              
@@ -949,9 +1082,25 @@ jQuery(document).ready(function($){
                             if ($(this).is(':checked')) {              
                                 $("#saswp_archive_schema").val(1);
                                 $(".saswp_archive_schema_type_class").parent().parent().show();
+                                $(".saswp_archive_list_type_class").parent().parent().show();
+                                if($('.saswp_archive_list_type_class').val() == 'ItemList'){
+                                    $(".saswp_archive_schema_type_class").parent().parent().hide();    
+                                }
                               }else{
                                 $("#saswp_archive_schema").val(0);           
                                 $(".saswp_archive_schema_type_class").parent().parent().hide();
+                                $(".saswp_archive_list_type_class").parent().parent().hide();
+                              }
+                      break;
+
+                  case 'saswp_author_schema_checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                                $("#saswp_author_schema").val(1);
+                                $(".saswp_author_schema_type_class").parent().parent().show();
+                              }else{
+                                $("#saswp_author_schema").val(0);
+                                $(".saswp_author_schema_type_class").parent().parent().hide();
                               }
                       break;
                       
@@ -983,15 +1132,39 @@ jQuery(document).ready(function($){
                               $("#saswp_breadcrumb_remove_cat").val(0);           
                             }
                       break;
-                      
-                      case 'saswp_breadcrumb_schema_checkbox':
+
+                      case 'saswp_breadcrumb_exclude_shop_checkbox':
                           
                             if ($(this).is(':checked')) {              
+                              $("#saswp_breadcrumb_exclude_shop").val(1);             
+                            }else{
+                              $("#saswp_breadcrumb_exclude_shop").val(0);           
+                            }
+                      break;
+                      
+                      case 'saswp_breadcrumb_include_parent_cat_checkbox':
+                          
+                        if ($(this).is(':checked')) {              
+                          $("#saswp_breadcrumb_include_parent_cat").val(1);             
+                        }else{
+                          $("#saswp_breadcrumb_include_parent_cat").val(0);           
+                        }
+                      break;
+                      
+                      case 'saswp_breadcrumb_schema_checkbox':
+                            
+                            if ($(this).is(':checked')) {              
                               $("#saswp_breadcrumb_schema").val(1);  
-                              $("#saswp_breadcrumb_remove_cat").parent().parent().show();             
+                              $("#saswp_breadcrumb_remove_cat").parent().parent().show(); 
+                              $("#saswp_breadcrumb_exclude_shop").parent().parent().show(); 
+                              $("#saswp_breadcrumb_include_parent_cat").parent().parent().show();
+                              $("#saswp_breadcrumb_home_page_title_text").parent().parent().show();               
                             }else{
                               $("#saswp_breadcrumb_schema").val(0);           
                               $("#saswp_breadcrumb_remove_cat").parent().parent().hide();  
+                              $("#saswp_breadcrumb_exclude_shop").parent().parent().hide();  
+                              $("#saswp_breadcrumb_include_parent_cat").parent().parent().hide(); 
+                              $("#saswp_breadcrumb_home_page_title_text").parent().parent().hide();  
                             }
 
                       break;
@@ -1002,6 +1175,15 @@ jQuery(document).ready(function($){
                               $("#saswp_comments_schema").val(1);             
                             }else{
                               $("#saswp_comments_schema").val(0);           
+                            }
+                      break;
+                      
+                      case 'saswp_remove_version_tag_checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp_remove_version_tag").val(1);             
+                            }else{
+                              $("#saswp_remove_version_tag").val(0);           
                             }
                       break;
                       
@@ -1017,19 +1199,27 @@ jQuery(document).ready(function($){
                       case 'saswp-review-module-checkbox':
                           
                             if ($(this).is(':checked')) {              
-                              $("#saswp-review-module").val(1);             
+                              $("#saswp-review-module").val(1);
+                              $('.saswp-rating-box-app-fields').removeClass('saswp_hide');             
+                              $('#saswp-rtb-link').removeClass('saswp_hide');             
                             }else{
-                              $("#saswp-review-module").val(0);           
+                              $("#saswp-review-module").val(0);
+                              $('.saswp-rating-box-app-fields').addClass('saswp_hide');
+                              $('#saswp-rtb-link').addClass('saswp_hide');           
                             }
                       break;
 
                       case 'saswp-stars-rating-checkbox':
                           
                             if ($(this).is(':checked')) { 
-                              $(".saswp-stars-post-table").removeClass('saswp_hide');             
+                              $(".saswp-stars-post-table").removeClass('saswp_hide');  
+                              $(this).parent().parent().next().removeClass('saswp_hide');           
+                              $('.saswp-rf-page-settings-container').removeClass('saswp_hide');           
                               $("#saswp-stars-rating").val(1);             
                             }else{
+                              $(this).parent().parent().next().addClass('saswp_hide');
                               $(".saswp-stars-post-table").addClass('saswp_hide');
+                              $('.saswp-rf-page-settings-container').addClass('saswp_hide'); 
                               $("#saswp-stars-rating").val(0);           
                             }
                       break;
@@ -1101,6 +1291,17 @@ jQuery(document).ready(function($){
                             }
                       break;
 
+                      case 'saswp_woocommerce_archive_checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp_woocommerce_archive").val(1); 
+                              $(".saswp_woocommerce_archive_list_type_class").parent().parent().show();                             
+                            }else{
+                              $("#saswp_woocommerce_archive").val(0);  
+                              $(".saswp_woocommerce_archive_list_type_class").parent().parent().hide();                                       
+                            }
+                      break;
+
                       case 'saswp-wpecommerce-checkbox':
                           saswp_compatibliy_notes(current, id); 
                             if ($(this).is(':checked')) {              
@@ -1118,6 +1319,17 @@ jQuery(document).ready(function($){
                               $("#saswp_default_review").val(0);                                         
                             }
                       break;
+
+                      case 'saswp-single-price-product-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-single-price-product").val(1); 
+                              $(".saswp-single-price-opt").parent().parent().show();                             
+                            }else{
+                              $("#saswp-single-price-product").val(0); 
+                              $(".saswp-single-price-opt").parent().parent().hide();                                        
+                            }
+                      break;
                       
                       case 'saswp-extra-checkbox':
                           saswp_compatibliy_notes(current, id); 
@@ -1127,7 +1339,16 @@ jQuery(document).ready(function($){
                               $("#saswp-extra").val(0);           
                             }
                       break;
-                      
+
+                      case 'saswp-enfold-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-enfold").val(1);             
+                            }else{
+                              $("#saswp-enfold").val(0);           
+                            }
+                      break;
+
                       case 'saswp-soledad-checkbox':
                           saswp_compatibliy_notes(current, id); 
                             if ($(this).is(':checked')) {              
@@ -1188,6 +1409,33 @@ jQuery(document).ready(function($){
                               $("#saswp-polylang").val(1);             
                             }else{
                               $("#saswp-polylang").val(0);           
+                            }
+                      break;
+                      
+                      case 'saswp-translatepress-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-translatepress").val(1);             
+                            }else{
+                              $("#saswp-translatepress").val(0);           
+                            }
+                      break;
+
+                      case 'saswp-autolistings-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-autolistings").val(1);             
+                            }else{
+                              $("#saswp-autolistings").val(0);           
+                            }
+                      break;
+
+                      case 'saswp-wpml-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-wpml").val(1);             
+                            }else{
+                              $("#saswp-wpml").val(0);           
                             }
                       break;
 
@@ -1308,6 +1556,15 @@ jQuery(document).ready(function($){
                             }
                       break;
 
+                      case 'saswp-realestate-7-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-realestate-7").val(1);             
+                            }else{
+                              $("#saswp-realestate-7").val(0);           
+                            }
+                      break;
+
                       case 'saswp-stamped-checkbox':
                           saswp_compatibliy_notes(current, id); 
                             if ($(this).is(':checked')) {              
@@ -1406,6 +1663,15 @@ jQuery(document).ready(function($){
                               $("#saswp-wp-event-manager").val(0);           
                             }
                       break;
+
+                      case 'saswp-wp-event-solution-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-wp-event-solution").val(1);             
+                            }else{
+                              $("#saswp-wp-event-solution").val(0);           
+                            }
+                      break;
                       
                       case 'saswp-events-manager-checkbox':
                           saswp_compatibliy_notes(current, id); 
@@ -1442,6 +1708,15 @@ jQuery(document).ready(function($){
                               $("#saswp-modern-events-calendar").val(0);           
                             }
                       break;
+                      
+                      case 'saswp-event-prime-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-event-prime").val(1);             
+                            }else{
+                              $("#saswp-event-prime").val(0);           
+                            }
+                      break;
                                                                  
                       case 'saswp-woocommerce-booking-checkbox':
                           saswp_compatibliy_notes(current, id); 
@@ -1451,6 +1726,15 @@ jQuery(document).ready(function($){
                             }else{
                               $("#saswp-woocommerce-booking").val(0); 
                               $("#saswp-woocommerce-booking-main").val(0); 
+                            }
+                      break;
+                      
+                      case 'saswp-woo-discount-rules-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-woo-discount-rules").val(1);  
+                            }else{
+                              $("#saswp-woo-discount-rules").val(0); 
                             }
                       break;
                       
@@ -1480,6 +1764,15 @@ jQuery(document).ready(function($){
                               $("#saswp-defragment").val(1);             
                             }else{
                               $("#saswp-defragment").val(0);           
+                            }
+                      break;
+                      
+                      case 'saswp-template-builder-checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-template-builder").val(1);             
+                            }else{
+                              $("#saswp-template-builder").val(0);           
                             }
                       break;
                       
@@ -1606,6 +1899,15 @@ jQuery(document).ready(function($){
                             }
                       break;
                       
+                      case 'saswp-wpforo-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-wpforo").val(1);                                
+                            }else{
+                              $("#saswp-wpforo").val(0);                                          
+                            }
+                      break;
+                      
                       case 'saswp-microdata-cleanup-checkbox':
                           
                             if ($(this).is(':checked')) {              
@@ -1624,6 +1926,36 @@ jQuery(document).ready(function($){
                             }
                             
                       break;
+                      
+                      case 'saswp-archive-images-checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-archive-images").val(1);                                
+                            }else{
+                              $("#saswp-archive-images").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-full-heading-checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-full-heading").val(1);                                
+                            }else{
+                              $("#saswp-full-heading").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-truncate-product-description-checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-truncate-product-description").val(1);                                
+                            }else{
+                              $("#saswp-truncate-product-description").val(0);                                          
+                            }
+                            
+                      break;
 
                       case 'saswp-rss-feed-image-checkbox':
                           
@@ -1631,6 +1963,26 @@ jQuery(document).ready(function($){
                               $("#saswp-rss-feed-image").val(1);                                
                             }else{
                               $("#saswp-rss-feed-image").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-default-videoobject-checkbox':
+                          
+                            if ($(this).is(':checked')) {
+                              $("#saswp-default-videoobject").val(1);
+                            }else{
+                              $("#saswp-default-videoobject").val(0);
+                            }
+                            
+                      break;
+
+                      case 'saswp-image-resizing-checkbox':
+                          
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-image-resizing").val(1);                                
+                            }else{
+                              $("#saswp-image-resizing").val(0);                                          
                             }
                             
                       break;
@@ -1664,6 +2016,16 @@ jQuery(document).ready(function($){
                             }
                             
                       break;
+
+                     case 'saswp-or-checkbox':
+                          
+                            if ($(this).is(':checked')) {
+                              $("#saswp-or").val(1);                                
+                            }else{
+                              $("#saswp-or").val(0);                                          
+                            }
+                            
+                      break;
                       
                       case 'saswp-testimonial-pro-checkbox':
                           
@@ -1693,6 +2055,16 @@ jQuery(document).ready(function($){
                               $("#saswp-ampforwp").val(0);                                          
                             }
                             
+                      break;
+
+                      case 'saswp-bunyadamp-checkbox':
+                        saswp_compatibliy_notes(current, id); 
+                         if ($(this).is(':checked')) {              
+                           $("#saswp-bunyadamp").val(1);                                
+                         }else{
+                           $("#saswp-bunyadamp").val(0);                                          
+                         }
+                         
                       break;
                       
                       case 'saswp-wpreviewslider-checkbox':
@@ -1763,7 +2135,8 @@ jQuery(document).ready(function($){
                                 success:function(response){   
                                   
                                   if(response.status == 't'){
-                                    $("#saswp-resized-image-folder").val(1);                                
+                                    $("#saswp-resized-image-folder").val(1);
+                                    $("#saswp-resized-image-folder-checkbox").after('<a class="saswp-clear-images button button-default">Clear Images</a>');                                  
                                   }else{
                                     resized_id.prop("checked", false);
                                     resized_id.next().text(response.message);
@@ -1779,7 +2152,8 @@ jQuery(document).ready(function($){
                                 });
                                                                                          
                             }else{
-                              $("#saswp-resized-image-folder").val(0);                                          
+                              $("#saswp-resized-image-folder").val(0);  
+                              $(".saswp-clear-images").remove();                                        
                             }
                             
                       break;
@@ -1833,6 +2207,34 @@ jQuery(document).ready(function($){
                             
                       break;
 
+                      case 'saswp-ultimatemember-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-ultimatemember").val(1);                                
+                            }else{
+                              $("#saswp-ultimatemember").val(0);                                          
+                            }
+                            
+                      break;
+                      case 'saswp-showcaseidx-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-showcaseidx").val(1);                                
+                            }else{
+                              $("#saswp-showcaseidx").val(0);                                          
+                            }
+                            
+                      break;
+                      case 'saswp-realtypress-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-realtypress").val(1);                                
+                            }else{
+                              $("#saswp-realtypress").val(0);                                          
+                            }
+                            
+                      break;
+
                       case 'saswp-arconixfaq-checkbox':
                            saswp_compatibliy_notes(current, id); 
                             if ($(this).is(':checked')) {              
@@ -1869,6 +2271,16 @@ jQuery(document).ready(function($){
                               $("#saswp-simplejobboard").val(1);                                
                             }else{
                               $("#saswp-simplejobboard").val(0);                                          
+                            }
+                            
+                      break;
+                      
+                      case 'saswp-wpjobboard-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-wpjobboard").val(1);                                
+                            }else{
+                              $("#saswp-wpjobboard").val(0);                                          
                             }
                             
                       break;
@@ -1962,6 +2374,26 @@ jQuery(document).ready(function($){
                             }
                             
                       break;
+                      
+                      case 'saswp-jolifaq-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-jolifaq").val(1);                                
+                            }else{
+                              $("#saswp-jolifaq").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-ameliabooking-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-ameliabooking").val(1);                                
+                            }else{
+                              $("#saswp-ameliabooking").val(0);                                          
+                            }
+                            
+                      break;
 
                       case 'saswp-easyaccordion-checkbox':
                            saswp_compatibliy_notes(current, id); 
@@ -1979,6 +2411,26 @@ jQuery(document).ready(function($){
                               $("#saswp-helpiefaq").val(1);                                
                             }else{
                               $("#saswp-helpiefaq").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-mooberrybm-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-mooberrybm").val(1);                                
+                            }else{
+                              $("#saswp-mooberrybm").val(0);                                          
+                            }
+                            
+                      break;
+
+                      case 'saswp-novelist-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-novelist").val(1);                                
+                            }else{
+                              $("#saswp-novelist").val(0);                                          
                             }
                             
                       break;
@@ -2181,16 +2633,6 @@ jQuery(document).ready(function($){
                             
                       break;
                       
-                      case 'saswp-betteramp-checkbox':
-                           saswp_compatibliy_notes(current, id); 
-                            if ($(this).is(':checked')) {              
-                              $("#saswp-betteramp").val(1);                                
-                            }else{
-                              $("#saswp-betteramp").val(0);                                          
-                            }
-                            
-                      break;
-                      
                       case 'saswp-wpamp-checkbox':
                            saswp_compatibliy_notes(current, id); 
                             if ($(this).is(':checked')) {              
@@ -2200,7 +2642,53 @@ jQuery(document).ready(function($){
                             }
                             
                       break;
-                                            
+                           
+                      case 'saswp-publish-press-authors-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-publish-press-authors").val(1);             
+                            }else{
+                              $("#saswp-publish-press-authors").val(0);           
+                            }
+                      break;
+
+                        case 'saswp-easy-liveblogs-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-easy-liveblogs").val(1);                                
+                            }else{
+                              $("#saswp-easy-liveblogs").val(0);                                          
+                            }
+                      break;
+
+                        case 'saswp-foogallery-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-foogallery").val(1);                                
+                            }else{
+                              $("#saswp-foogallery").val(0);                                          
+                            }
+                      break;
+
+                         case 'saswp-foxizcore-checkbox':
+                          saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-foxizcore").val(1);                                
+                            }else{
+                              $("#saswp-foxizcore").val(0);                                          
+                            }
+                      break;
+
+                    case 'saswp-divisupremepro-checkbox':
+                           saswp_compatibliy_notes(current, id); 
+                            if ($(this).is(':checked')) {              
+                              $("#saswp-divisupremepro").val(1);                                
+                            }else{
+                              $("#saswp-divisupremepro").val(0);                                          
+                            }
+                            
+                      break;
+                                       
                       default:
                           break;
                   }
@@ -2267,6 +2755,26 @@ jQuery(document).ready(function($){
                          }
                          
                          $(".saswp_image_div_"+id).html('<div class="saswp_image_thumbnail"><img class="saswp_image_prev" src="'+attachment.url+'"/><a data-id="'+id+'" href="#" class="saswp_prev_close">X</a></div>'+smaller_img_notice);
+                         
+                         if(id == "saswp_collection_image"){
+                            $(".saswp_image_div_"+id).html('<div class="saswp_image_thumbnail"><img class="saswp_image_prev" src="'+attachment.url+'" style="max-width: 100px; max-height: 100px;"/></div>'+smaller_img_notice);
+                            $('.saswp-r1-aimg').each(function(i, e){
+                                let imgSrc = $(this).children('img').attr('src');
+                                let dataDefaultFlag = $(this).children('img').attr('data-is-default-img');
+                                if(dataDefaultFlag == 0){
+                                    $(this).children('img').attr('src', attachment.url);
+                                }
+                            }); 
+
+                            $('.saswp-rc-a').each(function(i, e){
+                                let imgSrc = $(this).children('img').attr('src');
+                                let dataDefaultFlag = $(this).children('img').attr('data-is-default-img');
+                                if(dataDefaultFlag == 0){
+                                    $(this).children('img').attr('src', attachment.url);
+                                }
+                            });
+
+                         }
                         
     })
     .open();
@@ -2305,7 +2813,7 @@ jQuery(document).ready(function($){
                     current.addClass('updating-message');
 
                     $.get(ajaxurl, 
-                      { action:"saswp_modify_schema_post_enable", schema_id:schema_id, post_id: saswp_localize_data.post_id,saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                      { action:"saswp_modify_schema_post_enable",tag_ID:saswp_localize_data.tag_ID, schema_id:schema_id, post_id: saswp_localize_data.post_id,saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
                        function(response){                           
                                                   
                         $(".saswp-post-specific-wrapper[data-id="+schema_id+"] .saswp-post-specific-setting").after(response);
@@ -2318,6 +2826,7 @@ jQuery(document).ready(function($){
                         saswp_schema_datepicker();
                         saswp_schema_timepicker();
                         saswp_enable_rating_review();
+                        saswp_enable_rating_automate();
                         saswp_item_reviewed_call();
 
                       });
@@ -2333,7 +2842,7 @@ jQuery(document).ready(function($){
                     current.addClass('updating-message');
 
                     $.post(ajaxurl, 
-                      { action:"saswp_modify_schema_post_restore", schema_id:schema_id, post_id: saswp_localize_data.post_id,saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                      { action:"saswp_modify_schema_post_restore", tag_ID:saswp_localize_data.tag_ID, schema_id:schema_id, post_id: saswp_localize_data.post_id,saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
                        function(response){    
                         current.removeClass('updating-message');                                               
 
@@ -2355,10 +2864,18 @@ jQuery(document).ready(function($){
     $(document).on("change",".saswp-schema-type-toggle", function(e){
                var schema_id = $(this).attr("data-schema-id"); 
                var post_id =   $(this).attr("data-post-id");     
-               var modified = $(".saswp_modify_this_schema_hidden_"+schema_id).val();
+               var post_id =   $(this).attr("data-post-id");   
+               var modified = $(".saswp_modify_this_schema_hidden_"+schema_id).val(); 
+               var schema_name =   $(this).attr("data-schema-name"); 
+             
                if($(this).is(':checked')){
                     var status = 0;  
-               
+                    $("."+schema_name).empty();
+                    $("."+schema_name).text('Enable '+schema_name+' on this page');
+
+                    $(".custom").empty();
+                    $(".custom").text('Enable custom schema on this page');
+                  
                     $(".saswp-ps-toggle[schema-id="+schema_id+"]").addClass('saswp_hide'); 
                     $(".saswp-restore-schema[schema-id="+schema_id+"]").parent().addClass('saswp_hide');
                     $(".saswp-modify-schema[schema-id="+schema_id+"]").parent().addClass('saswp_hide');
@@ -2366,13 +2883,23 @@ jQuery(document).ready(function($){
                     $("#saswp_custom_schema_field[schema-id="+schema_id+"]").parent().addClass('saswp_hide');
                               
                }else{
-                   $("#saswp_custom_schema_field[schema-id="+schema_id+"]").parent().removeClass('saswp_hide');
-                  if(modified == 1){
+                    $("#saswp_custom_schema_field[schema-id="+schema_id+"]").parent().removeClass('saswp_hide');
+
+                    $(".custom").empty();
+                    $(".custom").text('Disable custom schema on this page');
+
+                   if(modified == 1){
+                    $("."+schema_name).empty();
+                    $("."+schema_name).text('Disable '+schema_name+' on this page');
+
                     $(".saswp-ps-toggle[schema-id="+schema_id+"]").removeClass('saswp_hide'); 
                     $(".saswp-restore-schema[schema-id="+schema_id+"]").parent().removeClass('saswp_hide');
                   }else{
+                    $("."+schema_name).empty();
+                    $("."+schema_name).text('Disable '+schema_name+' on this page');
+
                     $(".saswp-modify-schema[schema-id="+schema_id+"]").parent().removeClass('saswp_hide'); 
-                     $(".saswp-ps-toggle[schema-id="+schema_id+"]").addClass('saswp_hide'); 
+                    $(".saswp-ps-toggle[schema-id="+schema_id+"]").addClass('saswp_hide'); 
                     $(".saswp-restore-schema[schema-id="+schema_id+"]").parent().addClass('saswp_hide');
                   } 
                    
@@ -2382,7 +2909,13 @@ jQuery(document).ready(function($){
                             type: "POST",    
                             url:ajaxurl,                    
                             dataType: "json",
-                            data:{action:"saswp_enable_disable_schema_on_post",status:status, schema_id:schema_id, post_id:post_id, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            data:{
+                              action:"saswp_enable_disable_schema_on_post",
+                              status:status, 
+                              schema_id:schema_id, 
+                              post_id:post_id,
+                              req_from:saswp_localize_data.req_from, 
+                              saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
                             success:function(response){                                                     
                             },
                             error: function(response){                    
@@ -2438,18 +2971,26 @@ jQuery(document).ready(function($){
                                
                                $("#"+add_on+"_addon_license_key_status").val(response['status']);
                                                                 
-                              if(response['status'] =='active'){  
+                               if(response['status'] =='active' && response['days_remaining']<0){
+                                $("span.saswp_inactive_status_reviews").text('Expired');
+                                $("span.saswp_inactive_status_reviews").css({ color: "red", "font-weight": "400" });
+                              }
+                            else if(response['status'] =='active'){  
                                $(".saswp-"+add_on+"-dashicons").addClass('dashicons-yes');
                                $(".saswp-"+add_on+"-dashicons").removeClass('dashicons-no-alt');
                                $(".saswp-"+add_on+"-dashicons").css("color", "green");
                                
                                $(".saswp_license_activation[add-on='" + add_on + "']").attr("license-status", "inactive");
                                $(".saswp_license_activation[add-on='" + add_on + "']").text("Deactivate");
-                               
+                               $("span.addon-activated_reviews").css({ color: "green", "margin-left": "8px", "font-weight": "400" });                               
                                $(".saswp_license_status_msg[add-on='" + add_on + "']").text('Activated');
                                
                                $(".saswp_license_status_msg[add-on='" + add_on + "']").css("color", "green");                                
                                $(".saswp_license_status_msg[add-on='" + add_on + "']").text(response['message']);
+
+                               $("span.inactive_status_" + add_on + "").text('Active');
+                               $("span.inactive_status_" + add_on + "").css({color:"green","margin-left":"8px","font-weight":"400"});
+                               $("span.inactive_status_" + add_on + "").removeClass("inactive_status_" + add_on + "").addClass("addon-activated_" + add_on + "");
                                                                                              
                               }else{
                                   
@@ -2462,8 +3003,13 @@ jQuery(document).ready(function($){
                                
                                $(".saswp_license_status_msg[add-on='" + add_on + "']").css("color", "red"); 
                                $(".saswp_license_status_msg[add-on='" + add_on + "']").text(response['message']);
+                               $("span.addon-activated_" + add_on + "").text('Inactive');
+                               $("span.addon-activated_" + add_on + "").css("color", "#bebfc0");
+                               $("span.addon-activated_" + add_on + "").removeClass("addon-activated_" + add_on + "").addClass("inactive_status_" + add_on + "");
+                               $("span.saswp-limit-span").css("display", "none");
                               }
                                current.removeClass('updating-message');                                                           
+                               $('.saswp-note-p').text(response['message']); 
                             },
                             error: function(response){                    
                                 console.log(response);
@@ -2477,10 +3023,267 @@ jQuery(document).ready(function($){
 
         });
         //Licensing jquery ends here
+
+        // Start Refreshing single addon
+
+        jQuery(document).on("click",".user_refresh_single_addon", function(e){
+
+                var currentThis = jQuery(this);
+                e.preventDefault();
+                var license_status = 'active';
+                var add_on         = currentThis.attr('add-on');
+                var remaining_days_org         = currentThis.attr('remaining_days_org');
+                var license_key    = jQuery("#"+add_on+"_addon_license_key").val();
+                document.getElementById("user_refresh_" + add_on + "").classList.add("spin")
+                    
+                    var today = new Date();
+                    function saswpreadCookie(name) {
+                        var nameEQ = name + "=";
+                        var ca = document.cookie.split(";");
+                        for(var i=0;i < ca.length;i++) {
+                            var c = ca[i];
+                            while (c.charAt(0)==" ") c = c.substring(1,c.length);
+                            if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+                        }
+                        return null;
+}
+                    var previous_check = saswpreadCookie('saswp_addon_refresh_check');
+
+                    previous_check = new Date(previous_check);
+                    var diffDays = -1;
+                    if( typeof previous_check != undefined){
+                        var diffTime = Math.abs(today.getTime() - previous_check.getTime());
+                        var diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+                    }
+                    var expireDate = new Date(remaining_days_org);
+                    var diffTime = Math.abs( expireDate.getTime()-today.getTime() );
+                    var expireDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                    if( diffDays==-1 || diffDays>1 || expireDays<1 ){
+                    document.cookie = "saswp_addon_refresh_check="+today;jQuery.ajax({
+                            type: "POST",    
+                            url:ajaxurl,                    
+                            dataType: "json",
+                            data:{action:"saswp_license_status_check",license_key:license_key,license_status:license_status, add_on:add_on, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            success:function(response){
+                                jQuery("#"+add_on+"_addon_license_key_status").val(response['status']);
+                                document.getElementById("user_refresh_"+add_on+"").classList.remove("spin")
+                                currentThis.removeClass('updating-message');
+                            },
+                            error: function(response){                    
+                                console.log(response);
+                            }
+                            })
+                }
+                else{  
+                setTimeout( function() {
+                    jQuery(".dashicons").removeClass( 'spin' );}, 0 );   
+                previous_check = Math.abs(previous_check.getDate()+1)+'/'+Math.abs(previous_check.getMonth()+1) +'/'+previous_check.getFullYear()+' '+previous_check.getHours()+':'+previous_check.getMinutes()+':'+previous_check.getSeconds();
+                alert('Please try after '+ previous_check);
+    }
+
+        });
+
+        // End Refreshing single addon
+
+        // Start Refresh and check if user has done renewal in between 0-7 Days
+
+        var ap = document.getElementById("activated-plugins-days_remaining"); 
+        if (ap) {
+        var remainingdays = ap.getAttribute("days_remaining");
+        }
+        // console.log(remainingdays)
+        if ( remainingdays >= 0 && remainingdays <= 7 ){
+            setTimeout(function () {
+                jQuery("#refresh_license_icon_top-").trigger("click");
+            }, 0);
+        } 
+        jQuery(document).on("click", "#refresh_license_icon_top-", function (a) {
+            document.getElementById("refresh_license_icon_top").classList.add("spin"), jQuery(this);
+                var current = $(this);
+                var licensestatusinternal = $(this).attr("licensestatusinternal");                
+                var add_on         = $(this).attr('add-on');
+                // var license_key    = $("#"+add_on+"_addon_license_key").val();
+                var data_attr      = $(this).attr("data-attr");
+                var add_onname      = $(this).attr("add-onname");
+                var license_key    = $("#"+add_on+"_addon_license_key").val();
+                var license_status = 'active';
+                if(add_on){
+                
+                $.ajax({type: "POST",    
+                            url:ajaxurl,                    
+                            dataType: "json",
+                            data:{action:"saswp_license_status_check",license_key:license_key,license_status:licensestatusinternal, add_on:add_on, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            success:function(response){
+                                var addon_value = $("#" + add_on + "_addon_license_key_status").val()
+                                if ( addon_value == 'active' ) {
+                                    document.getElementById("refresh_license_icon_top").classList.remove("spin");
+                                    var remaining_days = response.days_remaining;
+                                    if ( remaining_days >= 0 && remaining_days <= 7){
+                                    $("span.saswp-addon-alert").text("expiring in " + remaining_days + " days ");
+                                }
+                            }
+                            else{
+                                var alert = document.getElementsByClassName("saswp-addon-alert");
+                                alert[0].style.color = "green";
+                                var renewal = document.getElementsByClassName("renewal-license");
+                                renewal[0].style.display = "none";
+                                document.getElementById("refresh_license_icon_top").classList.remove("spin");
+                                $("span.pro_warning").css("display","none");
+                            }
+                                       }                                                  
+                                
+                            });
+                            
+            }else{
+                alert('Please enter value license key');
+                current.removeClass('updating-message'); 
+            }
+            
+            $.ajax({
+                        type: "POST",
+                        url: ajaxurl,
+                        dataType: "json",
+                        data: { action: "saswp_license_transient", license_key: license_key, license_key: license_key, add_on: add_on, saswp_security_nonce: saswp_localize_data.saswp_security_nonce },
+                        success: function (s) {
+                            JSON.parse(s);
+                        },
+                    });
+
+        });
+
+        // End Refresh and check if user has done renewal in between 0-7 Days
+
+        // Start User manual Refresh to check if user has done renewal in After Key has expired
+
+        var ap = document.getElementById("activated-plugins-days_remaining"); 
+        if (ap) {
+        var remainingdays = ap.getAttribute("days_remaining");
+    }
+        // console.log(remainingdays)
+        if ( remainingdays >= 0 && remainingdays <= 7 ){
+            setTimeout(function () {
+                jQuery("#user_refresh_expired_addon-").trigger("click");
+            }, 0);
+        } 
+        jQuery(document).on("click", "#user_refresh_expired_addon-", function (a) {
+            document.getElementById("user_refresh_expired_addon").classList.add("spin"), jQuery(this);
+                var current = $(this);
+                var licensestatusinternal = $(this).attr("licensestatusinternal");                
+                var add_on         = $(this).attr('add-on');
+                // var license_key    = $("#"+add_on+"_addon_license_key").val();
+                var data_attr      = $(this).attr("data-attr");
+                var add_onname      = $(this).attr("add-onname");
+                var license_key    = $("#"+add_on+"_addon_license_key").val();
+                var license_status = 'active';
+                if(add_on){
+                
+                $.ajax({type: "POST",    
+                            url:ajaxurl,                    
+                            dataType: "json",
+                            data:{action:"saswp_license_status_check",license_key:license_key,license_status:licensestatusinternal, add_on:add_on, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            success:function(response){
+                                var addon_value = $("#" + add_on + "_addon_license_key_status").val()
+                                if ( addon_value == 'active' ) {
+                                    document.getElementById("user_refresh_expired_addon").classList.remove("spin");
+                                    var remaining_days = response.days_remaining;
+                                    if ( remaining_days <0 ){
+                                        $("span#exp").text("Expired");
+                                        location.reload();
+                                }
+                                else if( remaining_days >7){
+                                    $("span.inner_span").text("");
+                                     $("span.saswp_addon_inactive").text("");
+                                      $("span.expiredinner_span").text("Your License is Active");
+                                       $("span.expiredinner_span").css("color", "green");
+                                        $(".renewal-license").css("display", "none");
+                                         $(".saswp_addon_icon").css("display", "none");
+                                }
+                            }
+                        }
+                    });
+            }else{
+                alert('Please enter value license key');
+                current.removeClass('updating-message'); 
+            }
+
+        });
+
+        // End User manual Refresh to check if user has done renewal in After Key has expired
+
+          // Start Auto Refresh and check if user has done renewal After Key has expired
+
+        var ap = document.getElementById("activated-plugins-days_remaining"); 
+        if (ap) {
+        var remainingdays = ap.getAttribute("days_remaining");
+    }
+        
+            setTimeout(function () {
+                jQuery("#refresh_expired_addon-").trigger("click");
+            }, 0);
+         
+        jQuery(document).on("click", "#refresh_expired_addon-", function (a) {
+            document.getElementById("refresh_expired_addon").classList.add("spin"), jQuery(this);
+                var current = $(this);
+                var licensestatusinternal = $(this).attr("licensestatusinternal");                
+                var add_on         = $(this).attr('add-on');
+                var data_attr      = $(this).attr("data-attr");
+                var add_onname      = $(this).attr("add-onname");
+                var license_key    = $("#"+add_on+"_addon_license_key").val();
+                var license_status = 'active';
+                if(add_on){
+                
+                $.ajax({type: "POST",    
+                            url:ajaxurl,                    
+                            dataType: "json",
+                            data:{action:"saswp_license_status_check",license_key:license_key,license_status:licensestatusinternal, add_on:add_on, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            success:function(response){
+                                var addon_value = $("#" + add_on + "_addon_license_key_status").val()
+                                if ( addon_value == 'active' ) {
+                                    document.getElementById("refresh_expired_addon").classList.remove("spin");
+                                    var remaining_days = response.days_remaining;
+                                    if ( remaining_days <0 ){
+                                        $("span#exp").text("Expired");
+                                }
+                                else if( remaining_days >7){
+                                    $("span.inner_span").text("");
+                                     $("span.saswp_addon_inactive").text("");
+                                      $("span.expiredinner_span").text("Your License is Active");
+                                       $("span.expiredinner_span").css("color", "green");
+                                        $(".renewal-license").css("display", "none");
+                                         $(".saswp_addon_icon").css("display", "none");
+                                }
+                            }
+                        }                                                  
+                                
+                            });
+                            
+            }else{
+                alert('Please enter value license key');
+                current.removeClass('updating-message'); 
+            }
+            
+            $.ajax({
+                        type: "POST",
+                        url: ajaxurl,
+                        dataType: "json",
+                        data: { action: "saswp_expired_license_transient", license_key: license_key, license_key: license_key, add_on: add_on, saswp_security_nonce: saswp_localize_data.saswp_security_nonce },
+                        success: function (s) {
+                            JSON.parse(s);
+                        },
+                    });
+
+        });
+
+        // End Auto Refresh and check if user has done renewal After Key has expired
+        
+
+
+
   //query form send starts here
 
     $(".saswp-send-query").on("click", function(e){
             e.preventDefault();   
+            var name        = $("#saswp_query_name").val();  
             var message     = $("#saswp_query_message").val();  
             var email       = $("#saswp_query_email").val();  
             var premium_cus = $("#saswp_query_premium_cus").val(); 
@@ -2490,7 +3293,7 @@ jQuery(document).ready(function($){
                             type: "POST",    
                             url:ajaxurl,                    
                             dataType: "json",
-                            data:{action:"saswp_send_query_message", premium_cus:premium_cus,message:message,email:email, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
+                            data:{action:"saswp_send_query_message", premium_cus:premium_cus,message:message,email:email,name:name,saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
                             success:function(response){                       
                               if(response['status'] =='t'){
                                 $(".saswp-query-success").show();
@@ -2713,6 +3516,7 @@ jQuery(document).ready(function($){
                 $(this).addClass('selected'); 
                 $(this).parent().addClass('selected'); 
             saswp_enable_rating_review();
+            saswp_enable_rating_automate();
         });
         
         
@@ -2740,25 +3544,7 @@ jQuery(document).ready(function($){
             $('#'+t).show();
          }
         });
-        
-        
-        $('#saswp-tools-tabs a:first').addClass('saswp-global-selected');
-        $('.saswp-tools-container').hide();
-        $('.saswp-tools-container:first').show();
-        
-        $('#saswp-tools-tabs a').click(function(){
-            var t = $(this).attr('data-id');
-            
-          if(!$(this).hasClass('saswp-global-selected')){ 
-            $('#saswp-tools-tabs a').removeClass('saswp-global-selected');           
-            $(this).addClass('saswp-global-selected');
-
-            $('.saswp-tools-container').hide();
-            $('#'+t).show();
-         }
-        });
-        
-        
+                                        
         $('#saswp-review-tabs a:first').addClass('saswp-global-selected');
         $('.saswp-review-container').hide();
         $('.saswp-review-container:first').show();
@@ -2823,11 +3609,12 @@ jQuery(document).ready(function($){
             var fields_name = $(this).val();            
             var str2 = "_image";
             var str3 = "_logo";
-            if((fields_name.indexOf(str2) != -1)|| (fields_name.indexOf(str3) != -1)){
+            if((fields_name.indexOf(str2) != -1)|| (fields_name.indexOf(str3) != -1) || (fields_name == 'saswp_video_object_thumbnail_url')){
                 type = 'image';
             }                                     
              var id = $(this).parent().parent('tr').find("td:eq(1)");                                    
-             saswp_get_meta_list(null,type, null, id, fields_name, tr);                    
+             saswp_get_meta_list(null,type, null, id, fields_name, tr); 
+             saswp_add_schema_template_to_meta_list( fields_name, $(this) );                   
              
        }); 
                 
@@ -2855,8 +3642,8 @@ jQuery(document).ready(function($){
           var fields_type = $(this).attr('fields_type'); 
           var div_type    = $(this).attr('div_type');          
           var schema_type = $(this).attr('itemlist_sub_type');
-          var count =  $("saswp_specific_"+schema_id+" , .saswp-"+div_type+"-table-div").length;
-          var index =  $( "saswp_specific_"+schema_id+" , .saswp-"+div_type+"-table-div:nth-child("+count+")" ).attr('data-id');
+          var count =  $("#saswp_specific_"+schema_id+" , .saswp-"+div_type+"-table-div").length;
+          var index =  $( "#saswp_specific_"+schema_id+" , .saswp-"+div_type+"-table-div").last().attr('data-id');
               index = ++index;
            
            if(!index){
@@ -2870,6 +3657,9 @@ jQuery(document).ready(function($){
        $(document).on("click", ".saswp-table-close", function(){
            $(this).parent().remove();
        });
+       $(document).on("click", ".saswp-table-close-new", function(){
+        $(this).closest('.saswp-dynamic-properties').remove();
+      });
         
        //How to schema js ends here
        
@@ -2889,7 +3679,7 @@ jQuery(document).ready(function($){
           var media_name = 'saswp_fixed_image['+field_name+']';
           
           if(meta_val == 'manual_text'){
-              html += '<td><input type="text" name="saswp_fixed_text['+field_name+']"></td>';              
+              html += '<td><textarea cols="35" rows="2" name="saswp_fixed_text['+field_name+']"></textarea></td>';              
               html += '<td><a class="button button-default saswp-rmv-modify_row">X</a></td>';
               
               $(this).parent().parent('tr').find("td:gt(1)").remove();
@@ -2951,6 +3741,13 @@ jQuery(document).ready(function($){
               $(this).parent().parent('tr').find("td:gt(1)").remove();
               $(this).parent().parent('tr').append(html);
               saswpCustomSelect2();
+          }else if(meta_val == 'saswp_schema_template'){
+              html += '<td><select class="saswp-schema-template-select2" name="saswp_schema_template_field['+field_name+'][]" multiple>';
+              html += '</select></td>';              
+              html += '<td><a class="button button-default saswp-rmv-modify_row">X</a></td>';
+              $(this).parent().parent('tr').find("td:gt(1)").remove();
+              $(this).parent().parent('tr').append(html);
+              saswpRenderSchemaTemplates();          
           }
           else{
               html += '<td></td>';
@@ -2985,7 +3782,7 @@ jQuery(document).ready(function($){
           var schema_subtype = '';
           var field_name     = null;
           
-          if(schema_type == 'Review'){
+          if(schema_type == 'Review' || schema_type == 'CriticReview' || schema_type == 'UserReview'){
               schema_subtype = $('select.saswp-item-reivewed-list option:selected').val();
               field_name  = 'saswp_review_name';
           }          
@@ -3020,8 +3817,16 @@ jQuery(document).ready(function($){
                      
           }
        });
-       saswpCustomSelect2();                                
-       saswp_enable_rating_review();                       
+       saswpCustomSelect2();    
+                                   
+       saswpRenderSchemaTemplates();   
+
+       saswp_enable_rating_review();   
+
+       saswp_enable_rating_automate();                    
+
+       saswp_enable_rating_automate();                    
+
      
         //custom fields modify schema ends here
         
@@ -3074,21 +3879,35 @@ jQuery(document).ready(function($){
         
         if( ( saswp_localize_data.post_type == 'saswp_reviews' || saswp_localize_data.post_type == 'saswp-collections' ) && (saswp_localize_data.page_now == 'edit.php')){
             
+            let is_enable_gcaptcha = '';
+            let captcha_class = 'saswp_hide';
+            if(saswp_localize_data.saswp_enable_gcaptcha){
+                if(saswp_localize_data.saswp_enable_gcaptcha == 1){
+                    is_enable_gcaptcha = 'checked';    
+                    captcha_class = '';
+                }
+            }
             var html  = '<div class="saswp-custom-post-tab">';
             
                 html += '<div style="display:none;" id="saswp-accept-reviews-popup">';
                 html += '<div class="saswp-accept-rv-container">';
-                html += '<p>Use Below shortcode to show reviews form in your website. Using this you can accept reviews from your website directly</p>';
+                html += '<p>Use Below shortcode to show reviews form in your website. Using this you can accept reviews from your website directly. <a href="https://structured-data-for-wp.com/docs/article/how-to-add-dynamic-aggregate-rating/" target="_blank">Learn More</a></p>';
                 html += '<div class="saswp-show-form-on-tab"><strong>Simple Form</strong> <input value="[saswp-reviews-form]" type="text" readonly></div>';
                 html += '<div class="saswp-show-form-on-tab"><strong>Show form on button tap</strong> <input value="[saswp-reviews-form onbutton=&quot;1&quot;]" type="text" readonly></div>';
-                html += '<p><strong>Note:</strong> To enable google reCAPTCHA v2 add SITE KEY & SECRET KEY respectively as parameters in above shortcode. Eg <input value="[saswp-reviews-form site_key=&quot;your key&quot; secret_key=&quot;your key&quot;]" type="text" readonly>. To get keys <a target="_blank" href="https://www.google.com/recaptcha/admin/create">Click here.</a> You must choose reCAPTCHA type v2 </p>'
+                html += '<div class="saswp-show-form-on-tab"><strong>Enable reCAPTCHA v2</strong> <input name="sd_data[saswp_enable_gcaptcha]" id="saswp_enable_gcaptcha" value="1" type="checkbox" '+is_enable_gcaptcha+'></div>';
+                html += '<div id="saswp-gkey-captcha-wrapper" class="'+captcha_class+'">';
+                html += '<div class="saswp-show-form-on-tab"><strong>Site Key</strong> <input class="saswp-ta-left" name="sd_data[saswp_g_site_key]" id="saswp_g_site_key" value="'+saswp_localize_data.saswp_g_site_key+'" type="text"></div>';
+                html += '<div class="saswp-show-form-on-tab"><strong>Secret Key</strong> <input class="saswp-ta-left" name="sd_data[saswp_g_secret_key]" id="saswp_g_secret_key" value="'+saswp_localize_data.saswp_g_secret_key+'" type="text"></div>';
+                html += '</div>';
+                html += '<p><strong>Note:</strong> To get SITE KEY & SECRET KEY <a target="_blank" href="https://www.google.com/recaptcha/admin/create">Click here</a> and you must choose reCAPTCHA type v2 </p>'
+                html += '<div class="saswp-ar-save-btn"><input type="button" class="button button-primary" value="Save Settings" id="saswp-ar-form-btn"></div>';
                 html += '</div>';
                 html += '</div>';
                 
                 html += '<h2 class="nav-tab-wrapper">';
                 html += '<a href='+saswp_localize_data.reviews_page_url+' class="nav-tab '+(saswp_localize_data.current_url == saswp_localize_data.reviews_page_url ? 'saswp-global-selected' : '' )+'">Reviews</a>';
                 html += '<a href='+saswp_localize_data.collections_page_url+' class="nav-tab '+(saswp_localize_data.current_url == saswp_localize_data.collections_page_url ? 'saswp-global-selected' : '' )+'">Collections</a>';
-                html += '<a class="nav-tab saswp-show-accept-rv-popup">Accept Reviews</a>';
+                html += '<a class="nav-tab saswp-show-accept-rv-popup" style="cursor: pointer;">Accept Reviews</a>';
                 html += '</h2>';
                 
                 html += '</div>';
@@ -3111,6 +3930,39 @@ jQuery(document).ready(function($){
         //   jQuery(jQuery(".wrap a")[0]).after(offer_banner);
 
         // }
+                    
+          jQuery(document).on("click", ".saswp-clear-images", function(e){            
+
+            e.preventDefault();
+            var current     = $(this);
+            var saswp_confirm = confirm("Are you sure? It will remove all the resized images");
+
+            if(saswp_confirm == true){
+
+              current.addClass('updating-message');
+
+              $.ajax({
+                type: "POST",    
+                url:ajaxurl,                    
+                dataType: "json",
+                data:{action:"saswp_clear_resized_image_folder", saswp_security_nonce:saswp_localize_data.saswp_security_nonce },
+                success:function(response){   
+                  
+                  current.removeClass('updating-message');
+
+                  if(response.status != 't'){
+                    alert('something went wrong')                    
+                  }
+                    
+                },
+                error: function(response){                    
+                   console.log(response);
+                }
+                });
+
+            }
+                        
+          });
 
         if ('saswp' == saswp_localize_data.post_type && saswp_localize_data.page_now == 'edit.php') {
         
@@ -3125,8 +3977,7 @@ jQuery(document).ready(function($){
         }
         
         //star rating stars here
-            if(typeof(saswp_reviews_data) !== 'undefined'){                          
-
+            if(typeof(saswp_reviews_data) !== 'undefined'){ 
              $(".saswp-rating-div").rateYo({
               spacing: "5px",  
               rtl:saswp_localize_data.is_rtl,
@@ -3136,7 +3987,7 @@ jQuery(document).ready(function($){
                     $(this).next().next().val(rating);                
                 }                              
             }).on("rateyo.change", function (e, data){
-              var rating = data.rating;              
+              var rating = data.rating;   
                 $(this).next().text(rating);
             });
                 
@@ -3207,42 +4058,30 @@ jQuery(document).ready(function($){
             $(document).on("change", "#saswp_dynamic_platforms", function(){
 
               var platform_id = $(this).val();
+
+              var html  = '';
+                  html += '<select id="saswp_dynamic_reviews_list">';                  
+                  html += '</select>';
+                  html += '<a class="button button-default saswp-add-single-rv">Add</a>';
               
-              if(platform_id){
-                
-                jQuery.get(ajaxurl, 
-                  { action:"saswp_add_to_collection", rvcount:'', platform_id:platform_id, saswp_security_nonce:saswp_localize_data.saswp_security_nonce},
-                  
-                   function(response){                                  
-         
-                   if(response['status']){   
-                           
-                        if(response['message']){
+              $("#saswp_dynamic_platforms").nextAll().remove();
+              $("#saswp_dynamic_platforms").after(html);
 
-                          var option = '';
-                          $.each(response['message'], function(i, e){
-                              option += '<option value="'+e.saswp_review_id+'">'+e.saswp_reviewer_name+' ( '+e.saswp_review_rating+' ) </option>';
-                          });
+              var ajaxnewurl = ajaxurl + '?action=saswp_add_reviews_to_select2&saswp_security_nonce='+saswp_localize_data.saswp_security_nonce+'&platform_id='+platform_id;   
 
-                          if(option){
-                            var html  = '';
-                                html += '<select id="saswp_dynamic_reviews_list" class="saswp-select2">';
-                                html += option;
-                                html += '</select>';
-                                html += '<a class="button button-default saswp-add-single-rv">Add</a>';
-
-                                $("#saswp_dynamic_platforms").nextAll().remove();
-                                $("#saswp_dynamic_platforms").after(html);
-
-                                saswp_select2();
-                          }
-
-                        }                                                                                              
-                   }                                                                    
-                   
-                  },'json');
-
-              }
+              $('#saswp_dynamic_reviews_list').select2({
+                ajax: {
+                  url: ajaxnewurl,
+                  dataType: 'json',
+                  processResults: function(data){
+                    if(data.status){
+                      return {
+                        results: data.message
+                      };
+                    }
+                  }                  
+                }
+              });
                 
             });
 
@@ -3278,7 +4117,7 @@ jQuery(document).ready(function($){
                
             $(document).on("click", ".saswp-grid-page", function(e){
                 e.preventDefault();
-                saswp_grid_page  = $(this).attr('data-id');
+                saswp_grid_page  = $(this).attr('data-id');               
                 saswp_on_collection_design_change();                                    
             });                  
                
@@ -3297,7 +4136,7 @@ jQuery(document).ready(function($){
               $(this).toggleClass("active");  
               $(this).next(".saswp-accordion-panel").slideToggle(200);
             });
-
+          
             $(document).on("click", ".saswp-opn-cls-btn", function(){
                 
                 $("#saswp-reviews-cntn").toggle();
@@ -3330,7 +4169,12 @@ jQuery(document).ready(function($){
                 var platform_id = $(this).attr('platform-id');                                                
                 saswp_collection.splice(platform_id, 1);                                      
                 $(this).parent().remove();
-                saswp_on_collection_design_change();  
+                saswp_on_collection_design_change();
+                
+                if ( saswp_total_collection.length === 0 ) {
+                    var html = '<input type="hidden" id="saswp_total_reviews_list" name="saswp_total_reviews" value="">';
+                    $(".saswp-total-reviews-list").html(html);   
+                } 
                                                
             });            
                                   
@@ -3342,8 +4186,8 @@ jQuery(document).ready(function($){
                                                   
             $(".saswp-coll-settings-options").change(function(){
                 saswp_grid_page = 1;
-                var design         = $(".saswp-collection-desing").val();                                   
-                
+                var design          = $(".saswp-collection-desing").val();                                                 
+                var sorting         = $(".saswp-collection-sorting").val();                                                 
                 $(".saswp-coll-options").addClass('saswp_hide');
                 $(".saswp-collection-lp").css('height', 'auto'); 
                 $(".saswp-rmv-coll-rv").hide();
@@ -3353,19 +4197,53 @@ jQuery(document).ready(function($){
                     $(".saswp-grid-options").removeClass("saswp_hide");
                     $(".saswp-rmv-coll-rv").show();
                     $(".saswp-add-dynamic-section").show();
+                    $('.saswp-coll-review-wrapper').removeClass('saswp_hide');
+                    $('.saswp-badge-options').addClass('saswp_hide');
                 }
                 
                 if(design == 'gallery'){                    
                     $(".saswp-slider-options").removeClass("saswp_hide");
+                    $('.saswp-coll-review-wrapper').removeClass('saswp_hide');
+                    $('.saswp-badge-options').addClass('saswp_hide');
                 }
                 
                 if(design == 'fomo'){
                     $(".saswp-fomo-options").removeClass("saswp_hide");  
-                    $(".saswp-collection-lp").css('height', '31px'); 
+                    $(".saswp-collection-lp").css('height', '31px');
+                    $('.saswp-coll-review-wrapper').addClass('saswp_hide'); 
+                    $('.saswp-badge-options').addClass('saswp_hide'); 
                 }
                 
                 if(design == 'popup'){
-                    $(".saswp-collection-lp").css('height', '31px');                   
+                    $(".saswp-collection-lp").css('height', '31px');     
+                    $('.saswp-coll-review-wrapper').addClass('saswp_hide');              
+                    $('.saswp-badge-options').addClass('saswp_hide');              
+                }
+
+                if(design == 'badge'){
+                    $('.saswp-coll-review-wrapper').addClass('saswp_hide');
+                    $('.saswp-badge-options').removeClass('saswp_hide');
+                }
+
+                if($("#saswp_collection_specific_rating").is(':checked')){
+                  $("#saswp_collection_specific_rating_sel").parent().removeClass("saswp_hide");                  
+                }else{
+                  $("#saswp_collection_specific_rating_sel").parent().addClass("saswp_hide");                  
+                }
+
+                if(sorting == 'recent'){
+                  $("#saswp_collection_specific_rating").parent().parent().removeClass("saswp_hide");                  
+                  $("#saswp_collection_specific_rating_sel").parent().removeClass("saswp_hide"); 
+                  
+                  if($("#saswp_collection_specific_rating").is(':checked')){
+                    $("#saswp_collection_specific_rating_sel").parent().removeClass("saswp_hide");                  
+                  }else{
+                    $("#saswp_collection_specific_rating_sel").parent().addClass("saswp_hide");                  
+                  }
+                  
+                }else{
+                  $("#saswp_collection_specific_rating").parent().parent().addClass("saswp_hide");                  
+                  $("#saswp_collection_specific_rating_sel").parent().addClass("saswp_hide");                  
                 }
                 
                 saswp_on_collection_design_change();  
@@ -3378,13 +4256,14 @@ jQuery(document).ready(function($){
                 
                 var current     = $(this);
                 var platform_id = $("#saswp-plaftorm-list").val();
-                var rvcount     = $("#saswp-review-count").val();                
+                var rvcount     = $("#saswp-review-count").val();
+                let platformPlace = $("#saswp-review-platform-places").val();                 
                 
                 if(platform_id && rvcount > 0){
                     
                     current.addClass('updating-message');
                     
-                    saswp_get_collection_data(rvcount, platform_id, current, null);
+                    saswp_get_collection_data(rvcount, platform_id, current, null, null, platformPlace);
                     
                 }else{
                     
@@ -3400,8 +4279,10 @@ jQuery(document).ready(function($){
                 
               saswp_get_collection_data(null, null, null, null, reviews_list);
                                            
-            }
-                                    
+            }   
+
+            let getPlatformId = $('#saswp-plaftorm-list').find("option:first-child").val();
+            saswp_get_platform_place_list(getPlatformId);                
             //Collection js ends here
 
 
@@ -3469,5 +4350,310 @@ if(motivatebox){
     
 } 
 
-      
+$(document).on('change', '#saswp-plaftorm-list', function(e){
+    e.preventDefault();
+    let selectedPlatForm = $(this).val();
+    saswp_get_platform_place_list(selectedPlatForm);
+});
+
+$(document).on('change', '.saswp_archive_list_type_class', function(e){
+    e.preventDefault();
+    if($(this).val() == 'ItemList'){
+        $(".saswp_archive_schema_type_class").parent().parent().hide();
+    }else{
+        $(".saswp_archive_schema_type_class").parent().parent().show();
+    }
+});  
+
+/**
+ * @since 1.22
+ * Function to display metalist options
+ * Solution to ticket id #2026
+ * */
+$(document).on("change", ".saswp-custom-fields-name, .saswp-custom-meta-list", function(e){
+    e.preventDefault();
+    let customField = $('.saswp-custom-fields-name').val(); 
+    let customList = $('.saswp-custom-meta-list').val();
+    let currentClass = $(this).attr('class');
+    if(currentClass == 'saswp-custom-fields-name'){
+        customField = $(this).val();
+        customList =  $(this).parent().next().find("select").val();   
+    }
+    if(currentClass == 'saswp-custom-meta-list'){
+        customList =  $(this).val();
+        customField = $(this).closest("tr").find(".saswp-custom-fields-name").val();   
+    }
+
+    if(customField == 'saswp_faq_main_entity' && customList == 'saswp_repeater_mapping'){
+        let postId = $('.saswp-itemlist-item-type-list').attr('data-id');
+        if($('.saswp-add-faq-repeat-que').length == 0){
+             $(this).closest("tr").after('<tr class="saswp-add-faq-repeat-que"><td><a class="button saswp_add_schema_fields_on_fly saswp-faq-question saswp-faq-repeater-btn" data-id="'+postId+'" div_type="faq_repeater_question" fields_type="faq_repeater_question">Add Faq Question</a></td><td></td></tr>');    
+        }
+        if($('.saswp-faq-repeater-tr').length == 0){
+            $(this).closest("tr").after('<tr class="saswp-faq-repeater-tr"><td colspan="5"><div class="saswp-faq-repeater-question-section-main "><div class="saswp-faq_repeater_question-section" data-id="'+postId+'"></div></div></td></tr>');
+        }
+    }else{
+        let removeFlag = 0;
+        $('.saswp-custom-meta-list').each(function(e){
+            if($(this).val() == 'saswp_repeater_mapping'){
+                removeFlag = 1;    
+            }
+        });
+        if(removeFlag == 0){
+            $('.saswp-faq-repeater-tr').remove();
+            $('.saswp-faq-question').remove();
+            $('.saswp-add-faq-repeat-que').remove();
+        }
+    }
+});
+// Code ends here    
+
+/**
+ * Display ratingbox custom css related elements if checkbox is checked
+ * @since 1.27
+ * */
+$('#saswp-rating-module-css-app').change(function(e){
+    if($(this).is(':checked')){
+        $('.saswp-rbcc-fields').removeClass('saswp_hide');
+    }else{
+        $('.saswp-rbcc-fields').addClass('saswp_hide');
+    }
+}).change();
+
+/**
+ * Preview design changes on preforming the changes in settings
+ * */
+$(document).on('click', '#saswp-rtb-link', function(e){
+    $('#saswp-appearance-modal').fadeIn();
+});
+$(document).on('click', '#saswp-appearance-modal-close', function(e){
+    $('#saswp-appearance-modal').fadeOut();
+});
+
+$('#saswp-rbcc-review-bg-color').wpColorPicker({
+    change: function (event, ui) {
+        var element = event.target;
+        var color = ui.color.toString();
+        $('.saswp-rbcc-preview-head').css('background', color);
+        $('.saswp-rbcc-rvs span').css('background', color);
+    },
+});
+
+$('#saswp-rbcc-review-f-color').wpColorPicker({
+    change: function (event, ui) {
+        var element = event.target;
+        var color = ui.color.toString();
+        $('.saswp-rbcc-preview-head').css('color', color);
+        $('.saswp-rbcc-rvs span').css('color', color);
+    },
+});
+
+$('#saswp-rbcc-review-f-size').on('keyup',function(e){
+    e.preventDefault();
+    var rbccHdFsize = $(this).val() ;
+    var rbccHdFunit = $('#saswp-rbcc-review-f-unit').val();
+    if(rbccHdFsize <= 0){
+        rbccHdFsize = 15;   
+    }
+    $('.saswp-rbcc-preview-head, .saswp-rbcc-rvs span').css('font-size', rbccHdFsize+rbccHdFunit);
+});
+
+$('#saswp-rbcc-review-f-unit').change(function(e){
+    var rbccHdFsize = $('#saswp-rbcc-review-f-size').val() ;
+    var rbccHdFunit = $(this).val();   
+    $('.saswp-rbcc-preview-head, .saswp-rbcc-rvs span').css('font-size', rbccHdFsize+rbccHdFunit);
+}).change();
+
+$('#saswp-rbcc-if-color').wpColorPicker({
+    change: function (event, ui) {
+        var element = event.target;
+        var color = ui.color.toString();
+        $('.saswp-rbcc-rif').css('color', color);
+    },
+});
+
+$('#saswp-rbcc-if-f-size').on('keyup',function(e){
+    e.preventDefault();
+    var rbccHdFsize = $(this).val() ;
+    var rbccHdFunit = $('#saswp-rbcc-if-f-unit').val();
+    if(rbccHdFsize <= 0){
+        rbccHdFsize = 15;   
+    }
+    $('.saswp-rbcc-rif').css('font-size', rbccHdFsize+rbccHdFunit);
+});
+
+$('#saswp-rbcc-if-f-unit').change(function(e){
+    var rbccHdFsize = $('#saswp-rbcc-if-f-size').val() ;
+    var rbccHdFunit = $(this).val();   
+    $('.saswp-rbcc-rif').css('font-size', rbccHdFsize+rbccHdFunit);
+}).change();
+
+$('#saswp-rbcc-stars-color').wpColorPicker({
+    change: function (event, ui) {
+        var element = event.target;
+        var color = ui.color.toString();
+        $('.saswp_star_color .saswp_star').attr('stop-color', color);  
+    },
+});
+
+$('#saswp-rbcc-stars-f-size').on('keyup',function(e){
+    e.preventDefault();
+    var rbccHdFsize = $(this).val() ;
+    var rbccHdFunit = 'px';
+    if(rbccHdFsize <= 0){
+        rbccHdFsize = 18;   
+    }
+    $('.saswp-rvw-str .saswp_star_color svg').css('width', rbccHdFsize+rbccHdFunit);
+});
+
+$('#saswp-rbcc-ar-color').wpColorPicker({
+    change: function (event, ui) {
+        var element = event.target;
+        var color = ui.color.toString();
+        $('.saswp-rbcc-rvar').css('color', color);
+    },
+});
+
+$('#saswp-rbcc-ar-f-size').on('keyup',function(e){
+    e.preventDefault();
+    var rbccHdFsize = $(this).val() ;
+    var rbccHdFunit = $('#saswp-rbcc-ar-f-unit').val();
+    if(rbccHdFsize <= 0){
+        rbccHdFsize = 48;   
+    }
+    $('.saswp-rbcc-rvar').css('font-size', rbccHdFsize+rbccHdFunit);
+});
+
+$('#saswp-rbcc-ar-f-unit').change(function(e){
+    var rbccHdFsize = $('#saswp-rbcc-ar-f-size').val() ;
+    var rbccHdFunit = $(this).val();   
+    $('.saswp-rbcc-rvar').css('font-size', rbccHdFsize+rbccHdFunit);
+}).change();
+
+/**
+ * Display review collection textarea if checkbox is checked
+ * @since 1.27
+ * */
+ $(document).on('change', '#saswp_review_custom_chk_box', function(e){
+    if($(this).is(':checked')){
+        $('#saswp-review-cccc').show();
+    }else{
+        $('#saswp-review-cccc').hide();
+    }
+ });
+
+ $(document).on('click', '#saswp-rbcc-reset', function(e){
+    e.preventDefault();
+    d_css = {'background':'#000', 'color':'#fff', 'font-size':'15px'}
+    $('.saswp-rbcc-preview-head').css(d_css);
+    $('.saswp-rbcc-rvs span').css(d_css);
+
+    d_css = {'color':'#000', 'font-size':'18px'}
+    $('.saswp-rbcc-rif').css(d_css);
+
+    $('.saswp_star_color .saswp_star').attr('stop-color', '#000');
+    $('.saswp-rvw-str .saswp_star_color svg').css('width', '18px');
+
+    d_css = {'color':'#000', 'font-size':'48px'}
+    $('.saswp-rbcc-rvar').css(d_css);
+
+    bg_color = '#000'; font_color = '#fff';
+
+    $('#saswp-rbcc-review-bg-color, #saswp-rbcc-if-color, #saswp-rbcc-stars-color, #saswp-rbcc-ar-color').val(bg_color);
+    $('#saswp-rbcc-review-f-color').val(font_color);
+    $('#saswp-rbcc-review-f-size').val('15');
+    $('#saswp-rbcc-review-f-unit').val('px');
+    $('#saswp-rbcc-if-f-size').val('18');
+    $('#saswp-rbcc-if-f-unit').val('px');
+    $('#saswp-rbcc-ar-f-size').val('48');
+    $('#saswp-rbcc-ar-f-unit').val('px');
+    $('#saswp-rbcc-stars-f-size').val('18');
+    $('#saswp-rbcc-stars-f-unit').val('px');
+
+    $('.saswp-rbcc-font-color .wp-color-result').css('background-color', '#fff');
+    $('.saswp-rbcc-bg-color .wp-color-result').css('background-color', bg_color);
+    $('.saswp-rbcc-bg-color .wp-color-result').css('color', font_color);
+    $('.saswp-rbcc-dc .wp-color-result').css('background-color', bg_color);
+
+ });
+
+ /**
+  * Code to save site key and secret key for accepted reviews
+  * @since 1.27
+  * */
+
+ $(document).on('change', '#saswp_enable_gcaptcha', function(e){
+    if($(this).is(':checked')){
+        $('#saswp-gkey-captcha-wrapper').removeClass('saswp_hide');
+    }else{
+        $('#saswp-gkey-captcha-wrapper').addClass('saswp_hide');
+    }
+ });
+
+ $(document).on('click', '#saswp-ar-form-btn', function(e){
+    let gsitekey = $('#saswp_g_site_key').val();
+    let gsecretkey = $('#saswp_g_secret_key').val();
+    let captchaEnable = 0;
+    let postData = {};
+    if($('#saswp_enable_gcaptcha').is(':checked')){
+        captchaEnable = 1;
+        postData = {action:'saswp_update_google_captch_keys', captcha_enable:captchaEnable, gsitekey: gsitekey, gsecretkey: gsecretkey, saswp_security_nonce:saswp_localize_data.saswp_security_nonce};
+    }else{
+        postData = {action:'saswp_update_google_captch_keys', captcha_enable:captchaEnable, saswp_security_nonce:saswp_localize_data.saswp_security_nonce};
+    }
+
+    $.ajax({
+        url : ajaxurl,
+        method : "POST",
+        data: postData,
+        success: function(responseData){
+            location.reload();
+        }
+    });
+ });
+ 
+ let saswpToolsSubTabIds = [
+    'saswp-advanced-sub-tab',
+    'saswp-migration-sub-tab',
+    'saswp-import-export-sub-tab',
+    'saswp-misc-sub-tab',
+    'saswp-translation-sub-tab',
+    'saswp-license-sub-tab'
+ ];
+
+ function saswpActivateToolsSubTab( divId ){
+    document.documentElement.setAttribute( 'data-saswp-tools-tab', divId );
+
+    $('.saswp-tools-tab-nav').removeClass('saswp-global-selected');
+    $('.saswp-tools-tab-nav[data-div-id="'+divId+'"]').addClass('saswp-global-selected');
+
+    if ( history.replaceState ) {
+        history.replaceState( null, '', '#'+divId );
+    } else {
+        window.location.hash = divId;
+    }
+ }
+
+ $(document).on('click', '.saswp-tools-tab-nav[data-div-id]', function(e){
+
+    let divId = $(this).attr('data-div-id');
+
+    if ( $.inArray( divId, saswpToolsSubTabIds ) === -1 ) {
+        return;
+    }
+
+    e.preventDefault();
+    saswpActivateToolsSubTab( divId );
+
+ });
+
+ // Keep the highlighted nav-link in sync on initial load (visibility is already
+ // correct via the head script + CSS attribute selectors above).
+ if ( window.location.hash ) {
+    let saswpInitHash = window.location.hash.substring(1);
+    if ( $.inArray( saswpInitHash, saswpToolsSubTabIds ) !== -1 ) {
+        $('.saswp-tools-tab-nav').removeClass('saswp-global-selected');
+        $('.saswp-tools-tab-nav[data-div-id="'+saswpInitHash+'"]').addClass('saswp-global-selected');
+    }
+ }
 });

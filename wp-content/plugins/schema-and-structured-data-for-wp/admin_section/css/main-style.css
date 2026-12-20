@@ -7,6 +7,9 @@ and open the template in the editor.
     Created on : Jul 27, 2018, 5:36:26 PM
     Author     : Magazine3
 */
+#saswp-default-rating{
+    width: 100px !important;
+}
 .saswp-settings-container .nav-tab-wrapper{
     display: flex;
 }
@@ -30,7 +33,15 @@ and open the template in the editor.
     float: right;
     padding:10px;
 }
+.saswp-enable-btn-container{
+    float: right;
+    padding:10px;
+}
 .saswp-disable-label{
+    padding: 10px;
+    color: #999;
+}
+.saswp-enable-label{
     padding: 10px;
     color: #999;
 }
@@ -354,13 +365,10 @@ Tooltip css ends here
     
 }
 .saswp-placement-button{
-    padding: 3px 10px; 
-    color: #0d0d0d; 
-    font-size: 14px; 
-    border: 1px solid #aaa; 
-    border-radius: 2px; 
-    background: linear-gradient(#ededed, #ffffff);
+    cursor: pointer;
+    vertical-align: middle;
 }
+
 .saswp-placement-table td {
     padding: 5px 10px !important;
 }
@@ -374,7 +382,16 @@ float:left;
 clear: both;
 }
 label[for="saswp_archive_schema_type"] {
+    padding-left: 10px !important;
+}
+label[for="saswp_archive_list_type"], label[for="saswp_author_schema_type"] {
+    padding-left: 10px !important;
+}
+label[for="saswp-single-price-type"] {
     padding-left: 10px;
+}
+label[for="saswp_woocommerce_archive_list_type"] {
+    padding-left: 10px !important;
 }
 .saswp-amp .saswp-knowledge-field{
 float: right;
@@ -535,10 +552,17 @@ Compatibility tab css starts here
 .saswp-tools .saswp-knowledge-field {
     float: right;
     width: 69%;
-    padding-bottom: 10px;
+    padding-bottom: 15px;
 }
 .saswp_kg_logo, .saswp_person_fields{
     background-color: #fff !important;
+}
+.saswp-license-label{
+    display:inline-block;
+    width:400px;
+}
+.saswp-clear-images{
+    margin-left: 10px !important;
 }
 .saswp_image_thumbnail{
     padding-top: 5px;
@@ -707,7 +731,16 @@ Compatibility tab css ends
 .saswp-knowledge-label label[for="saswp_breadcrumb_remove_cat_checkbox"] {
     padding-left: 10px;
 }
-.saswp-knowledge-label label[for="saswp-woocommerce-booking-checkbox"] {
+.saswp-knowledge-label label[for="saswp_breadcrumb_exclude_shop_checkbox"] {
+    padding-left: 10px;
+}
+.saswp-knowledge-label label[for="saswp_breadcrumb_home_page_title_text"] {
+    padding-left: 10px;
+}
+.saswp-knowledge-label label[for="saswp_breadcrumb_include_parent_cat_checkbox"] {
+    padding-left: 10px;
+}
+.saswp-knowledge-label label[for="saswp-woocommerce-booking-checkbox"], .saswp-knowledge-label label[for="saswp-woo-discount-rules-checkbox"] {
     padding-left: 10px;
 }
 
@@ -730,6 +763,10 @@ Compatibility tab css ends
 }
 #saswp-tools-tabs a{
     cursor: pointer;
+    text-decoration: none;
+}
+#saswp-tools-tabs a:focus{
+    box-shadow: none;
 }
 #saswp-review-tabs a{
     cursor: pointer;
@@ -910,32 +947,32 @@ Google review module ends here
 .saswp-ele-tlt p{
     margin-top:10px;
 }
-.saswp-sts-btn{
+.saswp-sts-btn {
     box-sizing: border-box;
-    height: 52px;
     margin-top: 20px;
-    padding: 6px 15px;
+    padding: 6px 12px;
     border: 1px solid #e5e5e5;
     border-radius: 3px;
-    display: flex;
+    display: block;
     align-items: center;
     justify-content: space-between;
+    text-align: center;
 }
+
 .saswp-d-btn{
     background: #d2150a;
     padding: 6px 18px;
     border-radius: 30px;
     font-size: 14px;
     color: #fff;
+    float: right;
+    margin-top: -31px;
 }
-.form-wrap .saswp-sts-txt{
-    font-size: 16px;
+.saswp-settings-form-wrap .saswp-sts-txt{
+    font-size: 14px;
     color:#000;
 }
-.saswp-sts-txt span{
-    color:#bebfc0;
-    padding-left:5px;
-}
+.saswp-sts-txt{font-size:14px;color:#000}
 
 /** star rating Feature CSS **/
 .saswp_review_platform .saswp-g-plus{
@@ -1104,11 +1141,79 @@ Google review module ends here
 
 .saswp-dynamic-properties
 {
-    border: 1px solid #aaa;
+    /* border: 1px solid #aaa; */
     margin-top: 5px;
     margin-bottom: 5px;
+    
             
 }
+.thepros_main_section_outer{
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+.thepros_main_section_outer h3 {
+    margin: 0;
+}
+.saswp-product_cons-table-div, .saswp-product_pros-table-div{
+    border:none !important;
+}
+.saswp-product_cons-section-main {
+    margin-top: 30px;
+}
+.hideoldclosebtn{
+    display: none !important; 
+}
+.saswp-table-close-new-td{
+    cursor: pointer;
+}
+.saswp-table-close-new {
+    color: #000;
+    background: #dddd;
+    padding: 4px 6px;
+    border-radius: 80px;
+    width: 16px;
+    height: 20px;
+    font-family: sans-serif;
+    font-size: 12px;
+    display: inline-block;
+    text-align: center;
+    line-height: 20px;
+}
+.saswp-table-close-new:hover {
+    color: white !important;
+    background: black;
+}
+.saswp-table-close{
+    color: #000;
+    background: #dddd;
+    padding: 4px 6px;
+    border-radius: 80px;
+    width: 16px;
+    height: 20px;
+    font-family: sans-serif;
+    font-size: 12px;
+    display: inline-block;
+    text-align: center;
+    line-height: 20px;
+    margin: 10px 0 0 0;    
+}
+
+.saswp-table-close:hover {
+    color: white !important;
+    background: black;
+}
+.saswp-product_reviews-section-main {
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+.saswp-dynamic-properties {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+
 .saswp-table-close{
     float: right;
     cursor: pointer;
@@ -1560,7 +1665,7 @@ Collection css starts here
 }
 .saswp-rc-nm{
   width:100%;
-  margin-left:10px;
+  margin-left: 8px;
   text-align: initial;
 }
 .saswp_reviewer_image .saswp-rv-img span{
@@ -1615,12 +1720,13 @@ Collection css starts here
 }
 .saswp-dp-dsg{
     display: inline-grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 1fr 1fr;
     width: 100%;
     grid-gap: 0px 5px;
     align-items: center;
     color:#666;
     padding-bottom: 8px;
+    margin-top: 10px;
 }
 .saswp-dp-dtm{
     margin-top:13px;
@@ -1741,7 +1847,7 @@ Collection css starts here
     box-sizing: border-box;
 }
 .saswp-collection-settings .button-primary{
-    width: 89px;
+    width: 100px;
     margin: 0;
     display: inline-block;
     padding: 2px 0px;
@@ -1951,7 +2057,7 @@ Collection css starts here
   box-sizing: border-box;
 }
 .saswp-opn-cls-btn svg path{
-  fill:#fff;
+  /* fill:#fff; */
 }
 .saswp-opn-cls-btn span{
   font-size: 15px;
@@ -2437,7 +2543,7 @@ span.saswp-mines{
     padding: 10px;
     box-sizing: border-box;
     width: 100%;
-    overflow-y: scroll;
+    overflow-y: auto;
     height: 260px;
 }
 .saswp-add-rv-loop, .saswp-add-collection-loop{
@@ -2474,7 +2580,523 @@ span.saswp-mines{
 .saswp-stars-post-table td{
 padding: 2px;
 }
+.saswp-modify-schema-on-taxonomy td{
+    background: #fff;
+}
+.saswp-modify-schema-on-taxonomy .form-table th{
+    width: auto !important;
+}
+.saswp-modify-schema-on-taxonomy #saswp_specific_custom textarea{
+    width: 100% !important;
+}
+.saswp-modify-schema-on-taxonomy .form-table fieldset input[type="text"]{
+    width: 75% !important;
+}
+.saswp-modify-schema-on-taxonomy .form-table fieldset input[type="button"]{
+    width: 24% !important;
+}.activated-plugins {
+    position: relative;
+    display: inline-block;
+    color: #222;
+    font-size: 14px;
+    letter-spacing: 0;
+    right: 5px;
+    margin-left: 4px
+}
 
+.saswppro_icon:before {
+    content: "\f147";
+    background: #388e3c;
+    border-radius: 40px;
+    color: #fff;
+    position: relative;
+    left: 1px;
+    border-radius: 40px;
+    padding: 1px 1px 0 0;
+    top: 1px;
+    margin: 0;
+    font-size: 14px
+}
+
+.pro_icon {
+    margin: 0;
+    font-size: 16px;
+    margin-left: 3px;
+    margin-top: 1px;
+    right: 5px
+}
+
+.expiredinner_span {
+    color: green
+}
+
+i.dashicons-before.dashicons-admin-generic {
+    color: #666
+}
+
+#exp {
+    color: red
+}
+
+.dashicons-no {
+    background: red;
+    color: #fff;
+    border-radius: 10px;
+    position: relative;
+    font-size: 15px
+}
+
+.dashicons-no:before {
+    content: "\f158";
+    top: 3px;
+    position: relative;
+    left: 0
+}
+
+.saswp-addon-alert {
+    color: red;
+    font-size: 14px;
+    letter-spacing: 0;
+    cursor: default
+}
+
+.dashicons-alert::before {
+    content: "\f534";
+    background: #ffb900;
+    border-radius: 40px;
+    color: #fff;
+    border-radius: 40px;
+    padding: 4px 3px 4px 4px;
+    top: 0;
+    right: 9px;
+    margin: 0;
+    position: relative
+}
+
+a.renewal-license {
+    margin-left: 5px;
+    font-size: 12px !important;
+    padding: 4px 10px 5px;
+    letter-spacing: .1px;
+    border-radius: 60px;
+    margin-right: 0;
+    background: #388e3c;
+    color: #fff;
+    box-shadow: 0 .15em .65em 0 rgb(0 0 0 / 25%);
+    text-decoration: none
+}
+
+span.renew-lic {
+    font-size: 14px
+}
+
+.sasfwp_key_user_name {
+    font-weight: 700
+}
+
+.before_msg {
+    margin-left: 4px;
+    cursor: default
+}
+
+.before_msg_active {
+    margin-left: 3px
+}
+
+.saswp_addon_inactive {
+    margin-left: 3px
+}
+
+.ext_settings_url {
+    margin-left: 8px;
+    text-decoration: unset
+}
+
+.sasfwp-main {
+    float: right;
+    background-color: #fff;
+    border: 8px solid #fff;
+    border-radius: 21px;
+    padding: 1px 0 0 7px
+}
+
+.sasfwp-main .activated-plugins {
+    color: #222
+}
+
+a.ext_url {
+    text-decoration: unset
+}
+
+span#saswp-addon-dashicons-yes {
+    top: 20px;
+    left: 60px;
+    position: relative;
+    margin: 0;
+    font-size: 16px
+}
+
+p.saswp_license_status_msg {
+    display: inline-block;
+    margin: 0 0 0 7px;
+    position: relative;
+    bottom: 10px
+}
+
+span#saswp-addon-dashicons-no {
+    display: none;
+    position: relative;
+    top: 22px;
+    left: 59px
+}
+
+.saswp-d-btn-1,
+.saswp-d-btn-2,
+.saswp-d-btn-3 {
+    background: #d2150a;
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    color: #fff;
+    display: inline-block
+}
+
+.saswp-reviews-dashicons {
+    float: right;
+    left: -163px
+}
+
+.saswp_license_key_input_inactive {
+    display: inline-block;
+    bottom: 8px;
+    position: relative
+}
+
+.saswp-woocommerce-dashicons {
+    float: right;
+    margin-right: 45px
+}
+
+.saswp-addon-no {
+    position: relative;
+    display: block
+}
+
+span.saswp_addon_icon.dashicons.dashicons-yes.pro_icon {
+    top: 0;
+    position: relative
+}
+
+p#enter_key_reviews {
+    position: relative;
+    top: 20px
+}
+
+p.enter_key_Reviews {
+    position: relative;
+    top: 8px
+}
+
+label.saswp-sts-txt {
+    font-size: 14px;
+    color: #000;
+    text-align: left;
+}
+
+p#enter_key_woocommerce {
+    position: relative;
+    top: 20px
+}
+
+input.saswp_license_key_input_active::placeholder {
+    color: #000
+}
+
+.saswp-sts-active-main {
+    margin-top: -21px;
+    padding: 6px 15px
+}
+
+.saswp-active-input {
+    float: left
+}
+
+span.addon-activated {
+    color: green;
+    padding-left: 5px
+}
+
+.saswp-sts-deactive-main {
+    margin-top: -21px;
+    padding: 6px 15px
+}
+
+.saswp-sts-active-main.woocommerce_addon {
+    margin-top: 0
+}
+
+.saswp-deactive-input.woocommerce_addon {
+    margin: -49px 0 0 0
+}
+
+.saswp-addon-sub-inactive.woocommerce {
+    margin: 29px 0 0 0
+}
+
+.saswp-sts-deactive-main.woocommerce_addon {
+    margin-top: 0;
+    padding: 1px 15px
+}
+
+.saswp-active-inputbtn.woocommerce_addon {
+    position: relative;
+    bottom: 20px
+}
+
+.saswp-woocommerce-dashicons {
+    float: right;
+    margin-right: 45px;
+    top: 20px;
+    left: 14px;
+    position: relative;
+    margin: 0;
+    font-size: 16px
+}
+
+span.saswp-woocommerce-addondashicon-yes {
+    position: relative;
+    right: 51px
+}
+
+.saswp-addon-sub-inactive.reviews {
+    margin-top: -20px
+}
+
+.saswp-sts-deactive-main.reviews_addon {
+    margin-top: 0
+}
+
+.saswp-active-inputbtn.reviews_addon {
+    bottom: 18px;
+    position: relative
+}
+
+input.saswp_reviewslicense_key_input_inactive.reviews_addon_inactive {
+    margin: 0 0 0 10px
+}
+
+span.saswp-limit-span {
+    font-weight: 400;
+    color: #646970;
+}
+
+input.saswp_license_key_input_inactive.reviews_addon_inactive {
+    display: none
+}
+
+a.button.button-default.saswp_license_activation.reviews {
+    display: none
+}
+
+a#saswp_license_deactivationbtn {
+    display: none
+}
+
+a#saswp_license_activation_ {
+    display: none
+}
+
+.saswp_license_key_input_inactive {
+    top: 0
+}
+
+span.saswp_reviews_inactive {
+    padding-left: 5px;
+    font-weight: 400
+}
+
+.saswp-settings-form-wrap label {
+    display: block;
+    padding: 0 0
+}
+
+.saswp-settings-form-wrap label {
+    display: block;
+    padding: 8px 0
+}
+
+.saswp-sts-active-main.reviews_addon {
+    margin: -7px 0 0 -1em
+}
+
+input.saswp_license_key_input_active {
+    margin-left: 10px
+}
+
+input.saswp_license_key_input_inactive {
+    margin-left: 10px
+}
+
+.saswp-sts-active-main.woocommerce_addon {
+    margin-top: -4px
+}
+
+label.saswp-sts-txt.inactive {
+    padding: 10px 0 6px 16px
+}
+
+a#saswp_license_deactivation_internal {
+    display: none
+}
+
+.inner_span_expiring {
+    color: red;
+    margin-right: 2px
+}
+
+i#refresh_license_icon_top {
+    cursor: pointer;
+    display: none
+}
+
+.dashicons.spin {
+    animation: dashicons-spin 2s infinite;
+    animation-timing-function: linear
+}
+
+@keyframes dashicons-spin {
+    0% {
+        transform: rotate(0)
+    }
+    100% {
+        transform: rotate(-360deg)
+    }
+}
+
+span#lic_exp {
+    color: red;
+    margin-left: 4px
+}
+
+i#refresh_expired_addon {
+    cursor: pointer;
+    display: none
+}
+
+i#user_refresh_expired_addon {
+    cursor: pointer
+}
+
+span.one_of_expired {
+    color: red
+}
+
+.pro_warning {
+    color: #ffb229;
+    right: 3px;
+    position: relative;
+    bottom: 1px
+}
+
+.saswppro_alert {
+    color: #ffb229;
+    top: 2px;
+    position: relative;
+    right: 1px
+}
+
+#lic_active {
+    color: green;
+    margin-left: 8px
+}
+
+.saswp-license-tenure {
+    display: inline-block;
+    margin-top: 8px
+}
+
+.lic_is_active {
+    color: #000
+}
+
+#lic_inactive {
+    color: #bebfc0;
+    margin-left: 8px
+}
+
+.single_addon_warning {
+    color: #ffb229
+}
+
+.expire_msg {
+    color: red
+}
+
+.less_than_zero {
+    color: red;
+    cursor: default
+}
+
+.lifetime_ {
+    color: green
+}
+
+.saswp_pro_alert {
+    color: #ffb229;
+}
+
+.user_refresh_single_addon {
+    cursor: pointer;
+}
+
+.saswp_pro_alert {
+    color: #ffb229;
+}.single_addon_warning {
+    color: #ffb229;
+}.saswp-license-tenure {
+    display: inline-block;
+    margin-top: 8px;
+}.before_msg {
+    margin-left: 4px;
+    cursor: default;
+}label.saswp-sts-txt {
+    font-size: 14px;
+    color: #000;
+}span.renew-lic {
+    font-size: 14px;
+}
+.saswp_inactive_key {
+    color: #bebfc0;
+    padding-left: 5px;
+}
+span.saswp_inactive_status_reviews{padding-left:5px;font-weight:400}
+label.saswp-sts-txt.active {font-weight: 400;}
+span.saswp_inactive_Reviews { font-weight: 400; font-size: 14px; color: #000; }
+.saswp-sts-active-main.reviews_addon span.saswp-license-tenure {display: none;}
+.saswp-load-more-rv{cursor:pointer;}
+
+.saswp_star_color, .saswp_star_color_gray{
+    font-size: 25px;
+    color: gray;
+}
+.saswp_half_star_color{
+    font-size: 25px;
+    color: #808080;
+    margin-top: auto;
+    overflow: hidden;
+}
+.saswp-popup2 .saswp_half_star_color{
+    margin-top: 4px;
+}
+.saswp-faq_repeater_question-table-div{
+  background-color: #FFF;
+  margin-bottom: 10px ;
+  border-radius: 10px;
+  border: 2px solid #E5E5E5;
+}
+.saswp-p-l-10{
+    padding-left: 10px !important;
+}
 /* Offer Banner Starts Here */
 /* .saswp-offer-banner{
     background: #ca4a1f;
@@ -2488,3 +3110,180 @@ padding: 2px;
     cursor: pointer;
 } */
 /* Offer Banner Ends Here */
+.saswp-faq-font-wrapper{
+    display: inline;
+}
+
+.saswp-faq-font-wrapper .saswp_faq_font_elements{
+    width: 50px !important;
+    display: inline !important;
+} 
+
+.saswp-rating-box-custom-css{
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+} 
+
+.saswp-rating-box-custom-css label{
+    font-weight: 500;
+}
+
+.saswp-rbcc-tr-row{
+    border-top: 1px solid #eee;
+}
+
+.saswp-rbcc-field-table{
+    width: 100%;
+    line-height: 3;
+}
+
+.saswp-rbcc-td-headings{
+    width: 16%;
+    padding-left: 10px;
+}
+
+.saswp-rbcc-review-input-num{
+    width: 60px;
+}
+
+.saswp-rbcc-td-attributes{
+    width: 15%;
+/*    padding: 15px 7px !important;*/
+}
+
+#saswp-appearance-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    overflow: scroll;
+    z-index: 9999;
+}
+
+.saswp-rbcc-fields{
+    background-color: #fefefe;
+    position: relative;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 84%;
+    left: 5%;
+    top: 15%;
+}
+
+.saswp-rbcc-fields-items{
+    background-color: #fff;
+    display: flex;
+}
+
+#saswp-rbcc-app-wrapper{
+    width: 55%;
+    border: 1px solid #eee;
+    margin: 8px;
+/*    border-radius: 20px;*/
+}
+
+#saswp-rbcc-app-preview{
+    width: 45%;
+    margin: 10px;
+    border: 1px solid #eee;
+    padding: 10px;
+/*    border-radius: 20px;*/
+}
+
+#saswp-rbcc-preview-table{
+    width: 100%;
+}
+
+.saswp-rbcc-preview-head{
+    padding: 8px 12px;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+#saswp-rbcc-preview-hd{
+    margin: 20px 10px 10px 10px;
+}
+
+#saswp-rtb-link{
+    font-size: 13px;
+    margin-left: 11px;
+    color: #2271b1;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#saswp-appearance-modal-close{
+    float: right;
+    font-size: 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#saswp-rbcc-reset{
+    padding-right: 10px;
+    text-align: right;
+    cursor: pointer;
+}
+
+#saswp_enable_gcaptcha{
+    width: auto !important;
+}
+
+#TB_ajaxContent{
+    height: 400px !important;
+}
+
+.saswp-ar-save-btn{
+    bottom: 0;
+    position: absolute;
+    margin-bottom: 10px;
+}
+
+.saswp-ta-left{
+    text-align: left !important;
+}
+.saswp-checkbox{
+    margin-top: 12px !important;
+}
+.saswp-support-label{
+    float: left;
+    font-weight: 500 !important;
+    margin-right: 50px;
+    width: 50px;
+}
+
+.saswp-site-nav-lang-label{
+    width: 100px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+#saswp-faq-start-point .wp-editor-wrap {
+    width: 69%;
+    display: inline-block;
+}
+
+/* Hide all Tools sub-tabs by default once JS has set the state attribute */
+html[data-saswp-tools-tab] #saswp-advanced-sub-tab,
+html[data-saswp-tools-tab] #saswp-migration-sub-tab,
+html[data-saswp-tools-tab] #saswp-import-export-sub-tab,
+html[data-saswp-tools-tab] #saswp-misc-sub-tab,
+html[data-saswp-tools-tab] #saswp-translation-sub-tab,
+html[data-saswp-tools-tab] #saswp-license-sub-tab {
+    display: none !important;
+}
+
+/* Show only the one matching the active state */
+html[data-saswp-tools-tab="saswp-advanced-sub-tab"] #saswp-advanced-sub-tab,
+html[data-saswp-tools-tab="saswp-migration-sub-tab"] #saswp-migration-sub-tab,
+html[data-saswp-tools-tab="saswp-import-export-sub-tab"] #saswp-import-export-sub-tab,
+html[data-saswp-tools-tab="saswp-misc-sub-tab"] #saswp-misc-sub-tab,
+html[data-saswp-tools-tab="saswp-translation-sub-tab"] #saswp-translation-sub-tab,
+html[data-saswp-tools-tab="saswp-license-sub-tab"] #saswp-license-sub-tab {
+    display: block !important;
+}

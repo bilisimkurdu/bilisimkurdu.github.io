@@ -1,10 +1,10 @@
-﻿=== AMP for WP - Accelerated Mobile Pages ===
+=== AMP for WP - Accelerated Mobile Pages ===
 Contributors: mohammed_kaludi, ahmedkaludi, ampforwp
 Tags: AMP, accelerated mobile pages, mobile, google amp, SEO
 Donate link: https://www.paypal.me/Kaludi/25
-Requires at least: 3.0
-Tested up to: 6.8
-Stable tag: 1.1.6.1
+Requires at least: 6.4
+Tested up to: 7.1
+Stable tag: 1.1.25
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -194,9 +194,114 @@ You can contact us from [here](https://ampforwp.com/contact/)
 11. Pingdom Speed Report for AMP
 
 == Changelog ==
+= 1.1.24 (19 December 2026) =
+* Fixed : Unauthenticated Stored Cross-Site Scripting via Optimize CSS (beta) tree shaking copying @font-face rules from comment content into style amp-custom
+* Fixed : Multiple image candidates with the same width or pixel density found in attribute 'srcset' in tag 'amp-img' when the featured image comes from the FIFU plugin
+* Fixed : Authenticated (Author+) Stored Cross-Site Scripting via SVG upload sanitizer bypass (prefixed script, javascript: href, and SMIL)
+* Fixed : Unauthenticated Stored Cross-Site Scripting via the non-AMP converter rewriting on="tap" across the whole page
+* Fixed : Unauthenticated Stored Cross-Site Scripting via page-wide entity decoding in ampforwp_minify_html_output() and libxml comment attributes
+* Fixed : Authenticated (Contributor+) Stored Cross-Site Scripting via 'ampforwp_filtered_post_ids' Parameter
+
+= 1.1.23 (02 December 2026) =
+* Fixed : Unauthenticated Stored Cross-Site Scripting in AMP anchor rewriting via label= inside comment attributes reported by Patchstack
+* Fixed : PHP Fatal error: Uncaught Error: Undefined constant "TDC_URL_LEGACY #5761
+* Fixed : PHP Warning: Attempt to read property "ID" on null in #5760
+* Fixed : Browser errors were logged to the console #5759
+* Fixed : Elements use prohibited ARIA attributes #5757
+* Fixed : PHP Warning: mkdir(): File name too long in in cache app due to CSS #5756
+* Fixed : Gallery photos were not visible in the AMP version. #5695
+
+= 1.1.22 (23 November 2026) =
+* Fixed : Unauthenticated XSS in AMP comment output via libxml attribute serialization reported by Patchstack (Santh)
+* Fixed : Unauthenticated Stored Cross-Site Scripting in the AMP Page Builder Comments module via htmlspecialchars_decode() of comment content repoted by Wordfence (UKO)
+
+= 1.1.21 (13 November 2026) =
+* Fixed : PHP 8.3 deprecated warnings from the bundled AMP Optimizer DOM and configuration classes #5752
+* Fixed : PHP warning when reading post ID on AMP 404 pages in Design 1 #5751
+
+= 1.1.20 (6 November 2026) =
+* Fixed : Unauthenticated Stored Cross-Site Scripting via attribute-boundary shift in ampforwp_the_content_filter_full() disclosed by Wordfence (Kohav) CVE-2026-120686
+* Fixed : Worked on Plugin Check Plugin issues
+
+= 1.1.19 (13 October 2026) =
+* Fixed : Authenticated (Subscriber+) Arbitrary Shortcode Execution via Author Biographical Info disclosed by Wordfence (Kuba) CVE-2026-103908
+
+= 1.1.18 (01 October 2026) =
+* Added : Option to redirect to non-AMP version from Content Sneak Peek "Show Full Article" button #5744
+* Added : Integration with Global Privacy Control (GPC) consent #5728
+* Added : Custom meta taxonomy support for amp #5748
+* Compatibility : Add compatibility with FIFU plugin #5732
+* Fixed : Regex in ampforwp_the_content_filter() can modify URL query parameters #5747
+* Fixed : Redirects on AMP URLs return HTTP 500 on PHP 8 with WP Rocket #5745
+* Fixed : Unauthenticated Stored Cross-Site Scripting via 'headline-*' Shortcode Attribute disclosed by Wordfence (crow)
+
+= 1.1.17 (10 September 2026) =
+* Fixed  : Stored Cross-Site Scripting via Comment Content Regex Transformation in ampforwp_remove_unwanted_code() — use DOM-based label attribute removal and block javascript: href protocols
+* Improvement : Optimized feedback form 
+
+= 1.1.16 (02 September 2026) =
+* Tested :  Tested upto WordPress 7.1
+* Fixed  : Creation of dynamic property ReduxCore\ReduxFramework\ReduxFramework_multi_text::$add_text is deprecated 
+
+= 1.1.15 (24 July 2026) =
+* Fixed : Authenticated (Editor+) Stored Cross-Site Scripting disclosed by Helder Gonçalves
+* Fixed : PHP 8.4 Compatibility: Fix "Attempt to read property on int" Warnings in featured-image.php #5740
+* Fixed : Fatal error count(): null given in ampforwp_remove_unused_pb_amp_script
+* Compatibility : improved compatibility with Age Gate Plugin #5739
+
+= 1.1.14 (19 May 2026) =
+* Compatibility : Added compatibility with age gate plugin #5727
+* Fixed : On enabling Social Share toggle, Disallowed attribute or attribute value present in HTML tag. #5702
+
+= 1.1.13 (22 April 2026) =
+* Improvement : flush_rewrite_rules() being called on every admin visit when using Memcached #5725
+* Improvement : Showing header and footer in each post in infinite scroll #5729
+* Fixed : Fatal error in ServerSideRendering.php: removeAttribute() called on bool #5730
+* Fixed : AMP is still showing on posts even after disabling all the options in the General Settings. #5734
+* Fixed : After PHP 8.5 Update: Undefined $postID & Null ID Warnings in amp-elementor-pagebuilder.php #5733
+* Fixed : Warning for missing social option keys after plugin upgrade #5731
+* Fixed : Authenticated (Author+) Arbitrary File Write with Local Font Upload disclosed by Wordfence (Leonid Semenenko)
+
+= 1.1.12 (02 March 2026) =
+* Fixed : Fatal error when inmobi privacy mode is enabled #5722
+* Fixed : Multiple image candidates with the same width or pixel density found in attribute 'srcset' in tag 'amp-img' when Imagify plugin is active. #5724
+* Fixed : Warning in debug log #5723
+* Fixed : AMP comment button is broken #5718
+
+= 1.1.11 (08 January 2026) =
+* Fixed : Authenticated (Contributor+) Stored Cross-Site Scripting via SVG File Upload reported by Andrea Bocchetti (Wordfence)
+
+= 1.1.10 (23 December 2025) =
+* Fixed : CSRF issue for comment submission disclosed by 0N0ise (Wordfence)
+* Fixed : Fixed AMP error for labels #5716
+
+= 1.1.9 (25 November 2025) =
+* Fixed : PHP Fatal error & More Warnings #5713
+* Fixed : Settings are not getting saved #5714
+
+= 1.1.8 (19 November 2025) =
+* Fixed : Function _load_textdomain_just_in_time was called incorrectly #5703
+* Fixed : PHP Notice: Function _load_textdomain_just_in_time was called incorrectly - Version: 1.1.7.1 #5709
+* Fixed : PHP Warning : Trying to access array offset on null #5704
+
+= 1.1.7.1 (27 September 2025) =
+* Fixed : Issue persists in AMP plugin version 1.1.7. #5707
+
+= 1.1.7 (26 September 2025) =
+* Fixed : PHP Error: Function _load_textdomain_just_in_time #5703
+* Fixed : PHP Deprecated:  Creation of dynamic property
+
 = 1.1.6.1 (29 July 2025) =
 * Fixed : Settings not saving in version 1.1.6 #5700
 * Fixed : Call to a member function hasAttributes() in Document.php (v1.1.6) #5699
+
+= 1.1.6 (28 July 2025) =
+* Tested: Tested upto WordPress 6.8.2
+* Fixed : Deprecated "Creation of dynamic property" #5688
+* Fixed : PHP 8.2 Deprecated Warnings in DOMDocument and Dynamic Property Creation in AMP . #5692
+* Fixed : Deprecated Warning: FILTER_SANITIZE_STRING used in framework.php line 2862 #5691
+* Fixed : Related post refresh not working #5693
+* Fixed : Fatal Error: Undefined Callback ampforwp_getty_image_compatibility in PHP 8.3 #56967
 
 = 1.1.6 (28 July 2025) =
 * Tested: Tested upto WordPress 6.8.2
@@ -234,123 +339,5 @@ You can contact us from [here](https://ampforwp.com/contact/)
 * Fixed: Security issue reported by "Wordfence" #5662
 * Fixed: AMP Pixel URL Issue After Recent Plugin Update 1.1.1 #5663
 * Fixed: Function _load_textdomain_just_in_time was called incorrectly #5664
-
-= 1.1.1 (12 November 2024) =
-* New : Manual post selection in infinite scroll #5651
-* Fixed: Version 1.0.99.1 causing Tag issue. #5650
-* Fixed: Errors in debug.log, PHP Deprecated: trim(): Passing null to parameter #5652
-* Fixed: GA-4 Analytic not working on infinite scroll post #5656
-* Fixed: The Last Modified date appears broken in the AMP version #5659
-* Fixed: Feature images are not loading in homepage due to conflict with JNews theme lazyload #5655
-* Fixed: Afterpay Gateway for WooCommerce plugin is causing issue in Amp Validator #5643
-* Fixed: FV Gravatar Cache plugin conflicts with AMP. #5611
-* Fixed: Php error on user end. #5642
-* Fixed: The author image added by the "Simple User Avatar plugin" is not showing in the AMP. #5606
-* Fixed: Cron reschedule event error for hook #5595
-* Fixed: PHP Deprecated: error with AMP #5621
-* Test: Test with WordPress version 6.7 #5657
-* Improvement : Few improvements required #5630
-
-= 1.0.99.2 (23 October 2024) =
-* Fixed: Cross-Site Request Forgery discovered by David Gallagher ( Wordfence )
-
-= 1.0.99.1 (24 September 2024) =
-* Fixed: The tag <? is disallowed error in 1.0.99 WITH MENU #5646
-
-= 1.0.99 (23 September 2024) =
-* Fixed: Conflict issue with Infinite Scroll option. #5638
-* Fixed: Some language characters breaking in amp footer #5627 , #5639 , #5620
-* Fixed: Code Improvement #5630
-
-= 1.0.98 (9th August 2024) =
-* Fixed: PHP errors and warnings #5617,#5624,#5619,#5628,#5629,#5626
-* Fixed: Disqus comments are not showing on the AMP. #5353
-
-= 1.0.97 (22nd July 2024) =
-* Fixed: Stored Cross-Site Scripting via SVG File Upload (Reported by Wordfence)
-* Fixed: Contributor+ Broken Access Control discovered by Rafie Muhammad (Patchstack)
-* Fixed: PHP Deprecated: error with AMP #5621
-* Fixed: Disqus comments are not showing on the AMP. #5353
-* Fixed: Warning in query monitor, "Array to String Conversion" #5610
-* Tested: WordPress version 6.6 #5618
-
-= 1.0.96.1 (1st July 2024) =
-* Fixed: Update Twitter Icon as X  in author box #5609
-* Fixed: AMP footer Menu showing as text for some users
-
-= 1.0.96 (28th June 2024) =
-* Fixed: Featured image caption is not working #5574
-* Fixed: PHP deprecated error (PHP 8.2) #5587
-* Fixed: PHP warning message displayed on the user's end. #5594
-* Fixed: Publisher desk "Dismiss" button is not working.  #5591
-* Fixed: PHP error on the user end. #5605
-* Fixed: Undefined property: stdClass::$inContentPlacementMethod #5607
-* Fixed: While using the News12Paper theme and tagDiv Composer plugin, there is an issue with the AMP menu (user-end issue). #5608
-* Fixed: Change Twitter as X #5609
-* Fixed: Amazon auto links are not working on AMP #5583
-
-= 1.0.95 (7th May 2024) =
-* Fixed: rtrim(): Argument #1 ($string) must be of type string, WP_Error given #5588
-* Fixed: Issue persist due to recent update with poll maker plugin #5585
-* Fixed: PHP Warning: Attempt to read property "ID" on null #5589
-* Test: Test with new version of wordpress i.e. 6.5v #5581
-* Fixed: Validation issues in images when using Pencil builder #5592
-
-= 1.0.94 (3rd April 2024) =
-* New: Added Shortcode so that user can show or hide some content in AMP. #5474
-* Improvements: Code improvement part 2 #5567
-* Fixed: Warning appears related to author-box #5577
-* Fixed: The excerpt is not showing inside the em tag in AMP, and the font is not working. #5487
-* Fixed: Issue with a cookie banner (GDPR) #5561
-
-= 1.0.93.2 (1st February 2024) =
-* Fixed: Video docking not working in AMP Newspaper theme #5566
-* Fixed: Video not loading on Amp if video set in Soledad theme Video Embed. #5571
-* Fixed: Authenticated(Contributor+) Arbitrary Post Deletion Vulnerability (Reported by Wordfence)
-
-= 1.0.93.1 (22nd January 2024) =
-* Fixed : CSS syntax error in the 'style amp-custom tag #5564
-
-= 1.0.93 (19th January 2024) =
-* New: Compatibility with the plugin WP No Base Permalink #5541
-* New: An option of "AMP Alternative Menu—Below the Header" when Theme Design is set on Three #5545
-* New: An option to add the "View NON-AMP version" link in the hamburger menu #5466
-* New: An option where, users can add the single-post design to pages #5482
-* Fixed: Code Improvement #5550
-* Fixed: Change Twitter icon everywhere #5551
-* Fixed: Amp backend design conflict with Vani Theme #5552
-* Fixed: Debug warning #5554
-* Fixed: Slider Revolution images not showing on AMP #5555
-* Fixed: Dual-feature image is visible in the Design Three theme #5556
-* Fixed: CRITICAL Uncaught TypeError - 'property_exists()' Critical Issue" #5557
-
-= 1.0.92.1 (16th December 2023) =
-* Fixed:  Cross-Site Scripting issue on shortcode [amp-gist] for contributer+ access (Reported by Wordfence)
-
-= 1.0.92 (18th November 2023) =
-* New: Compatibility with Publytics.net #5477
-* Fixed: Add a filter to modify unused CSS #5478
-* Fixed: Local Fonts option not working properly. #5506
-* Fixed: Autoload is termed as yes in wp_options. #5523
-* Fixed: Deprecated error in query monitor #5527
-* Fixed: PHP Fatal error appears in AMP #5539
-* Fixed: CSS issue with 1.0.91 Version #5540
-* Fixed: Invalid Layout Issue in AMP HTML Tag for Missing 'height' Attribute. #5542
-* Fixed: Getting blank screen on amp pages #5546
-* Fixed: Images from Slider revolution plugin not visible in AMP #5548
-
-= 1.0.91.1 (20th October 2023) =
-* Fixed: Version 1.0.91 breaks Swift Theme #5537
-
-= 1.0.91 (16th October 2023) =
-* New: Compatibility with webpushr notification #5517
-* Fixed: Jetpack Stats are not showing in the AMP. #5495
-* Fixed: Double curly brackets parsed from {{}} to %7B%7B%7D%7D in src attribute in amp-iframe component #5522
-* Fixed: Amp Validation Error in New update #5528
-* Fixed: A warning (Warning: Undefined property: WP_Post_Type::$taxonomy) is appearing on the AMP version #5532
-* Fixed: The author link and date not showing properly on the homepage #5533
-* Fixed: AAWP Images not loading if WebP Express is active #5535
-
-
 
 Full changelog available [ at changelog.txt](https://plugins.svn.wordpress.org/accelerated-mobile-pages/trunk/changelog.txt)

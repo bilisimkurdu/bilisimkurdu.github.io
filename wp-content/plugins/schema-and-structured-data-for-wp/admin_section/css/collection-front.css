@@ -519,7 +519,7 @@ body .saswp-r, body .saswp-r p{
   box-sizing: border-box;
 }
 .saswp-opn-cls-btn svg path{
-  fill:#fff;
+  /* fill:#fff; */
 }
 .saswp-opn-cls-btn span{
   font-size: 15px;
@@ -921,11 +921,29 @@ span.saswp-mines{
 .saswp-dp-dsg.saswp_hide{
     display: none;
 }
+.saswp_grid_dp_none{
+  display: none;
+}
 .entry .entry-content a {
     text-decoration: none !important;
 }
 /** Carousel Slider CSS Ends here **/
 
+/** Start star color **/
+.saswp_star_color, .saswp_star_color_gray{
+  font-size: 25px;
+  color: gray;
+}
+.saswp-popup .saswp_half_star_color{
+  margin-top: 9px;
+}
+.saswp-grid .saswp_half_star_color{
+  margin-top: 6px;
+}
+.saswp-gallery .saswp_half_star_color, .saswp-star .saswp_half_star_color{
+  margin-top: 9px;
+}
+/** End star color **/
 
 /** Responsive CSS **/
 @media(max-width:1200px){
@@ -953,7 +971,7 @@ span.saswp-mines{
       grid-template-columns: 1fr !important;
     }
     .saswp-r3 ul{
-      grid-template-columns: 190px  190px !important;
+      grid-template-columns: 190px  190px;
     }
     .saswp-rc-nm{
       margin:0px;
@@ -974,7 +992,7 @@ span.saswp-mines{
       max-width: 320px;
     }
     .saswp-r3 ul{
-      grid-template-columns: 190px !important;
+      grid-template-columns: 190px;
     }
     .saswp-open-class.saswp-popup-btn{
       width:93vw !important;

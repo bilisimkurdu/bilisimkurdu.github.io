@@ -29,10 +29,21 @@ function saswpCollectionSlider(){
                                             totalOffset = activeItemOffset - itemsContainerOffset;
 
                             $itemscontainer.css({"transform": "translate( -"+totalOffset+"px, 0px)"})
-                            
+                            saswpAutoSlide();
                         }
                         						
 		}
+
+		function saswpAutoSlide(){
+			let autoSlider = jQuery('#saswp-review-auto-slider').val();
+		    if(typeof autoSlider != 'undefined' && autoSlider == 1){
+		        let sliderInterval = jQuery('#saswp-review-slider-interval').val();
+		        if(typeof sliderInterval != 'undefined'){
+		        	setInterval(nextSlide, sliderInterval);
+		        }
+		    }
+		}
+		
 		function nextSlide(){
 			var activeItem = $itemscontainer.find(".saswp-si.saswp-active"),
 					activeItemIndex = activeItem.index(),
@@ -96,14 +107,14 @@ function saswpCollectionSlider(){
 		setTransform();
 		makeDots();
 		
-                jQuery(window).load( function(){
+                jQuery(window).on("load",function(e) {
 					setWidth();
-					setTransform();
+					// setTransform();
 		});
                 
 		jQuery(window).resize( function(){
 					setWidth();
-					setTransform();
+					// setTransform();
 		});
 		
 		var nextBtn = $slider.find(".saswp-slider-controls").find(".saswp-slider-next-btn"),
@@ -157,9 +168,9 @@ jQuery(document).ready(function($){
          saswp_fomo_fade(elems[i++])
       });
      }
-    
+    jQuery(".saswp-onclick-show").hide();
     $(document).on("click", ".saswp-opn-cls-btn", function(){
-                
+              
                 $("#saswp-reviews-cntn").toggle();
                 
                 if( $('#saswp-reviews-cntn').is(':visible') ) {
@@ -173,6 +184,71 @@ jQuery(document).ready(function($){
                     $(".saswp-open-class").css('width', '300px');
                 }
                                                                                 
-    });    
+    });   
+	
+	
+	function saswp_show_page(page){
+		if(typeof $('#saswp-no-page-load').val() != 'undefined'){
+			$(".saswp-pagination-first-last").show();		
+			
+			var min = (parseInt(page) - 2);
+			var max = (parseInt(page) + 4);
+			if(page == 1){
+				max = 6;
+			}
+			
+			if(parseInt(page) > min && parseInt(page) < max){
+				$(".saswp-grid-page").hide();	
+				$(".saswp-pagination-first-last").show();	
+			}
+
+			$(".saswp-grid-wpr a").each(function(n) {
+							
+				if (n > min && n < max){			
+					$(this).show();
+				}
+					
+			});
+		}
+
+	}
+
+	saswp_show_page(1);
+
+	$(".saswp-grid-wpr .saswp-grid-page").on("click", function(e){
+		e.preventDefault();
+
+		$(".saswp-grid-page").removeClass('active');
+
+		if(!$(this).hasClass('active')){
+			$(this).addClass('active');
+		}
+
+		var data_id = $(this).attr('data-id');
+		saswp_show_page(data_id);
+		$('.saswp-r1 li').addClass('saswp_grid_dp_none');
+		$('.saswp-r1 li[data-id="'+data_id+'"]').removeClass('saswp_grid_dp_none');
+		
+	});
+
+	// Expand review text on click on Read More
+	$(document).on('click', '.saswp-read-more', function(e){
+		e.preventDefault();
+	    $(this).parent().next().show();
+	    if($('#saswp-presentation-type').val()  == 'carousel'){
+	    	$('.saswp-r2-b').height('auto');
+	    }
+	    $(this).remove();
+	    let divHeight = [];
+	    $.each($('.saswp-r2-b'), function(e1){
+	        divHeight.push($(this).height());
+	    }); 
+	    let maxHight = Math.max.apply(null, divHeight);
+	    $('.saswp-r2-b').height(maxHight);
+	});
+
+	if($('#saswp-presentation-type').val() == 'carousel'){
+		$('.saswp-r2-b').height(180);
+	}
     
 });  
