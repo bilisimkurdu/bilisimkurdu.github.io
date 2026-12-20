@@ -1,35 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 21:00 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
+<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 21:19 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v5.0.7 kullanılarak oluşturulmuştur. -->
 
-<?xml-stylesheet type="text/xsl" href="https://bilisimkurdu.github.io/default-sitemap.xsl"?>
+<?xml-stylesheet type="text/css" href="//bilisimkurdu.github.io/wp-content/plugins/all-in-one-seo-pack/app/Common/Views/sitemap/assets/sitemap.css?ver=5.0.7"?>
 
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
+
 		<title>Bilişim Kurdu</title>
 		<link><![CDATA[https://bilisimkurdu.github.io]]></link>
 		<description><![CDATA[Bilişim Kurdu]]></description>
-		<lastBuildDate><![CDATA[Sun, 01 Dec 2024 17:25:15 +0000]]></lastBuildDate>
+		<lastBuildDate><![CDATA[Sun, 20 Dec 2026 17:57:06 +0000]]></lastBuildDate>
 		<docs>https://validator.w3.org/feed/docs/rss2.html</docs>
 		<atom:link href="https://bilisimkurdu.github.io/sitemap.rss" rel="self" type="application/rss+xml" />
 		<ttl><![CDATA[60]]></ttl>
 
 		<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/reeder-e-kitap-okuyucu-incelemesi-1-yillik-deneyim-ve-yorumlar/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/reeder-e-kitap-okuyucu-incelemesi-1-yillik-deneyim-ve-yorumlar/]]></link>
+			<title>Reeder E-Kitap Okuyucu İncelemesi: 1 Yıllık Deneyim ve Yorumlar</title>
+			<pubDate><![CDATA[Sun, 20 Dec 2026 17:57:06 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/]]></link>
+			<title>Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi</title>
+			<pubDate><![CDATA[Sat, 05 Dec 2026 19:34:54 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/]]></link>
+			<title>Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</title>
+			<pubDate><![CDATA[Mon, 11 Aug 2025 18:02:22 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/]]></link>
+			<title>Stremio crashes at 4K resolution</title>
+			<pubDate><![CDATA[Mon, 09 Dec 2024 16:35:20 +0000]]></pubDate>
+		</item>
+					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/samsung-np530u4c-not-usb-boot/]]></link>
 			<title>Samsung NP530U4C not usb boot</title>
 			<pubDate><![CDATA[Sun, 01 Dec 2024 17:25:15 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/butun-android-cihazlarda-root-islemi-marka-model-farketmez/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/butun-android-cihazlarda-root-islemi-marka-model-farketmez/]]></link>
-			<title>Bütün android cihazlarda root işlemi [Marka model farketmez]</title>
-			<pubDate><![CDATA[Thu, 11 Feb 2021 11:21:18 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/android-telefon-ve-tabletlere-otg-ozelligi-kazandirma/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/android-telefon-ve-tabletlere-otg-ozelligi-kazandirma/]]></link>
-			<title>Android telefon ve tabletlere OTG özelliği kazandırma</title>
-			<pubDate><![CDATA[Thu, 08 Oct 2020 13:39:23 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/visual-studio-microsoft-net-sdk-not-found/]]></guid>
@@ -50,34 +63,16 @@
 			<pubDate><![CDATA[Sat, 26 Oct 2024 18:34:09 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/]]></link>
-			<title>MacOS klavye türü değiştirme sorunu</title>
-			<pubDate><![CDATA[Sat, 09 Mar 2024 16:52:20 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/reederonyx-ebook-reader-google-play-sertifika-hatasi/]]></link>
-			<title>Reeder ve Onyx Ebook Reader Google Play Sertifika error fix [%100]</title>
-			<pubDate><![CDATA[Mon, 11 Aug 2025 18:02:22 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/stremio-crashes-at-4k-resolution/]]></link>
-			<title>Stremio crashes at 4K resolution</title>
-			<pubDate><![CDATA[Mon, 09 Dec 2024 16:35:20 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/flash-player-calistirma-2021/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/flash-player-calistirma-2021/]]></link>
-			<title>Flash  Player çalıştırma 2021</title>
-			<pubDate><![CDATA[Wed, 10 Feb 2021 12:09:52 +0000]]></pubDate>
-		</item>
-					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/security-update-for-sql-server-2022-kb5042211-update-0x8024000b-fix/]]></link>
 			<title>Security Update for SQL Server 2022 KB5042211 update 0x8024000b fix</title>
 			<pubDate><![CDATA[Mon, 07 Oct 2024 17:26:19 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/mac-os-klavye-turunu-degistir-olmamasi/]]></link>
+			<title>MacOS klavye türü değiştirme sorunu</title>
+			<pubDate><![CDATA[Sat, 09 Mar 2024 16:52:20 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/opencore-legacy-patcher-sonoma-14-4-guncelleme-sonrasi-wifi-problemi/]]></guid>
@@ -86,10 +81,16 @@
 			<pubDate><![CDATA[Sat, 09 Mar 2024 16:46:04 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/cpu-ile-mining-nasil-yapilir/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/cpu-ile-mining-nasil-yapilir/]]></link>
-			<title>CPU ile mining nasıl yapılır?</title>
-			<pubDate><![CDATA[Wed, 21 Apr 2021 11:15:35 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/]]></link>
+			<title>Mac bilgisayarlarında ikinci diske windows kurmak</title>
+			<pubDate><![CDATA[Mon, 22 Jan 2024 19:40:11 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/]]></link>
+			<title>OpenCore Legacy Patcher Csrutil Disable</title>
+			<pubDate><![CDATA[Mon, 22 Jan 2024 19:39:17 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/backgroundtaskhost-exe-sistem-hatasi/]]></guid>
@@ -104,10 +105,10 @@
 			<pubDate><![CDATA[Wed, 19 Jan 2022 08:52:25 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/opencore-legacy-patcher-csrutil-disable/]]></link>
-			<title>OpenCore Legacy Patcher Csrutil Disable</title>
-			<pubDate><![CDATA[Mon, 22 Jan 2024 19:39:17 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/cpu-ile-mining-nasil-yapilir/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/cpu-ile-mining-nasil-yapilir/]]></link>
+			<title>CPU ile mining nasıl yapılır?</title>
+			<pubDate><![CDATA[Wed, 21 Apr 2021 11:15:35 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/xamarin-forms-and-xamarin-android-android-sdk-is-empty-no-platforms-or-tools/]]></guid>
@@ -116,16 +117,28 @@
 			<pubDate><![CDATA[Mon, 12 Apr 2021 12:44:05 +0000]]></pubDate>
 		</item>
 					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/butun-android-cihazlarda-root-islemi-marka-model-farketmez/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/butun-android-cihazlarda-root-islemi-marka-model-farketmez/]]></link>
+			<title>Bütün android cihazlarda root işlemi [Marka model farketmez]</title>
+			<pubDate><![CDATA[Thu, 11 Feb 2021 11:21:18 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/flash-player-calistirma-2021/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/flash-player-calistirma-2021/]]></link>
+			<title>Flash  Player çalıştırma 2021</title>
+			<pubDate><![CDATA[Wed, 10 Feb 2021 12:09:52 +0000]]></pubDate>
+		</item>
+					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/lineage-os-cm-file-manager-yuklemek/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/lineage-os-cm-file-manager-yuklemek/]]></link>
 			<title>Lineage OS CM File manager yüklemek</title>
 			<pubDate><![CDATA[Sat, 06 Feb 2021 13:33:24 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/mac-bilgisayarlarinda-ikinci-diske-windows-kurmak/]]></link>
-			<title>Mac bilgisayarlarında ikinci diske windows kurmak</title>
-			<pubDate><![CDATA[Mon, 22 Jan 2024 19:40:11 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/android-telefon-ve-tabletlere-otg-ozelligi-kazandirma/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/android-telefon-ve-tabletlere-otg-ozelligi-kazandirma/]]></link>
+			<title>Android telefon ve tabletlere OTG özelliği kazandırma</title>
+			<pubDate><![CDATA[Thu, 08 Oct 2020 13:39:23 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/microsoft-office-2016-connecting-proxy-server-for-office15client-microsoft-com/]]></guid>
@@ -140,34 +153,22 @@
 			<pubDate><![CDATA[Mon, 24 Aug 2020 10:06:33 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/]]></link>
-			<title>.NET Core EF ile MYSQL veritabanı işlemleri</title>
-			<pubDate><![CDATA[Wed, 24 Jun 2020 07:14:48 +0000]]></pubDate>
-		</item>
-					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/bir-program-windows-guvenlik-duvari-ile-nasil-engellenir/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/bir-program-windows-guvenlik-duvari-ile-nasil-engellenir/]]></link>
 			<title>Bir Program Windows Güvenlik Duvarı ile Nasıl Engellenir?</title>
 			<pubDate><![CDATA[Mon, 24 Aug 2020 09:43:51 +0000]]></pubDate>
 		</item>
 					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/net-core-ef-ile-mysql-veritabani-islemleri/]]></link>
+			<title>.NET Core EF ile MYSQL veritabanı işlemleri</title>
+			<pubDate><![CDATA[Wed, 24 Jun 2020 07:14:48 +0000]]></pubDate>
+		</item>
+					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/asp-net-core-uygulamasini-heroku-ile-ucretsiz-yayinlamak/]]></link>
 			<title>ASP.NET Core Uygulamasını Heroku ile Ücretsiz Yayınlamak</title>
 			<pubDate><![CDATA[Wed, 24 Jun 2020 05:30:00 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/wsl-gui/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/wsl-gui/]]></link>
-			<title>WSL GUI</title>
-			<pubDate><![CDATA[Wed, 01 Apr 2020 16:48:21 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/google-photos-stopped-2020/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/google-photos-stopped-2020/]]></link>
-			<title>Google Photos stopped &#8211; 2020</title>
-			<pubDate><![CDATA[Sun, 05 Apr 2020 09:49:38 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/laptop-acilmaya-calisildiginda-tepki-vermiyor/]]></guid>
@@ -188,10 +189,22 @@
 			<pubDate><![CDATA[Fri, 10 Apr 2020 08:48:14 +0000]]></pubDate>
 		</item>
 					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/google-photos-stopped-2020/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/google-photos-stopped-2020/]]></link>
+			<title>Google Photos stopped &#8211; 2020</title>
+			<pubDate><![CDATA[Sun, 05 Apr 2020 09:49:38 +0000]]></pubDate>
+		</item>
+					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/windows-10-internet-baglanti-problemi-2020/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/windows-10-internet-baglanti-problemi-2020/]]></link>
 			<title>Windows 10 İnternet bağlantı problemi 2020</title>
 			<pubDate><![CDATA[Fri, 03 Apr 2020 09:25:19 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/wsl-gui/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/wsl-gui/]]></link>
+			<title>WSL GUI</title>
+			<pubDate><![CDATA[Wed, 01 Apr 2020 16:48:21 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/wsl-kurulumu/]]></guid>
@@ -206,10 +219,10 @@
 			<pubDate><![CDATA[Sun, 29 Mar 2020 09:15:50 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/temel-ve-dinamik-diskler-arasindaki-farklar/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/temel-ve-dinamik-diskler-arasindaki-farklar/]]></link>
-			<title>Temel ve dinamik diskler arasındaki farklar.</title>
-			<pubDate><![CDATA[Wed, 15 Jan 2020 11:03:43 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/]]></link>
+			<title>Ekran kartı sürücüsü güncelleme</title>
+			<pubDate><![CDATA[Sat, 28 Mar 2020 14:21:19 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/windows-7-visual-studio-kurulmuyor/]]></guid>
@@ -218,16 +231,22 @@
 			<pubDate><![CDATA[Sat, 28 Mar 2020 13:16:14 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required/]]></link>
-			<title>The $(TargetFrameworkVersion) for App1.Android (v4.4) is less than the minimum required</title>
-			<pubDate><![CDATA[Tue, 18 Feb 2020 08:39:53 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/enable-nested-virtualization-on-google-cloud/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/enable-nested-virtualization-on-google-cloud/]]></link>
+			<title>Enable nested virtualization on Google Cloud</title>
+			<pubDate><![CDATA[Thu, 26 Mar 2020 10:59:16 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/ubuntu-debian-ve-debian-tabanli-sunuculara-vncserver-kurulumu/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/ubuntu-debian-ve-debian-tabanli-sunuculara-vncserver-kurulumu/]]></link>
 			<title>Ubuntu,Debian ve debian tabanlı sunuculara VNCServer kurulumu</title>
 			<pubDate><![CDATA[Thu, 26 Mar 2020 10:02:15 +0000]]></pubDate>
+		</item>
+					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/the-targetframeworkversion-for-app1-android-v4-4-is-less-than-the-minimum-required/]]></link>
+			<title>The $(TargetFrameworkVersion) for App1.Android (v4.4) is less than the minimum required</title>
+			<pubDate><![CDATA[Tue, 18 Feb 2020 08:39:53 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/xampp-xdebug-yukleme/]]></guid>
@@ -248,22 +267,10 @@
 			<pubDate><![CDATA[Thu, 13 Feb 2020 08:10:28 +0000]]></pubDate>
 		</item>
 					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/]]></link>
-			<title>Nomic GPT4All Tecrübem: Yerel Yapay Zeka ve LocalDocs İncelemesi</title>
-			<pubDate><![CDATA[Sat, 05 Dec 2026 19:34:54 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/kali-linux-sifre-sifirlama/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/kali-linux-sifre-sifirlama/]]></link>
-			<title>Kali Linux şifre sıfırlama</title>
-			<pubDate><![CDATA[Tue, 17 Dec 2019 14:06:07 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/ekran-karti-surucusunu-guncelleme/]]></link>
-			<title>Ekran kartı sürücüsü güncelleme</title>
-			<pubDate><![CDATA[Sat, 28 Mar 2020 14:21:19 +0000]]></pubDate>
+			<guid><![CDATA[https://bilisimkurdu.github.io/temel-ve-dinamik-diskler-arasindaki-farklar/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/temel-ve-dinamik-diskler-arasindaki-farklar/]]></link>
+			<title>Temel ve dinamik diskler arasındaki farklar.</title>
+			<pubDate><![CDATA[Wed, 15 Jan 2020 11:03:43 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/gboard-durduruldu/]]></guid>
@@ -272,16 +279,16 @@
 			<pubDate><![CDATA[Thu, 19 Dec 2019 09:51:50 +0000]]></pubDate>
 		</item>
 					<item>
+			<guid><![CDATA[https://bilisimkurdu.github.io/kali-linux-sifre-sifirlama/]]></guid>
+			<link><![CDATA[https://bilisimkurdu.github.io/kali-linux-sifre-sifirlama/]]></link>
+			<title>Kali Linux şifre sıfırlama</title>
+			<pubDate><![CDATA[Tue, 17 Dec 2019 14:06:07 +0000]]></pubDate>
+		</item>
+					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/ubuntu-sifresi-sifirlama/]]></guid>
 			<link><![CDATA[https://bilisimkurdu.github.io/ubuntu-sifresi-sifirlama/]]></link>
 			<title>Ubuntu şifresi sıfırlama</title>
 			<pubDate><![CDATA[Tue, 17 Dec 2019 13:53:02 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/enable-nested-virtualization-on-google-cloud/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/enable-nested-virtualization-on-google-cloud/]]></link>
-			<title>Enable nested virtualization on Google Cloud</title>
-			<pubDate><![CDATA[Thu, 26 Mar 2020 10:59:16 +0000]]></pubDate>
 		</item>
 					<item>
 			<guid><![CDATA[https://bilisimkurdu.github.io/debian-tabanli-isletim-sistemlerinde-eksik-paketi-yuklemek/]]></guid>
@@ -306,12 +313,6 @@
 			<link><![CDATA[https://bilisimkurdu.github.io/monodevelop-error-nuget-packages-must-be-restored-before-compiling-missing-the-nuget-msbuild-targets-required-for-compilation-nuget-msbuild-targets-are-created-when-nuget-packages-are-restored/]]></link>
 			<title>MonoDevelop Error: NuGet packages must be restored before compiling. Missing the NuGet MSBuild targets required for compilation. NuGet MSBuild targets are created when NuGet packages are restored.</title>
 			<pubDate><![CDATA[Thu, 07 Nov 2019 12:33:24 +0000]]></pubDate>
-		</item>
-					<item>
-			<guid><![CDATA[https://bilisimkurdu.github.io/reeder-e-kitap-okuyucu-incelemesi-1-yillik-deneyim-ve-yorumlar/]]></guid>
-			<link><![CDATA[https://bilisimkurdu.github.io/reeder-e-kitap-okuyucu-incelemesi-1-yillik-deneyim-ve-yorumlar/]]></link>
-			<title>Reeder E-Kitap Okuyucu İncelemesi: 1 Yıllık Deneyim ve Yorumlar</title>
-			<pubDate><![CDATA[Sun, 20 Dec 2026 17:57:06 +0000]]></pubDate>
 		</item>
 				</channel>
 </rss>
