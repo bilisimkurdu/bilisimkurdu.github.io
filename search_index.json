@@ -685,7 +685,7 @@
       "C#",
       "Linux"
     ],
-    "excerpt": "Muhtererem Ziyeretçiler, Bu yazımda Linux MonoDevelop .NET Core Web uygulaması derlenirken MonoDevelop Error MSB4018: \"GenerateDepsFile\" görevi beklenmedik biçimde başarısız oldu."
+    "excerpt": "Linux MonoDevelop .NET Core Web uygulaması derlenirken MonoDevelop Error MSB4018: \"GenerateDepsFile\" görevi beklenmedik biçimde başarısız oldu."
   },
   {
     "id": 476,
