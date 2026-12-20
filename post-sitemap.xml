@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 20:57 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
+<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 21:00 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
 
 <?xml-stylesheet type="text/xsl" href="https://bilisimkurdu.github.io/default-sitemap.xsl?sitemap=post"?>
 <urlset
@@ -12,6 +12,14 @@
 		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://bilisimkurdu.github.io/bilisimkurdu/wp-content/uploads/2026/12/Reeder_eKitapOkyucu_Deneyimim.jpeg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[https://cdn.dsmcdn.com/mnresize/-/820/prod-product-review-media_1777680012294/img/2019922/2025904/2031886/878164783/4441528-1781273522065.jpeg]]>			</image:loc>
+		</image:image>
 	</url>
 	<url>
 		<loc><![CDATA[https://bilisimkurdu.github.io/nomic-gpt4all-tecrubem-yerel-yapay-zeka-ve-localdocs-incelemesi/]]></loc>

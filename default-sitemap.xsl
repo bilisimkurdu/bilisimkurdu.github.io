@@ -385,7 +385,7 @@
 						</xsl:choose>
 					</xsl:otherwise>
 				</xsl:choose>
-				ve 20 Aralık 2026 tarihinde saat 20:57 itibariyle oluşturuldu			</p>
+				ve 20 Aralık 2026 tarihinde saat 21:00 itibariyle oluşturuldu			</p>
 		</xsl:if>
 	</div>
 </xsl:template>
