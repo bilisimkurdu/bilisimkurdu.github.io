@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Bu site haritası dinamik 6 Aralık 2026 tarihinde saat 14:43 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
+<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 20:57 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
 
 <?xml-stylesheet type="text/xsl" href="https://bilisimkurdu.github.io/default-sitemap.xsl?sitemap=root"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/addl-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/post-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/page-sitemap.xml]]></loc>
@@ -17,14 +17,14 @@
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/category-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/post_tag-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[https://bilisimkurdu.github.io/date-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-12-05T19:34:54+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 	</sitemap>
 </sitemapindex>

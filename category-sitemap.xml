@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Bu site haritası dinamik 6 Aralık 2026 tarihinde saat 14:43 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
+<!-- Bu site haritası dinamik 20 Aralık 2026 tarihinde saat 20:57 itibariyle WordPress için orijinal SEO eklentisi olan All in One SEO v4.8.5 kullanılarak oluşturulmuştur. -->
 
 <?xml-stylesheet type="text/xsl" href="https://bilisimkurdu.github.io/default-sitemap.xsl?sitemap=category"?>
 <urlset
@@ -21,7 +21,7 @@
 	</url>
 	<url>
 		<loc><![CDATA[https://bilisimkurdu.github.io/category/mobil/]]></loc>
-		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-20T17:57:06+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
@@ -153,6 +153,12 @@
 	</url>
 	<url>
 		<loc><![CDATA[https://bilisimkurdu.github.io/category/yapay-zeka/]]></loc>
+		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[monthly]]></changefreq>
+		<priority><![CDATA[0.3]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[https://bilisimkurdu.github.io/category/mobil/e-kitap-e-ink/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
